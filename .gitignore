@@ -73,3 +73,6 @@ build/
 # Misc
 *.swp
 *.swo
+
+# runtime invoice counter (written by /api/booking)
+data/invoice-counter.json

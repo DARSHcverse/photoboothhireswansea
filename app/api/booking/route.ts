@@ -5,6 +5,20 @@ import BookingConfirmation from "../../../emails/BookingConfirmation";
 import AdminBookingAlert from "../../../emails/AdminBookingAlert";
 import { generateInvoiceNumber, getCurrentDate } from "../../../lib/invoice";
 import { splitName, formatPrice, formatTimestamp } from "../../../lib/form-helpers";
+import { BOOTH_LABELS, HOURS, getPrice, type BoothType, type Hours } from "../../../lib/pricing";
+import { clip, isEmail, isRateLimited, tooManyRequests } from "../../../lib/abuse";
+
+/** "Glam Booth" -> "glam"; null for anything not on the price list. */
+function boothKey(label: string): BoothType | null {
+  const entry = Object.entries(BOOTH_LABELS).find(([, l]) => l === label);
+  return entry ? (entry[0] as BoothType) : null;
+}
+
+/** "3 Hours" -> 3; null for anything not on the price list. */
+function hoursFrom(label: string): Hours | null {
+  const n = Number(/^(\d+) Hours?$/.exec(label)?.[1]);
+  return (HOURS as readonly number[]).includes(n) ? (n as Hours) : null;
+}
 
 export const runtime = "nodejs";
 
@@ -33,17 +47,17 @@ export async function POST(request: Request) {
   try {
     const body = await request.json();
     const data = {
-      fullName: String(body.fullName || "").trim(),
-      email: String(body.email || "").trim(),
-      phoneNumber: String(body.phoneNumber || "").trim(),
-      eventDate: String(body.eventDate || "").trim(),
-      eventLocation: String(body.eventLocation || "").trim(),
-      packageDuration: String(body.packageDuration || "").trim(),
-      service: String(body.service || "").trim(),
-      boothType: String(body.boothType || "").trim(),
-      guestCount: String(body.guestCount || "").trim(),
-      message: String(body.message || "").trim(),
-      price: Number(body.price || 0),
+      fullName: clip(body.fullName, 100),
+      email: clip(body.email, 254),
+      phoneNumber: clip(body.phoneNumber, 40),
+      eventDate: clip(body.eventDate, 40),
+      eventLocation: clip(body.eventLocation, 300),
+      packageDuration: clip(body.packageDuration, 20),
+      service: clip(body.service, 80),
+      boothType: clip(body.boothType, 40),
+      guestCount: clip(body.guestCount, 20),
+      message: clip(body.message, 3000),
+      price: 0,
     };
 
     if (
@@ -54,15 +68,29 @@ export async function POST(request: Request) {
       !data.eventLocation ||
       !data.packageDuration ||
       !data.service ||
-      !data.boothType ||
-      !Number.isFinite(data.price) ||
-      data.price <= 0
+      !data.boothType
     ) {
       return NextResponse.json(
         { error: "Required fields are missing for booking." },
         { status: 400 },
       );
     }
+
+    if (!isEmail(data.email)) {
+      return NextResponse.json({ error: "Please enter a valid email address." }, { status: 400 });
+    }
+
+    // The price is set here from the price list, never taken from the
+    // browser: a tampered request could otherwise send a real Stripe invoice
+    // and a "Booking Confirmed" email for any amount.
+    const booth = boothKey(data.boothType);
+    const hours = hoursFrom(data.packageDuration);
+    if (!booth || !hours) {
+      return NextResponse.json({ error: "Please choose a booth and hire length." }, { status: 400 });
+    }
+    data.price = getPrice(booth, hours);
+
+    if (isRateLimited(request, "booking", data.email)) return tooManyRequests();
 
     const invoiceNumber = await generateInvoiceNumber();
     const bookingDate = getCurrentDate();

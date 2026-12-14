@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
+import { clip, isEmail, isRateLimited, tooManyRequests } from "../../../lib/abuse";
 import QuoteConfirmation from "../../../emails/QuoteConfirmation";
 import AdminQuoteAlert from "../../../emails/AdminQuoteAlert";
 import { splitName, formatTimestamp } from "../../../lib/form-helpers";
@@ -30,17 +31,17 @@ export async function POST(request: Request) {
   try {
     const body = await request.json();
     const data = {
-      fullName: String(body.fullName || "").trim(),
-      email: String(body.email || "").trim(),
-      phoneNumber: String(body.phoneNumber || "").trim(),
-      eventDate: String(body.eventDate || "").trim(),
-      eventLocation: String(body.eventLocation || "").trim(),
-      packageDuration: String(body.packageDuration || "").trim(),
-      packageInterest: String(body.packageInterest || "").trim(),
-      service: String(body.service || "").trim(),
-      guestCount: String(body.guestCount || "").trim(),
-      message: String(body.message || "").trim(),
-      heardFrom: String(body.heardFrom || "").trim(),
+      fullName: clip(body.fullName, 100),
+      email: clip(body.email, 254),
+      phoneNumber: clip(body.phoneNumber, 40),
+      eventDate: clip(body.eventDate, 40),
+      eventLocation: clip(body.eventLocation, 300),
+      packageDuration: clip(body.packageDuration, 20),
+      packageInterest: clip(body.packageInterest, 80),
+      service: clip(body.service, 80),
+      guestCount: clip(body.guestCount, 20),
+      message: clip(body.message, 3000),
+      heardFrom: clip(body.heardFrom, 80),
     };
 
     for (const key of requiredFields) {
@@ -61,6 +62,12 @@ export async function POST(request: Request) {
         { status: 400 },
       );
     }
+
+    if (data.email && !isEmail(data.email)) {
+      return NextResponse.json({ error: "Please enter a valid email address." }, { status: 400 });
+    }
+
+    if (isRateLimited(request, "quote", data.email || undefined)) return tooManyRequests();
 
     const { firstName, lastName } = splitName(data.fullName);
     const boothType = data.packageInterest || "To be discussed";

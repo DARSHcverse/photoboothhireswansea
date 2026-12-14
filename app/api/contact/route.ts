@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
+import { clip, isEmail, isRateLimited, tooManyRequests } from "../../../lib/abuse";
 import ContactConfirmation from "../../../emails/ContactConfirmation";
 import AdminContactAlert from "../../../emails/AdminContactAlert";
 import { splitName, formatTimestamp } from "../../../lib/form-helpers";
@@ -28,10 +29,10 @@ export async function POST(request: Request) {
   try {
     const body = await request.json();
     const data = {
-      fullName: String(body.fullName || "").trim(),
-      email: String(body.email || "").trim(),
-      phoneNumber: String(body.phoneNumber || "").trim(),
-      message: String(body.message || "").trim(),
+      fullName: clip(body.fullName, 100),
+      email: clip(body.email, 254),
+      phoneNumber: clip(body.phoneNumber, 40),
+      message: clip(body.message, 3000),
     };
 
     if (!data.fullName || !data.email || !data.message) {
@@ -40,6 +41,12 @@ export async function POST(request: Request) {
         { status: 400 },
       );
     }
+
+    if (data.email && !isEmail(data.email)) {
+      return NextResponse.json({ error: "Please enter a valid email address." }, { status: 400 });
+    }
+
+    if (isRateLimited(request, "contact", data.email || undefined)) return tooManyRequests();
 
     const { firstName, lastName } = splitName(data.fullName);
     const submittedAt = formatTimestamp();

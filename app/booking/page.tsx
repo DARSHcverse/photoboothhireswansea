@@ -5,11 +5,16 @@ import PageHero from "../components/PageHero";
 import { FormInput, FormSelect, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
 
-const PRICES: Record<string, Record<string, number>> = {
-  "Selfie Pod":     { "2 Hours": 250, "3 Hours": 325, "4 Hours": 400, "5 Hours": 470 },
-  "Glam Booth":     { "2 Hours": 300, "3 Hours": 380, "4 Hours": 460, "5 Hours": 530 },
-  "Enclosed Booth": { "2 Hours": 250, "3 Hours": 325, "4 Hours": 400, "5 Hours": 470 },
-};
+import { BOOTH_LABELS, HOURS, PRICES as PRICE_LIST, type BoothType } from "../../lib/pricing";
+
+// Built from lib/pricing so the form can never show a price the server
+// won't charge (the server works the price out again itself).
+const PRICES: Record<string, Record<string, number>> = Object.fromEntries(
+  (Object.keys(BOOTH_LABELS) as BoothType[]).map((b) => [
+    BOOTH_LABELS[b],
+    Object.fromEntries(HOURS.map((h) => [`${h} Hours`, PRICE_LIST[b][h]])),
+  ]),
+);
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
