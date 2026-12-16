@@ -27,8 +27,8 @@
       "id": "S4",
       "title": "Sitemap lastmod from real change dates, drop /services, add new pages",
       "session": 1,
-      "done": false,
-      "notes": "app/sitemap.ts uses buildDate for static pages."
+      "done": true,
+      "notes": "Done: lastmod comes from data/page-dates.json, written by scripts/update-page-dates.mjs (npm prebuild) from each route's last git commit (today if it has uncommitted edits). On a shallow clone (Vercel/CI) the committed JSON is kept. /pay and /booking left out, /services already gone. NEW PAGES: add them to STATIC_PAGES in app/sitemap.ts, then build (or run the script) and commit data/page-dates.json with the page."
     },
     {
       "id": "S5",

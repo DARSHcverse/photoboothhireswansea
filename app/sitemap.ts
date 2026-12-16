@@ -2,6 +2,49 @@ import { MetadataRoute } from "next";
 import { headers } from "next/headers";
 import { getAllPostMeta, getLatestUpdate } from "../lib/blog";
 import { CARDIFF_HOST, resolveSiteHost, SWANSEA_HOST } from "../lib/site-host";
+import pageDates from "../data/page-dates.json";
+
+const PAGE_DATES: Record<string, string> = pageDates;
+
+/**
+ * When a static page really last changed, from data/page-dates.json (written
+ * by scripts/update-page-dates.mjs from git history before each build).
+ * A route missing from that file falls back to the build date with a
+ * warning: run `node scripts/update-page-dates.mjs` and commit the JSON.
+ */
+function pageDate(route: string): Date {
+  const date = PAGE_DATES[route];
+  if (date) return new Date(date);
+  console.warn(`[sitemap] no date for ${route} in data/page-dates.json; using build date`);
+  return new Date();
+}
+
+type Freq = NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>;
+
+/**
+ * Static Swansea pages: [route, changeFrequency, priority].
+ * /pay and /booking are left out on purpose (transactional, not landing pages).
+ */
+const STATIC_PAGES: [string, Freq, number][] = [
+  ["/",                         "weekly",  1.0],
+  ["/photobooths",              "monthly", 0.9],
+  ["/packages",                 "monthly", 0.9],
+  ["/events",                   "monthly", 0.8],
+  ["/events/weddings",          "monthly", 0.9],
+  ["/events/corporate",         "monthly", 0.9],
+  ["/events/proms",             "monthly", 0.8],
+  ["/events/birthdays",         "monthly", 0.8],
+  ["/events/christmas-parties", "monthly", 0.8],
+  ["/events/brand-activations", "monthly", 0.7],
+  ["/event-managers",           "monthly", 0.9],
+  ["/gallery",                  "weekly",  0.7],
+  ["/about",                    "monthly", 0.6],
+  ["/faq",                      "monthly", 0.7],
+  ["/contact",                  "monthly", 0.6],
+  ["/how-it-works",             "monthly", 0.6],
+  ["/backdrop",                 "monthly", 0.5],
+  ["/quickquote",               "monthly", 0.8],
+];
 
 /**
  * Both domains are served by this app, so each one needs its own sitemap.
@@ -15,48 +58,34 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const posts = getAllPostMeta();
   const latestPost = getLatestUpdate(posts);
 
-  // Static pages change when we deploy, so they carry the build date. Blog
-  // URLs carry their own `updated` date instead — an accurate `lastmod` is
-  // what Google uses to decide a recrawl is worthwhile.
-  const buildDate = new Date();
-
   if (host === CARDIFF_HOST) {
     return [
       {
         url: CARDIFF_HOST,
-        lastModified: buildDate,
+        lastModified: pageDate("/photo-booth-hire-cardiff"),
         changeFrequency: "monthly",
         priority: 1.0,
       },
     ];
   }
 
-  const staticPages: MetadataRoute.Sitemap = [
-    { url: baseUrl,                                       lastModified: buildDate, changeFrequency: "weekly",  priority: 1.0 },
-    { url: `${baseUrl}/photobooths`,                      lastModified: buildDate, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${baseUrl}/packages`,                         lastModified: buildDate, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${baseUrl}/events`,                           lastModified: buildDate, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${baseUrl}/events/weddings`,                  lastModified: buildDate, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${baseUrl}/events/corporate`,                 lastModified: buildDate, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${baseUrl}/events/proms`,                     lastModified: buildDate, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${baseUrl}/events/birthdays`,                 lastModified: buildDate, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${baseUrl}/events/christmas-parties`,         lastModified: buildDate, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${baseUrl}/events/brand-activations`,         lastModified: buildDate, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${baseUrl}/event-managers`,                   lastModified: buildDate, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${baseUrl}/gallery`,                          lastModified: buildDate, changeFrequency: "weekly",  priority: 0.7 },
-    { url: `${baseUrl}/about`,                            lastModified: buildDate, changeFrequency: "monthly", priority: 0.6 },
-    { url: `${baseUrl}/faq`,                              lastModified: buildDate, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${baseUrl}/contact`,                          lastModified: buildDate, changeFrequency: "monthly", priority: 0.6 },
-    { url: `${baseUrl}/how-it-works`,                     lastModified: buildDate, changeFrequency: "monthly", priority: 0.6 },
-    { url: `${baseUrl}/backdrop`,                         lastModified: buildDate, changeFrequency: "monthly", priority: 0.5 },
-    { url: `${baseUrl}/quickquote`,                       lastModified: buildDate, changeFrequency: "monthly", priority: 0.8 },
-  ];
+  // Each page carries the date it really last changed. Stamping the build
+  // date on every URL tells Google everything changed on every deploy, and
+  // it learns to ignore lastmod. Blog posts carry their own `updated` date.
+  const staticPages: MetadataRoute.Sitemap = STATIC_PAGES.map(([route, changeFrequency, priority]) => ({
+    url: route === "/" ? baseUrl : `${baseUrl}${route}`,
+    lastModified: pageDate(route),
+    changeFrequency,
+    priority,
+  }));
 
   const blogIndex: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}/blog`,
-      // The index is only genuinely new when its newest post is.
-      lastModified: latestPost ? new Date(latestPost) : buildDate,
+      // The index changes when its newest post does, or when the page itself does.
+      lastModified: new Date(
+        Math.max(pageDate("/blog").getTime(), latestPost ? new Date(latestPost).getTime() : 0),
+      ),
       changeFrequency: "weekly",
       priority: 0.8,
     },
