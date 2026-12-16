@@ -70,7 +70,9 @@ function lastChanged(files) {
   const dirty = git(["status", "--porcelain", "--", ...files]);
   if (dirty) return new Date().toISOString().slice(0, 10);
   const iso = git(["log", "-1", "--format=%cI", "--", ...files]);
-  return iso ? iso.slice(0, 10) : null;
+  // Commit dates carry the committer's offset; use UTC like the dirty case
+  // above so a route's date doesn't flip by a day across timezones.
+  return iso ? new Date(iso).toISOString().slice(0, 10) : null;
 }
 
 function main() {
