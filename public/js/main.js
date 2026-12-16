@@ -96,7 +96,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
         <p class="footer-tagline">Swansea&rsquo;s favourite photo booth hire service for weddings, parties and events across South Wales.</p>
         <div class="footer-contact-list">
-          <div class="footer-contact-item"><span>📧</span><span>photoboothhireinwales@gmail.com</span></div>
+          <div class="footer-contact-item"><span>📧</span><span>photoboothhireswansea@gmail.com</span></div>
           <div class="footer-contact-item"><span>📱</span><span>+447544193175</span></div>
           <div class="footer-contact-item"><span>📍</span><span>Swansea, Wales, UK</span></div>
         </div>

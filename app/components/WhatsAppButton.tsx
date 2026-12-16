@@ -1,15 +1,10 @@
 "use client";
 
 import { trackWhatsAppClick } from "@/lib/analytics";
+import { whatsappLink } from "@/config/site";
 
-/**
- * The WhatsApp Business number, which is deliberately NOT the number used for
- * calls (+447544193175). A WhatsApp number can only be registered to one app
- * at a time, so this line is kept separate for WhatsApp Business.
- */
-const PHONE = "447351799563";
-
-const PREFILL = encodeURIComponent(
+/** Uses the WhatsApp Business number (PHONE_WHATSAPP), never the call number. */
+const HREF = whatsappLink(
   "Hi! I'd like to check if you have a date available for a photo booth.",
 );
 
@@ -23,7 +18,7 @@ const PREFILL = encodeURIComponent(
 export default function WhatsAppButton() {
   return (
     <a
-      href={`https://wa.me/${PHONE}?text=${PREFILL}`}
+      href={HREF}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Message us on WhatsApp"

@@ -1,0 +1,65 @@
+/**
+ * Site-wide settings: contact details, launch state and business facts.
+ *
+ * Set PRE_LAUNCH to false in March 2027 when the first UK booking runs.
+ * Nothing else needs to change when it flips: every pre-launch line on the
+ * site reads this flag and shows its normal wording instead.
+ */
+export const PRE_LAUNCH = true;
+
+/** First date we take events for while PRE_LAUNCH is true (ISO, for <input min>). */
+export const LAUNCH_DATE_ISO = "2027-03-01";
+
+export const BUSINESS_NAME = "Photobooth Hire Swansea";
+
+/** The only correct address. Do not reintroduce photoboothhireinwales@. */
+export const EMAIL = "photoboothhireswansea@gmail.com";
+
+/**
+ * Two numbers, two jobs. The call number is used for tel: links and the
+ * schema `telephone` field. The WhatsApp Business number is used ONLY for
+ * WhatsApp links: a number can be registered to one WhatsApp app at a time.
+ */
+export const PHONE_CALL = {
+  label: "Call us",
+  e164: "+447544193175",
+  display: "07544 193175",
+  href: "tel:+447544193175",
+} as const;
+
+export const PHONE_WHATSAPP = {
+  label: "WhatsApp us",
+  e164: "+447351799563",
+  display: "07351 799563",
+  /** wa.me wants the number with no plus sign. */
+  href: "https://wa.me/447351799563",
+} as const;
+
+export function whatsappLink(prefill?: string): string {
+  return prefill
+    ? `${PHONE_WHATSAPP.href}?text=${encodeURIComponent(prefill)}`
+    : PHONE_WHATSAPP.href;
+}
+
+export const INSTAGRAM_URL = "https://www.instagram.com/photoboothhireswansea/";
+
+/**
+ * Upfront deposit in GBP. 0 means no deposit is needed to book, and the site
+ * must not mention one. If we ever bring a deposit in, it would be £50.
+ */
+export const DEPOSIT = 0;
+
+/** Not VAT registered: never mention VAT anywhere on the site. */
+export const VAT_REGISTERED = false;
+
+/**
+ * Compliance that is NOT yet in place (to be sorted once Darshan is in the
+ * UK). While a flag is false the site must not claim it. When one is done,
+ * set it to true and search for TODO(confirm) to upgrade the wording.
+ * Keep any mention low-key: one plain line, no badges, bold or headings.
+ */
+export const COMPLIANCE = {
+  dbsChecked: false,
+  publicLiabilityInsurance: false,
+  patTested: false,
+} as const;

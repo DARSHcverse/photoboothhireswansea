@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JsonLd } from "../../components/JsonLd";
+import { PHONE_CALL } from "@/config/site";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/events/birthdays";
 
@@ -31,7 +32,7 @@ const serviceSchema = {
   provider: {
     "@type": "LocalBusiness",
     name: "Photo Booth Hire Swansea",
-    telephone: "+447544193175",
+    telephone: PHONE_CALL.e164,
   },
   offers: {
     "@type": "Offer",

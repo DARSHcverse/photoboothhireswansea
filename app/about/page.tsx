@@ -1,12 +1,17 @@
 import Link from "next/link";
 import PageHero from "../components/PageHero";
+import { PRE_LAUNCH } from "@/config/site";
+
+const DESCRIPTION = PRE_LAUNCH
+  ? "Meet Shan, founder of Photo Booth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire launching in March 2027."
+  : "Meet Shan, founder of Photo Booth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire across Swansea and South Wales.";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/about";
 
 export const metadata = {
   title: { absolute: "About Us | Founder-Led Photo Booth Hire Swansea" },
   description:
-    "Meet Shan, founder of Photo Booth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire launching in March 2027.",
+    DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
@@ -14,7 +19,7 @@ export const metadata = {
     siteName: "Photo Booth Hire Swansea",
     title: "About Us | Founder-Led Photo Booth Hire Swansea",
     description:
-      "Meet Shan, founder of Photo Booth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire launching in March 2027.",
+      DESCRIPTION,
     url: PAGE_URL,
   },
 };
@@ -90,7 +95,7 @@ export default function AboutPage() {
                 rather than letting them read as UK experience. */}
             <p className="text-sm" style={{ color: "var(--color-fg-muted)", marginTop: "0.75rem" }}>
               All events with The Shan Booth, Australia &mdash; our sister business.
-              Photo Booth Hire Swansea launches in March 2027.
+              {PRE_LAUNCH && " Photo Booth Hire Swansea launches in March 2027."}
             </p>
 
             <hr className="story-divider" />

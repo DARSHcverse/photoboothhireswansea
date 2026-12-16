@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JsonLd } from "../components/JsonLd";
+import { EMAIL, PHONE_CALL } from "@/config/site";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 const CARDIFF_DOMAIN = "https://www.photoboothhirecardiff.co.uk";
@@ -61,8 +62,8 @@ const cardiffServiceSchema = {
     "@type": "LocalBusiness",
     name: "Photo Booth Hire Swansea",
     url: SITE_URL,
-    telephone: "+447544193175",
-    email: "photoboothhireinwales@gmail.com",
+    telephone: PHONE_CALL.e164,
+    email: EMAIL,
     image: `${SITE_URL}/og-image.png`,
     areaServed: "South Wales",
   },

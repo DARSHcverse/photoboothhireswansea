@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import Logo from "./Logo";
+import { PRE_LAUNCH } from "@/config/site";
 
 const navLinks = [
   { href: "/",             label: "Homepage" },
@@ -67,7 +68,9 @@ export default function Navbar() {
         <div className={`top-banner${bannerState === "closing" ? " top-banner--closing" : ""}`}>
           <div className="top-banner__inner">
             <p className="top-banner__text">
-              {"🎉 Now taking bookings for 2027 events across Swansea and South Wales — "}
+              {PRE_LAUNCH
+                ? "🎉 Now taking bookings for 2027 events across Swansea and South Wales — "
+                : "🎉 Now booking 2027 and 2028 dates across Swansea and South Wales — "}
               <Link href="/quickquote" className="top-banner__link">
                 secure your date early
               </Link>

@@ -7,7 +7,7 @@ photo booth hire across Swansea, Cardiff, and South Wales.
 
 - Primary domain: `photoboothhireswansea.co.uk`
 - Cardiff domain: `photoboothhirecardiff.co.uk` (redirects to `/photo-booth-hire-cardiff`)
-- Email: `photoboothhireinwales@gmail.com`
+- Email: `photoboothhireswansea@gmail.com`
 
 ## Stack
 
@@ -41,7 +41,7 @@ Required for the booking and payment flows to work end-to-end:
 
 - `RESEND_API_KEY` — Resend API key
 - `RESEND_FROM_EMAIL` — Verified sender address
-- `RESEND_TO_EMAIL` — Admin recipient address (e.g. `photoboothhireinwales@gmail.com`)
+- `RESEND_TO_EMAIL` — Admin recipient address (e.g. `photoboothhireswansea@gmail.com`)
 - `STRIPE_SECRET_KEY` — Stripe secret key
 - `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY` — Stripe publishable key (client)
 - `NEXT_PUBLIC_STRIPE_BUY_BUTTON_ID` — Stripe Buy Button ID for the `/pay` page
@@ -60,7 +60,7 @@ Go to **Vercel Dashboard → Project Settings → Environment Variables** and ad
 | -------------------- | ------------------------------------------------ |
 | `RESEND_API_KEY`     | (from resend.com dashboard)                      |
 | `RESEND_FROM_EMAIL`  | `hello@photoboothhireswansea.co.uk`              |
-| `RESEND_TO_EMAIL`    | `photoboothhireinwales@gmail.com`                |
+| `RESEND_TO_EMAIL`    | `photoboothhireswansea@gmail.com`                |
 
 These three values power the Quick Quote, Booking, and Contact email flows
 (client confirmation + admin notification for each).

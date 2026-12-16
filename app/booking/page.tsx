@@ -4,6 +4,7 @@ import { useState } from "react";
 import PageHero from "../components/PageHero";
 import { FormInput, FormSelect, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
+import { EMAIL, LAUNCH_DATE_ISO, PRE_LAUNCH } from "@/config/site";
 
 import { BOOTH_LABELS, HOURS, PRICES as PRICE_LIST, type BoothType } from "../../lib/pricing";
 
@@ -110,8 +111,8 @@ export default function BookingPage() {
               </div>
               <p className="text-sm mt-6" style={{ color: "var(--color-fg-muted)" }}>
                 Did not receive the email? Check your spam folder or contact us at{" "}
-                <a href="mailto:photoboothhireinwales@gmail.com" style={{ color: "var(--color-accent)" }}>
-                  photoboothhireinwales@gmail.com
+                <a href={`mailto:${EMAIL}`} style={{ color: "var(--color-accent)" }}>
+                  {EMAIL}
                 </a>
                 .
               </p>
@@ -138,14 +139,16 @@ export default function BookingPage() {
             <span className="eyebrow">Booking Form</span>
             <h2 className="section-title">Confirm your booking</h2>
             <div className="availability-notice mb-5">
-              📅 Currently booking events from March 2027 onwards across Swansea, Cardiff and South Wales.
+              📅 {PRE_LAUNCH
+                ? "Currently booking events from March 2027 onwards across Swansea, Cardiff and South Wales."
+                : "Now booking 2027 and 2028 dates across Swansea, Cardiff and South Wales."}
             </div>
             <form onSubmit={handleSubmit} className="grid gap-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <FormInput id="booking-fullName" name="fullName" label="Full Name" type="text" required />
                 <FormInput id="booking-email" name="email" label="Email" type="email" required />
                 <FormInput id="booking-phone" name="phoneNumber" label="Phone Number" type="tel" required />
-                <FormInput id="booking-eventDate" name="eventDate" label="Event Date" type="date" min="2027-03-01" required />
+                <FormInput id="booking-eventDate" name="eventDate" label="Event Date" type="date" min={PRE_LAUNCH ? LAUNCH_DATE_ISO : undefined} required />
                 <FormInput id="booking-location" name="eventLocation" label="Venue / Location" type="text" required />
                 <div className="flex flex-col">
                   <label htmlFor="booking-boothType" className="block text-[0.72rem] font-extrabold uppercase tracking-[0.1em] mb-1" style={{ color: "var(--color-fg-muted)", fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)" }}>Booth Type</label>

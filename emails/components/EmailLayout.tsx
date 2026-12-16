@@ -9,6 +9,7 @@ import {
   Text,
 } from "@react-email/components";
 import * as React from "react";
+import { EMAIL, PHONE_CALL, PHONE_WHATSAPP } from "@/config/site";
 
 type EmailLayoutProps = {
   preview: string;
@@ -121,8 +122,9 @@ export function EmailLayout({ preview, children }: EmailLayoutProps) {
 
           <Section style={footer}>
             <Text style={footerTitle}>Photo Booth Hire Swansea</Text>
-            <Text style={footerLine}>📧 photoboothhireinwales@gmail.com</Text>
-            <Text style={footerLine}>📱 +44 7544 193175</Text>
+            <Text style={footerLine}>📧 {EMAIL}</Text>
+            <Text style={footerLine}>📱 {PHONE_CALL.label}: {PHONE_CALL.display}</Text>
+            <Text style={footerLine}>💬 {PHONE_WHATSAPP.label}: {PHONE_WHATSAPP.display}</Text>
             <Text style={footerLine}>📍 Swansea, Wales, UK</Text>
             <Text style={footerSmall}>
               Photo Booth Hire Swansea is the UK sister business of The Shan Booth, Australia.

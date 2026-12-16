@@ -6,6 +6,7 @@ import PageHero from "../components/PageHero";
 import PriceCalculator from "../components/PriceCalculator";
 import { Field, FormInput, FormSelect, FormTextarea, inputCls, inputStyle } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
+import { EMAIL, LAUNCH_DATE_ISO, PRE_LAUNCH } from "@/config/site";
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -62,8 +63,8 @@ export default function QuickQuotePage() {
               </p>
               <p className="text-sm" style={{ color: "var(--color-fg-muted)" }}>
                 Did not receive the email? Check your spam folder or contact us at{" "}
-                <a href="mailto:photoboothhireinwales@gmail.com" style={{ color: "var(--color-accent)" }}>
-                  photoboothhireinwales@gmail.com
+                <a href={`mailto:${EMAIL}`} style={{ color: "var(--color-accent)" }}>
+                  {EMAIL}
                 </a>
                 .
               </p>
@@ -82,8 +83,8 @@ export default function QuickQuotePage() {
     <main>
       <PageHero
         eyebrow="Quick Quote"
-        title="Check Your 2027 Date"
-        description="We are now taking advance bookings for events from March 2027 onwards. See your price instantly below, then send your date over — Shan usually replies within minutes, not days."
+        title={PRE_LAUNCH ? "Check Your 2027 Date" : "Check Your Date"}
+        description={`${PRE_LAUNCH ? "We are now taking advance bookings for events from March 2027 onwards." : "Now booking 2027 and 2028 dates."} See your price instantly below, then send your date over — Shan usually replies within minutes, not days.`}
         heroBg="/assets/hero-banner-4.webp"
       />
 
@@ -100,7 +101,7 @@ export default function QuickQuotePage() {
             <span className="eyebrow">Check Your Date</span>
             <h2 className="section-title">Tell us about the event</h2>
             <div className="availability-notice mb-5">
-              📅 Now booking March 2027 onwards. Summer Saturdays and December fill first — checking your date takes a minute and costs nothing.
+              📅 {PRE_LAUNCH ? "Now booking March 2027 onwards." : "Now booking 2027 and 2028 dates."} Summer Saturdays and December fill first — checking your date takes a minute and costs nothing.
             </div>
             <form onSubmit={handleSubmit} className="grid gap-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -113,14 +114,14 @@ export default function QuickQuotePage() {
                       id="quote-eventDate"
                       name="eventDate"
                       type="date"
-                      min="2027-03-01"
+                      min={PRE_LAUNCH ? LAUNCH_DATE_ISO : undefined}
                       required
                       className={inputCls}
                       style={inputStyle}
                       aria-describedby="quote-eventDate-hint"
                     />
                     <p id="quote-eventDate-hint" className="field-hint">
-                      Please select a date from March 2027 onwards
+                      {PRE_LAUNCH ? "Please select a date from March 2027 onwards" : "Choose the date of your event"}
                     </p>
                   </div>
                 </Field>

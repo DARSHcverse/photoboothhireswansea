@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useReveal } from "./components/useReveal";
+import { PRE_LAUNCH } from "@/config/site";
 
 /* ── Hero slideshow ─────────────────────────────────────────────── */
 const heroSlides = [
@@ -23,8 +24,8 @@ const launchReasons = [
   },
   {
     icon: "🏷️",
-    title: "2027 Pricing Locked In",
-    text: "Book now and your price is fixed at our 2027 rates. No surprises closer to the date.",
+    title: "Your price confirmed at booking",
+    text: "The price on your quote is the price you pay. No surprises closer to the date.",
   },
   {
     icon: "⭐",
@@ -186,11 +187,13 @@ export default function HomePage() {
             }}
           >
             <div className="section-heading section-heading--split" style={{ margin: "0 0 2rem", maxWidth: "52rem" }}>
-              <span className="eyebrow">Launching March 2027</span>
-              <h2 className="section-title">Now Taking Advance Bookings</h2>
+              <span className="eyebrow">{PRE_LAUNCH ? "Launching March 2027" : "Now Booking"}</span>
+              <h2 className="section-title">{PRE_LAUNCH ? "Now Taking Advance Bookings" : "Now booking 2027 and 2028 dates"}</h2>
               <p style={{ fontSize: "1.04rem" }}>
-                Photo Booth Hire Swansea officially launches in March 2027 — and we are already taking bookings for
-                events from that date onwards. Whether you are planning a summer wedding, a school prom, a corporate
+                {PRE_LAUNCH
+                  ? "Photo Booth Hire Swansea officially launches in March 2027 — and we are already taking bookings for events from that date onwards. "
+                  : "We are taking bookings for 2027 and 2028 events across Swansea and South Wales. "}
+                Whether you are planning a summer wedding, a school prom, a corporate
                 event or a Christmas party, securing your date now means you get first choice and plenty of time to
                 personalise every detail.
               </p>
@@ -225,7 +228,9 @@ export default function HomePage() {
             </div>
 
             <p className="text-sm m-0" style={{ color: "var(--color-fg-muted)" }}>
-              Currently booking: Spring 2027 · Summer 2027 · Christmas 2027
+              {PRE_LAUNCH
+                ? "Currently booking: Spring 2027 · Summer 2027 · Christmas 2027"
+                : "Currently booking: 2027 and 2028 dates"}
             </p>
           </div>
         </div>
@@ -249,12 +254,14 @@ export default function HomePage() {
                 className="text-xl md:text-2xl font-extrabold text-white m-0"
                 style={{ fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)", letterSpacing: "-0.03em" }}
               >
-                Now Booking — 2027
+                {PRE_LAUNCH ? "Now Booking — 2027" : "Now Booking — 2027 & 2028"}
               </h2>
             </div>
             <p className="m-0 flex-1" style={{ color: "var(--color-fg-muted)", alignSelf: "center" }}>
-              Now taking advance bookings for events from March 2027 across Swansea and South Wales. Summer weddings,
-              proms and Christmas parties are already being requested — secure your date early.
+              {PRE_LAUNCH
+                ? "Now taking advance bookings for events from March 2027 across Swansea and South Wales. "
+                : "Now booking 2027 and 2028 dates across Swansea and South Wales. "}
+              Summer weddings, proms and Christmas parties are already being requested — secure your date early.
             </p>
           </div>
         </div>

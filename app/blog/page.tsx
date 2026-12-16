@@ -3,6 +3,7 @@ import PageHero from "../components/PageHero";
 import { JsonLd } from "../components/JsonLd";
 import { getAllPostMeta, SITE_URL } from "../../lib/blog";
 import BlogIndex from "./BlogIndex";
+import { PHONE_CALL } from "@/config/site";
 
 const PAGE_URL = `${SITE_URL}/blog`;
 
@@ -43,7 +44,7 @@ export default function BlogPage() {
     publisher: {
       "@type": "LocalBusiness",
       name: "Photo Booth Hire Swansea",
-      telephone: "+447544193175",
+      telephone: PHONE_CALL.e164,
     },
     blogPost: posts.map((post) => ({
       "@type": "BlogPosting",

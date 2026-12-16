@@ -4,6 +4,7 @@ import { useState } from "react";
 import PageHero from "../components/PageHero";
 import { FormInput, FormSelect, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
+import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH } from "@/config/site";
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -59,8 +60,8 @@ export default function ContactPage() {
               </p>
               <p className="text-sm" style={{ color: "var(--color-fg-muted)" }}>
                 Did not receive the confirmation email? Check your spam folder or contact us at{" "}
-                <a href="mailto:photoboothhireinwales@gmail.com" style={{ color: "var(--color-accent)" }}>
-                  photoboothhireinwales@gmail.com
+                <a href={`mailto:${EMAIL}`} style={{ color: "var(--color-accent)" }}>
+                  {EMAIL}
                 </a>
                 .
               </p>
@@ -76,7 +77,9 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Get in Touch"
         title="Get in Touch"
-        description="We are launching in Swansea in March 2027 and taking bookings now. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes."
+        description={PRE_LAUNCH
+          ? "We are launching in Swansea in March 2027 and taking bookings now. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes."
+          : "Now booking 2027 and 2028 dates across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes."}
         heroBg="/assets/hero-banner-4.webp"
       />
 
@@ -112,16 +115,26 @@ export default function ContactPage() {
             <h2 className="section-title">Speak to Shan</h2>
             <div className="grid gap-5 mb-6">
               {[
-                { icon: "📧", strong: "photoboothhireinwales@gmail.com",     detail: "Email for quotes, availability, and booking questions." },
-                { icon: "📱", strong: "+447544193175",    detail: "Call us for event enquiries and planning follow-ups." },
-                { icon: "💬", strong: "+447351799563",    detail: "WhatsApp us — often the quickest way to check a date." },
-                { icon: "📍", strong: "Swansea, Wales, UK", detail: "Covering South Wales and surrounding areas." },
-                { icon: "📸", strong: "@photoboothhireswansea", detail: "Follow on Instagram for recent events, backdrops and booth setups." },
-              ].map(({ icon, strong, detail }) => (
+                { icon: "📧", strong: EMAIL, href: `mailto:${EMAIL}`, external: false, detail: "Email for quotes, availability, and booking questions." },
+                { icon: "📱", strong: `${PHONE_CALL.label}: ${PHONE_CALL.display}`, href: PHONE_CALL.href, external: false, detail: "Call us for event enquiries and planning follow-ups." },
+                { icon: "💬", strong: `${PHONE_WHATSAPP.label}: ${PHONE_WHATSAPP.display}`, href: PHONE_WHATSAPP.href, external: true, detail: "WhatsApp Business, often the quickest way to check a date." },
+                { icon: "📍", strong: "Swansea, Wales, UK", href: undefined, external: false, detail: "Covering South Wales and surrounding areas." },
+                { icon: "📸", strong: "@photoboothhireswansea", href: undefined, external: false, detail: "Follow on Instagram for recent events, backdrops and booth setups." },
+              ].map(({ icon, strong, href, external, detail }) => (
                 <div key={strong} className="flex gap-3 items-start">
-                  <span className="text-xl">{icon}</span>
+                  <span className="text-xl" aria-hidden="true">{icon}</span>
                   <div>
-                    <strong className="block text-white text-sm font-bold">{strong}</strong>
+                    {href ? (
+                      <a
+                        href={href}
+                        {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                        className="block text-white text-sm font-bold hover:underline"
+                      >
+                        {strong}
+                      </a>
+                    ) : (
+                      <strong className="block text-white text-sm font-bold">{strong}</strong>
+                    )}
                     <p className="text-sm m-0">{detail}</p>
                   </div>
                 </div>

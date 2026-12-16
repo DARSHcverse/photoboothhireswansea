@@ -9,6 +9,7 @@ import WhatsAppButton from "./components/WhatsAppButton";
 import { Analytics } from "@vercel/analytics/next";
 import CookieConsent from "./components/CookieConsent";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { EMAIL, PHONE_CALL } from "@/config/site";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 
@@ -90,8 +91,8 @@ const localBusinessSchema = {
   url: SITE_URL,
   logo: `${SITE_URL}/favicon_io/android-chrome-512x512.png`,
   image: `${SITE_URL}/og-image.png`,
-  telephone: "+447544193175",
-  email: "photoboothhireinwales@gmail.com",
+  telephone: PHONE_CALL.e164,
+  email: EMAIL,
   address: {
     "@type": "PostalAddress",
     addressLocality: "Swansea",

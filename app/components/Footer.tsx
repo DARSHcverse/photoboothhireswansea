@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import Logo from "./Logo";
-import { trackCtaClick, trackPhoneClick, trackEmailClick, trackSocialClick } from "@/lib/analytics";
+import { trackCtaClick, trackPhoneClick, trackEmailClick, trackSocialClick, trackWhatsAppClick } from "@/lib/analytics";
+import { EMAIL, INSTAGRAM_URL, PHONE_CALL, PHONE_WHATSAPP } from "@/config/site";
 
 const navLinks = [
   { href: "/",             label: "Homepage" },
@@ -36,7 +37,7 @@ const eventsLinks = [
 
 const socials = [
   {
-    href: "https://www.instagram.com/photoboothhireswansea/",
+    href: INSTAGRAM_URL,
     aria: "Photo Booth Hire Swansea on Instagram",
     label: "Instagram",
     platform: "instagram",
@@ -98,21 +99,33 @@ export default function Footer() {
               <div className="flex items-center gap-2">
                 <span>📧</span>
                 <a
-                  href="mailto:photoboothhireswansea@gmail.com"
+                  href={`mailto:${EMAIL}`}
                   className="hover:text-white transition-colors duration-200"
                   onClick={() => trackEmailClick("footer")}
                 >
-                  photoboothhireswansea@gmail.com
+                  {EMAIL}
                 </a>
               </div>
               <div className="flex items-center gap-2">
-                <span>📱</span>
+                <span aria-hidden="true">📱</span>
                 <a
-                  href="tel:+447544193175"
+                  href={PHONE_CALL.href}
                   className="hover:text-white transition-colors duration-200"
                   onClick={() => trackPhoneClick("footer")}
                 >
-                  +447544193175
+                  {PHONE_CALL.label}: {PHONE_CALL.display}
+                </a>
+              </div>
+              <div className="flex items-center gap-2">
+                <span aria-hidden="true">💬</span>
+                <a
+                  href={PHONE_WHATSAPP.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors duration-200"
+                  onClick={() => trackWhatsAppClick("inline")}
+                >
+                  {PHONE_WHATSAPP.label}: {PHONE_WHATSAPP.display}
                 </a>
               </div>
               <div className="flex items-center gap-2"><span>📍</span><span>Swansea, Wales, UK</span></div>
