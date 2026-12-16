@@ -20,8 +20,8 @@
       "id": "S3",
       "title": "robots.txt: drop /_next/ and Host, keep /api/, handle /pay and /booking",
       "session": 1,
-      "done": false,
-      "notes": "Robots is app/robots.ts. Commit 6e09069 already stopped robots blocking /pay's noindex."
+      "done": true,
+      "notes": "Done: robots.txt is now 'Allow: /', 'Disallow: /api/' and the sitemap line. /_next/ and Host removed. /pay NOT disallowed on purpose: it has noindex, which Google can only see if it may crawl (see commit 6e09069). /booking left crawlable; Part 3 drops it from the sitemap."
     },
     {
       "id": "S4",
@@ -34,8 +34,8 @@
       "id": "S5",
       "title": "Remove meta keywords from every page",
       "session": 1,
-      "done": false,
-      "notes": "app/layout.tsx, event-managers, photo-booth-hire-cardiff, blog/[slug]."
+      "done": true,
+      "notes": "Done: meta keywords removed from the root layout, /event-managers, the Cardiff page and blog posts. The schema.org 'keywords' property inside the blog JSON-LD is kept: it is valid structured data, not the meta tag."
     },
     {
       "id": "S6",
@@ -89,7 +89,8 @@
       "id": "S13",
       "title": "301 /services to /events, remove from sitemap",
       "session": 1,
-      "done": false
+      "done": true,
+      "notes": "Done: /services and /services.html redirect permanently (308, which Google treats like 301; matches the other redirects) to /events. Route deleted and removed from the sitemap. Graduation copy saved in docs/seo-plan/notes-graduation-copy.md for page A."
     },
     {
       "id": "S14",
@@ -163,7 +164,8 @@
       "id": "A",
       "title": "New page /events/graduations",
       "session": 2,
-      "done": false
+      "done": false,
+      "notes": "Use docs/seo-plan/notes-graduation-copy.md (copy from the removed /services page), then delete that file."
     },
     {
       "id": "B",

@@ -39,8 +39,6 @@ export const metadata: Metadata = {
   },
   description:
     "All-inclusive photo booth hire in Swansea and South Wales. Selfie Pod, Glam and Enclosed booths with attendant and unlimited prints. Booking 2027 now.",
-  keywords:
-    "photo booth hire Swansea, photo booth Cardiff, wedding photo booth Swansea, prom photo booth South Wales, corporate event photo booth, Selfie Pod, Glam Booth, Enclosed Booth",
   alternates: {
     canonical: SITE_URL,
   },

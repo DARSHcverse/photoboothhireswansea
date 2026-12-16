@@ -74,7 +74,14 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/services.html",
-        destination: "https://www.photoboothhireswansea.co.uk/services",
+        destination: "https://www.photoboothhireswansea.co.uk/events",
+        permanent: true,
+      },
+      // /services repeated /events and nothing linked to it. Its graduation
+      // copy moves to /events/graduations.
+      {
+        source: "/services",
+        destination: "https://www.photoboothhireswansea.co.uk/events",
         permanent: true,
       },
       // The testimonials page was removed; send it and its legacy URL to the

@@ -45,7 +45,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: { absolute: `${post.title} | Photo Booth Hire Swansea` },
     description: post.description,
-    keywords: post.keywords.join(", "),
     alternates: { canonical: url },
     openGraph: {
       type: "article",

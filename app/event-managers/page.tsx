@@ -14,8 +14,6 @@ export const metadata: Metadata = {
   },
   description:
     "One photo booth supplier for your whole South Wales calendar: one quote, priority dates, one invoice and a single contact. Ask about 2027 bookings.",
-  keywords:
-    "photo booth supplier event managers, trade photo booth hire wales, event planner photo booth swansea, agency photo booth cardiff",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",

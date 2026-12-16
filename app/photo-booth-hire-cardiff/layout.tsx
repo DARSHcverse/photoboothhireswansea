@@ -16,8 +16,6 @@ export const metadata: Metadata = {
   title: { absolute: "Photo Booth Hire Cardiff & the Vale | From £250" },
   description:
     "Photo booth hire in Cardiff, Penarth and the Vale. Selfie Pod, Glam and Enclosed booths, attendant included. From £250, travel quoted upfront.",
-  keywords:
-    "photo booth hire Cardiff, Cardiff photo booth, wedding photo booth Cardiff, corporate photo booth Cardiff Bay, photo booth Penarth, photo booth Barry",
   alternates: {
     canonical: PAGE_URL,
   },
