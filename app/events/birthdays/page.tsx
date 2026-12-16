@@ -6,6 +6,7 @@ import Link from "next/link";
 import PageHero from "../../components/PageHero";
 import PriceTable from "../../components/PriceTable";
 import { useReveal } from "../../components/useReveal";
+import { FAQS as faqs } from "./faqs";
 
 const introBullets = [
   "Fun themed props matched to your party theme and age group",
@@ -25,24 +26,6 @@ const includedItems = [
   "Choice of backdrop to match the party theme",
 ];
 
-const faqs = [
-  {
-    q: "What size venue do you need for a photo booth?",
-    a: "We recommend a clear flat space of at least 3m x 3m for the booth and backdrop plus room for a short queue. The booth works in homes, village halls, hotel function rooms and marquees across South Wales.",
-  },
-  {
-    q: "Can we choose a theme for the props and strip?",
-    a: "Yes — let us know your party theme when booking and we will tailor the props selection and photo strip design to match.",
-  },
-  {
-    q: "How far in advance should I book for a birthday?",
-    a: "Weekend dates especially Saturdays book up fast. We recommend booking at least 6 to 8 weeks in advance for birthday parties, and longer for summer and December dates.",
-  },
-  {
-    q: "Do you travel to birthday parties outside Swansea?",
-    a: "Yes, we cover all of South Wales including Cardiff, Bridgend, Neath, Llanelli, Barry and surrounding areas.",
-  },
-];
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",

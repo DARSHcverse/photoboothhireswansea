@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import { JsonLd } from "../../components/JsonLd";
+import { BUSINESS_NAME } from "@/config/site";
 import {
   formatPostDate,
   getAllPostMeta,
@@ -90,12 +91,12 @@ export default async function BlogPostPage({ params }: Props) {
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     author: {
       "@type": "Organization",
-      name: "Photo Booth Hire Swansea",
+      name: BUSINESS_NAME,
       url: SITE_URL,
     },
     publisher: {
       "@type": "Organization",
-      name: "Photo Booth Hire Swansea",
+      name: BUSINESS_NAME,
       url: SITE_URL,
       logo: {
         "@type": "ImageObject",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { JsonLd } from "../components/JsonLd";
-import { EMAIL, PHONE_CALL } from "@/config/site";
+import { faqPageSchema, serviceSchema } from "@/lib/schema";
+import { FAQS } from "./faqs";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 const CARDIFF_DOMAIN = "https://www.photoboothhirecardiff.co.uk";
@@ -32,56 +33,18 @@ export const metadata: Metadata = {
 };
 
 /**
- * Cardiff-specific structured data.
- *
- * The root layout's LocalBusiness is named "Photo Booth Hire Swansea", which
- * gives Google no signal that this page serves Cardiff. These describe the
- * Cardiff service explicitly, and `areaServed` mirrors the areas the page
- * itself actually names.
+ * Cardiff-specific structured data. The root layout's LocalBusiness is the
+ * Swansea business; this Service tells Google the same business serves
+ * Cardiff, and `areaServed` mirrors the areas the page itself names.
  */
-const cardiffServiceSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  serviceType: "Photo Booth Hire",
+const cardiffServiceNode = serviceSchema({
   name: "Photo Booth Hire Cardiff",
+  serviceType: "Photo Booth Hire",
   description:
-    "Professional photo booth hire in Cardiff and the surrounding South Wales area for weddings, corporate events, proms and parties.",
+    "Photo booth hire in Cardiff and the surrounding South Wales area for weddings, corporate events, proms and parties.",
   url: PAGE_URL,
-  areaServed: [
-    { "@type": "City", name: "Cardiff" },
-    { "@type": "Place", name: "Cardiff Bay" },
-    { "@type": "Place", name: "Penarth" },
-    { "@type": "Place", name: "Barry" },
-    { "@type": "Place", name: "Caerphilly" },
-    { "@type": "Place", name: "Pontypridd" },
-    { "@type": "Place", name: "Vale of Glamorgan" },
-  ],
-  provider: {
-    "@type": "LocalBusiness",
-    name: "Photo Booth Hire Swansea",
-    url: SITE_URL,
-    telephone: PHONE_CALL.e164,
-    email: EMAIL,
-    image: `${SITE_URL}/og-image.png`,
-    areaServed: "South Wales",
-  },
-  offers: [
-    {
-      "@type": "Offer",
-      name: "Selfie Pod 2 Hours",
-      price: "250",
-      priceCurrency: "GBP",
-      availability: "https://schema.org/InStock",
-    },
-    {
-      "@type": "Offer",
-      name: "Glam Booth 2 Hours",
-      price: "300",
-      priceCurrency: "GBP",
-      availability: "https://schema.org/InStock",
-    },
-  ],
-};
+  areaServed: ["Cardiff", "Cardiff Bay", "Penarth", "Barry", "Caerphilly", "Pontypridd", "Vale of Glamorgan"],
+});
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -100,7 +63,7 @@ const breadcrumbSchema = {
 export default function CardiffLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <JsonLd data={[cardiffServiceSchema, breadcrumbSchema]} />
+      <JsonLd data={[cardiffServiceNode, faqPageSchema(FAQS), breadcrumbSchema]} />
       {children}
     </>
   );

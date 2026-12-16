@@ -22,3 +22,6 @@ The values that code reads live in `config/site.ts`.
 
 ## Not for the site, for Darshan
 - Check that the `RESEND_TO_EMAIL` environment variable on Vercel is photoboothhireswansea@gmail.com, so enquiry emails go to the right inbox. The code falls back to `RESEND_FROM_EMAIL` if it is unset.
+
+## Extra prints (answered 17 December 2026)
+Keep "Extra prints" in the package lists. Every session gets its unlimited prints as normal: each photo session prints 2 strips (one 4x6 print cut into two 2x6 strips), and guests can queue again for as many sessions as they like. "Extra prints" means that on packages that list it, if a guest asks for more copies of a strip they already printed, we print them. On packages without it, we don't reprint copies of an earlier session.

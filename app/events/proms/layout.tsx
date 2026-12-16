@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { JsonLd } from "../../components/JsonLd";
-import { PHONE_CALL } from "@/config/site";
+import { eventBreadcrumb, faqPageSchema, serviceSchema } from "@/lib/schema";
+import { FAQS } from "./faqs";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 const PAGE_URL = `${SITE_URL}/events/proms`;
@@ -23,53 +24,17 @@ export const metadata: Metadata = {
 };
 
 
-const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  serviceType: "Prom Photo Booth Hire",
+const serviceNode = serviceSchema({
   name: "Prom Photo Booth Hire Swansea",
+  serviceType: "Prom Photo Booth Hire",
   description: "Prom and school event photo booth hire in Swansea and South Wales.",
-  areaServed: ["Swansea", "Cardiff", "South Wales"],
-  provider: {
-    "@type": "LocalBusiness",
-    name: "Photo Booth Hire Swansea",
-    telephone: PHONE_CALL.e164,
-  },
-  offers: {
-    "@type": "Offer",
-    price: "250",
-    priceCurrency: "GBP",
-    description: "From £250 for 2 hours",
-  },
-};
-
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    // TODO(confirm): DBS checks not in place yet (COMPLIANCE.dbsChecked in config/site.ts). Do not claim until done.
-    {
-      "@type": "Question",
-      name: "How far in advance should schools book?",
-      acceptedAnswer: { "@type": "Answer", text: "Prom dates fill up fast — especially May, June and July which is peak prom season in Wales. We recommend booking at least 3 to 6 months in advance to secure your date." },
-    },
-    {
-      "@type": "Question",
-      name: "Can we have the school logo on the photo strip?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes — custom photo strip design is included in every package. We can include your school name, crest, year group and prom theme on every print." },
-    },
-    {
-      "@type": "Question",
-      name: "Do you cover schools outside Swansea?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes, we cover schools across South Wales including Cardiff, Bridgend, Neath, Port Talbot, Llanelli, Caerphilly and surrounding areas." },
-    },
-  ],
-};
+  url: PAGE_URL,
+});
 
 export default function PromsLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <JsonLd data={[serviceSchema, faqSchema]} />
+      <JsonLd data={[serviceNode, faqPageSchema(FAQS), eventBreadcrumb("Prom Photo Booth Hire", PAGE_URL)]} />
       {children}
     </>
   );

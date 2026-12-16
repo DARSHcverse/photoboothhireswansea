@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import HomeContent from "./HomeContent";
 import { JsonLd } from "./components/JsonLd";
+import { serviceSchema } from "@/lib/schema";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 
@@ -21,30 +22,18 @@ export const metadata: Metadata = {
   },
 };
 
-const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
+const serviceNode = serviceSchema({
+  name: "Photo Booth Hire Swansea",
   serviceType: "Photo Booth Hire",
-  provider: {
-    "@type": "LocalBusiness",
-    name: "Photo Booth Hire Swansea",
-  },
-  areaServed: "South Wales",
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Photo Booth Packages",
-    itemListElement: [
-      { "@type": "Offer", name: "Selfie Pod 2 Hours", price: "250", priceCurrency: "GBP" },
-      { "@type": "Offer", name: "Glam Booth 2 Hours", price: "300", priceCurrency: "GBP" },
-      { "@type": "Offer", name: "Enclosed Booth 2 Hours", price: "250", priceCurrency: "GBP" },
-    ],
-  },
-};
+  description:
+    "Selfie Pod, Glam and Enclosed photo booth hire in Swansea and South Wales, with an attendant and unlimited prints.",
+  url: SITE_URL,
+});
 
 export default function HomePage() {
   return (
     <>
-      <JsonLd data={serviceSchema} />
+      <JsonLd data={serviceNode} />
       <HomeContent />
     </>
   );

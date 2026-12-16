@@ -41,8 +41,8 @@
       "id": "S6",
       "title": "JSON-LD: sitewide LocalBusiness; Service, FAQPage and BreadcrumbList on event and location pages",
       "session": 1,
-      "done": false,
-      "notes": "Partly exists: LocalBusiness in app/layout.tsx, Service and FAQPage in each events/*/layout.tsx. Needs correcting and BreadcrumbList."
+      "done": true,
+      "notes": "Done. lib/schema.ts builds every node from config/site.ts, lib/pricing.ts and each page's faqs.ts. LocalBusiness (@id SITE_URL/#business) in the root layout; Service nodes point to it by @id and list 12 offers from PRICES. FAQPage on the six event pages, /faq and Cardiff, from the same FAQS array the page renders. BreadcrumbList Home > Events > page. New event pages: add faqs.ts and use serviceSchema, faqPageSchema(FAQS) and eventBreadcrumb in the layout. Location pages: use breadcrumbSchema Home > Photo Booth Hire South Wales (page L) > page once L exists; Cardiff stays Home > Cardiff. Not done on purpose: home FAQ has no FAQPage (not in the brief); openingHours left out until enquiry hours are confirmed."
     },
     {
       "id": "S7",

@@ -4,7 +4,7 @@ import Image from "next/image";
 import PageHero from "../components/PageHero";
 import { JsonLd } from "../components/JsonLd";
 import { SITE_URL } from "../../lib/blog";
-import { PHONE_CALL } from "@/config/site";
+import { BUSINESS_REF } from "@/lib/schema";
 
 const PAGE_URL = `${SITE_URL}/event-managers`;
 
@@ -135,12 +135,7 @@ const serviceSchema = {
     "Llanelli",
     "Vale of Glamorgan",
   ],
-  provider: {
-    "@type": "LocalBusiness",
-    name: "Photo Booth Hire Swansea",
-    telephone: PHONE_CALL.e164,
-    url: SITE_URL,
-  },
+  provider: BUSINESS_REF,
   audience: {
     "@type": "BusinessAudience",
     name: "Event managers, planners and agencies",

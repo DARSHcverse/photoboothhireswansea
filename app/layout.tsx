@@ -9,7 +9,7 @@ import WhatsAppButton from "./components/WhatsAppButton";
 import { Analytics } from "@vercel/analytics/next";
 import CookieConsent from "./components/CookieConsent";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { EMAIL, PHONE_CALL } from "@/config/site";
+import { localBusinessSchema } from "@/lib/schema";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 
@@ -79,47 +79,6 @@ export const metadata: Metadata = {
   },
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  name: "Photo Booth Hire Swansea",
-  alternateName: "PBH Swansea",
-  description:
-    "Professional photo booth hire in Swansea and South Wales for weddings, corporate events, proms and parties.",
-  url: SITE_URL,
-  logo: `${SITE_URL}/favicon_io/android-chrome-512x512.png`,
-  image: `${SITE_URL}/og-image.png`,
-  telephone: PHONE_CALL.e164,
-  email: EMAIL,
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Swansea",
-    addressRegion: "Wales",
-    addressCountry: "GB",
-  },
-  areaServed: [
-    "Swansea",
-    "Cardiff",
-    "South Wales",
-    "Bridgend",
-    "Neath",
-    "Port Talbot",
-    "Llanelli",
-    "Barry",
-    "Penarth",
-    "Caerphilly",
-    "Pontypridd",
-  ],
-  priceRange: "££",
-  currenciesAccepted: "GBP",
-  paymentAccepted: "Cash, Credit Card",
-  openingHours: "Mo-Su 09:00-21:00",
-  sameAs: [
-    "https://www.instagram.com/photoboothhireswansea/",
-    "https://www.photoboothhirecardiff.co.uk",
-  ],
-};
-
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
@@ -139,7 +98,7 @@ export default function RootLayout({
         />
       </head>
       <body>
-        <JsonLd data={localBusinessSchema} />
+        <JsonLd data={localBusinessSchema()} />
         <RevealInit />
         <Navbar />
         {children}

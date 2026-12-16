@@ -3,7 +3,7 @@ import PageHero from "../components/PageHero";
 import { JsonLd } from "../components/JsonLd";
 import { getAllPostMeta, SITE_URL } from "../../lib/blog";
 import BlogIndex from "./BlogIndex";
-import { PHONE_CALL } from "@/config/site";
+import { BUSINESS_REF } from "@/lib/schema";
 
 const PAGE_URL = `${SITE_URL}/blog`;
 
@@ -41,11 +41,7 @@ export default function BlogPage() {
     description:
       "Planning guides, booth comparisons and news for photo booth hire across Swansea and South Wales.",
     url: PAGE_URL,
-    publisher: {
-      "@type": "LocalBusiness",
-      name: "Photo Booth Hire Swansea",
-      telephone: PHONE_CALL.e164,
-    },
+    publisher: BUSINESS_REF,
     blogPost: posts.map((post) => ({
       "@type": "BlogPosting",
       headline: post.title,

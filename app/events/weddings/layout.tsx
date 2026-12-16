@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { JsonLd } from "../../components/JsonLd";
-import { PHONE_CALL } from "@/config/site";
+import { eventBreadcrumb, faqPageSchema, serviceSchema } from "@/lib/schema";
+import { FAQS } from "./faqs";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/events/weddings";
 
@@ -21,57 +22,17 @@ export const metadata: Metadata = {
   },
 };
 
-const weddingServiceSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  serviceType: "Wedding Photo Booth Hire",
+const serviceNode = serviceSchema({
   name: "Wedding Photo Booth Hire Swansea",
+  serviceType: "Wedding Photo Booth Hire",
   description: "Elegant wedding photo booth hire in Swansea and South Wales",
-  areaServed: ["Swansea", "Cardiff", "South Wales"],
-  provider: {
-    "@type": "LocalBusiness",
-    name: "Photo Booth Hire Swansea",
-    telephone: PHONE_CALL.e164,
-  },
-  offers: {
-    "@type": "Offer",
-    price: "250",
-    priceCurrency: "GBP",
-    description: "From £250 for 2 hours",
-  },
-};
-
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "How long should I hire a wedding photo booth?",
-      acceptedAnswer: { "@type": "Answer", text: "Most Swansea weddings book 3 to 4 hours, starting after the wedding breakfast when guests are relaxed and the dance floor opens. A 4-hour package gives you the most activity and includes a guest book." },
-    },
-    {
-      "@type": "Question",
-      name: "Can we customise the photo strip design?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes — every package includes a custom photo strip design. We work with you before the event to create a layout that matches your wedding theme, colours and style." },
-    },
-    {
-      "@type": "Question",
-      name: "Do you cover wedding venues outside Swansea?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes, we cover all of South Wales including Cardiff, Bridgend, Neath, Port Talbot, Llanelli, Barry, Penarth and the Vale of Glamorgan. Get in touch to confirm your venue." },
-    },
-    {
-      "@type": "Question",
-      name: "Is the attendant included in wedding packages?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes, a professional attendant is included in every package. On 4 and 5 hour packages, a male or female attendant is available." },
-    },
-  ],
-};
+  url: PAGE_URL,
+});
 
 export default function WeddingsLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <JsonLd data={[weddingServiceSchema, faqSchema]} />
+      <JsonLd data={[serviceNode, faqPageSchema(FAQS), eventBreadcrumb("Wedding Photo Booth Hire", PAGE_URL)]} />
       {children}
     </>
   );

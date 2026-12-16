@@ -12,6 +12,22 @@ export const LAUNCH_DATE_ISO = "2027-03-01";
 
 export const BUSINESS_NAME = "Photobooth Hire Swansea";
 
+/** The main site's canonical origin (no trailing slash). */
+export const SITE_URL = "https://www.photoboothhireswansea.co.uk";
+
+/** Areas we serve, for the LocalBusiness schema. Travel is free within 25 miles of Swansea. */
+export const AREAS_SERVED = [
+  "Swansea",
+  "Gower",
+  "Mumbles",
+  "Neath",
+  "Port Talbot",
+  "Llanelli",
+  "Carmarthenshire",
+  "Bridgend",
+  "Cardiff",
+] as const;
+
 /** The only correct address. Do not reintroduce photoboothhireinwales@. */
 export const EMAIL = "photoboothhireswansea@gmail.com";
 
