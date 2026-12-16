@@ -1,0 +1,48 @@
+{
+  "brief": "docs/seo-plan/brief-1-launch-spring-summer.md",
+  "rules": "Set done to true only after the item is built and the build passes. Never delete items. Notes record what the code already had when the plan was made (16 December 2026).",
+  "items": [
+    { "id": "S1", "title": "PRE_LAUNCH switch in one config file", "session": 1, "done": false, "notes": "Strings in HomeContent.tsx, Navbar.tsx, gallery/layout.tsx, faq, event-managers, packages, quickquote, one blog post." },
+    { "id": "S2", "title": "Footer year from new Date().getFullYear()", "session": 1, "done": false },
+    { "id": "S3", "title": "robots.txt: drop /_next/ and Host, keep /api/, handle /pay and /booking", "session": 1, "done": false, "notes": "Robots is app/robots.ts. Commit 6e09069 already stopped robots blocking /pay's noindex." },
+    { "id": "S4", "title": "Sitemap lastmod from real change dates, drop /services, add new pages", "session": 1, "done": false, "notes": "app/sitemap.ts uses buildDate for static pages." },
+    { "id": "S5", "title": "Remove meta keywords from every page", "session": 1, "done": false, "notes": "app/layout.tsx, event-managers, photo-booth-hire-cardiff, blog/[slug]." },
+    { "id": "S6", "title": "JSON-LD: sitewide LocalBusiness; Service, FAQPage and BreadcrumbList on event and location pages", "session": 1, "done": false, "notes": "Partly exists: LocalBusiness in app/layout.tsx, Service and FAQPage in each events/*/layout.tsx. Needs correcting and BreadcrumbList." },
+    { "id": "S7", "title": "One prices data file and a reusable PriceTable component", "session": 1, "done": false, "notes": "Prices already live in lib/pricing.ts. Component still to build." },
+    { "id": "S8", "title": "Packages inclusions wording, 5-hour list, gallery-from-3-hours FAQ, deposit", "session": 1, "done": false },
+    { "id": "S9", "title": "Phone numbers in site config, one confirmed number everywhere", "session": 1, "done": false, "notes": "Also two emails in use: photoboothhireinwales@ and photoboothhireswansea@. Confirm with Darshan." },
+    { "id": "S10", "title": "Cardiff and South Wales footer links, canonicals and og:site_name per domain", "session": 1, "done": false },
+    { "id": "S11", "title": "Trust claims: Melbourne stats, gallery intro, DBS/insurance/PAT TODO(confirm)", "session": 1, "done": false },
+    { "id": "S12", "title": "Remove offer wording (loyalty, trade rates, pricing locked in)", "session": 1, "done": false },
+    { "id": "S13", "title": "301 /services to /events, remove from sitemap", "session": 1, "done": false },
+    { "id": "S14", "title": "Accessibility: hero alt, call icon aria-label, FAQ h3, lang en-GB", "session": 1, "done": false },
+    { "id": "S15", "title": "Internal links: /events seasonal grid, footer Areas and Events columns", "session": 1, "done": false },
+    { "id": "S16", "title": "Seasonal 'Popular right now' homepage block from seasons config", "session": 1, "done": false },
+    { "id": "S17", "title": "Welsh-language strip line (only if Darshan confirms)", "session": 1, "done": false },
+
+    { "id": "U-home", "title": "Update home page title, meta, seasonal block, location links", "session": 2, "done": false },
+    { "id": "U-weddings", "title": "Rewrite /events/weddings body", "session": 2, "done": false },
+    { "id": "U-proms", "title": "Refocus /events/proms on Year 11 and sixth form", "session": 2, "done": false },
+    { "id": "U-birthdays", "title": "Make /events/birthdays a hub", "session": 2, "done": false },
+    { "id": "U-corporate", "title": "Add summer parties and awards sections to /events/corporate", "session": 2, "done": false },
+    { "id": "U-packages", "title": "/packages: apply S7 and S8", "session": 2, "done": false },
+    { "id": "U-faq", "title": "/faq: area, Welsh strip and 2028 questions with FAQPage schema", "session": 2, "done": false },
+
+    { "id": "A", "title": "New page /events/graduations", "session": 2, "done": false },
+    { "id": "B", "title": "New page /events/year-6-leavers", "session": 2, "done": false },
+    { "id": "C", "title": "New page /events/18th-birthday", "session": 2, "done": false },
+    { "id": "D", "title": "New page /events/21st-birthday", "session": 2, "done": false },
+    { "id": "E", "title": "New page /events/rugby-club-presentation-nights", "session": 2, "done": false },
+    { "id": "F", "title": "New page /events/christenings-and-communions", "session": 2, "done": false },
+    { "id": "G", "title": "New page /events/eid", "session": 2, "done": false },
+    { "id": "H", "title": "New page /events/summer-parties", "session": 2, "done": false },
+    { "id": "I", "title": "New page /events/engagement-parties", "session": 2, "done": false },
+    { "id": "J", "title": "New page /photo-booth-hire-gower", "session": 2, "done": false },
+    { "id": "K", "title": "New page /photo-booth-hire-neath-port-talbot", "session": 2, "done": false },
+    { "id": "L", "title": "New page /photo-booth-hire-south-wales (areas hub)", "session": 2, "done": false },
+    { "id": "M", "title": "New page /photo-booth-hire-llanelli", "session": 2, "done": false },
+    { "id": "N", "title": "New page /photo-booth-hire-bridgend", "session": 2, "done": false },
+
+    { "id": "BLOG", "title": "Prom and leavers' checklist post; flag 2027-wedding-season post for March review", "session": 2, "done": false }
+  ]
+}
