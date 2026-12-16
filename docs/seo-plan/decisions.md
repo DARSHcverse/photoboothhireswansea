@@ -1,0 +1,24 @@
+# Darshan's answers to the brief's [confirm] items (16 December 2026)
+
+These override the brief. Where the brief says "[confirm with Darshan]", use this file.
+The values that code reads live in `config/site.ts`.
+
+1. **Phone: two numbers, two jobs.**
+   - Calls: 07544 193175, labelled "Call us". Used for tel: links and the schema `telephone` field.
+   - WhatsApp: 07351 799563, labelled "WhatsApp us" (WhatsApp Business). Used only for WhatsApp links.
+2. **Email:** photoboothhireswansea@gmail.com is the only correct address. photoboothhireinwales@gmail.com must not appear anywhere.
+3. **DBS: not in place yet.** Sorted once Darshan is in the UK. Never claim it as done.
+4. **Public liability insurance and PAT testing: not in place yet.** Same rule.
+   - Keep any mention low-key: at most one small line of plain text in the FAQ or footer. No badges, bold, headings or trust bar.
+   - Keep `TODO(confirm)` comments so the wording can be upgraded as each one is done (flags in `COMPLIANCE`, config/site.ts).
+5. **VAT: not VAT registered.** Remove "VAT included" and "VAT invoice" everywhere; just show prices. Never mention VAT.
+6. **Deposit: none needed to book.** `DEPOSIT = 0` in config. It would be £50 if one is ever introduced; never show £50 on the site.
+7. **Kit:** the Glam Booth and the Enclosed Booth both come to the UK; keep them. The attendant choice is real: say "male or female attendant available". Never say who the attendant is.
+8. **Set-ups and extras:**
+   - **Outdoor:** no open-air set-ups. Outdoors only under a tent or marquee, on stable, level ground, never on sand or beaches. Indoor venues, covered outdoor decks and gardens with a tent are fine. Phrase it politely as a venue requirement (the kit is high value). Remove or reword any beach set-up claims.
+   - **Strip wording:** any wording and design the client wants, including Welsh or bilingual. Say it plainly (no TODO).
+   - **Women-only space for Eid:** offered. Show this as a clearly visible highlighted callout, not small print:
+     > We arrive 1 hour before your event to set up. Set-up may include a male team member, who leaves once the booth is ready. A female attendant then runs the booth for the whole event.
+
+## Not for the site, for Darshan
+- Check that the `RESEND_TO_EMAIL` environment variable on Vercel is photoboothhireswansea@gmail.com, so enquiry emails go to the right inbox. The code falls back to `RESEND_FROM_EMAIL` if it is unset.
