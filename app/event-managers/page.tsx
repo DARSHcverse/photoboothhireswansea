@@ -5,6 +5,7 @@ import PageHero from "../components/PageHero";
 import { JsonLd } from "../components/JsonLd";
 import { SITE_URL } from "../../lib/blog";
 import { BUSINESS_REF } from "@/lib/schema";
+import { BUSINESS_NAME } from "@/config/site";
 
 const PAGE_URL = `${SITE_URL}/event-managers`;
 
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Photo Booth Supplier for Event Managers | S. Wales",
     description:
       "One photo booth supplier for your whole South Wales calendar: one quote, priority dates, one invoice and a single contact. Ask about 2027 bookings.",

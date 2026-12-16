@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import PageHero from "../components/PageHero";
+import { BUSINESS_NAME } from "@/config/site";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/photobooths";
 
@@ -12,7 +13,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Photo Booth Types for Hire in Swansea | PBH",
     description:
       "Compare our Selfie Pod, Glam Booth and Enclosed Booth: looks, space, prices and best events. Swansea and South Wales photo booth hire from £250.",

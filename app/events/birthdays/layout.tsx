@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd } from "../../components/JsonLd";
 import { eventBreadcrumb, faqPageSchema, serviceSchema } from "@/lib/schema";
 import { FAQS } from "./faqs";
+import { BUSINESS_NAME } from "@/config/site";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/events/birthdays";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Birthday Party Photo Booth Hire Swansea",
     description:
       "Photo booth hire for 18th, 21st, 30th, 40th and 50th birthdays in Swansea and South Wales. Props, instant prints and attendant included. From £250.",

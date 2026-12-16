@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import Logo from "./Logo";
-import { PRE_LAUNCH } from "@/config/site";
+import { PRE_LAUNCH, BUSINESS_NAME } from "@/config/site";
 
 const navLinks = [
   { href: "/",             label: "Homepage" },
@@ -214,7 +214,7 @@ export default function Navbar() {
             {/* Contact icon */}
             <Link
               href="/contact"
-              aria-label="Contact Photo Booth Hire Swansea"
+              aria-label={`Contact ${BUSINESS_NAME}`}
               className="flex items-center justify-center w-[42px] h-[42px] rounded-full ml-1 transition-all duration-200"
               style={{
                 background: "rgba(255,255,255,0.06)",

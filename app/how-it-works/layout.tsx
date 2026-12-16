@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BUSINESS_NAME } from "@/config/site";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/how-it-works";
 
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "How It Works | Photo Booth Hire Swansea",
     description: "How to book a photo booth in Swansea. Simple three step process — enquire, confirm, enjoy. Photo Booth Hire Swansea.",
     url: PAGE_URL,

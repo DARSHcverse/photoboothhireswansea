@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import PageHero from "../components/PageHero";
+import { BUSINESS_NAME } from "@/config/site";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/backdrop";
 
@@ -12,7 +13,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Photo Booth Backdrops | Swansea & South Wales",
     description: "Choose your photo booth backdrop: standard backdrop included, with sequin, floral and specialist upgrades. See options for Swansea and South Wales events.",
     url: PAGE_URL,

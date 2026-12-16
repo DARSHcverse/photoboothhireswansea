@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import HomeContent from "./HomeContent";
 import { JsonLd } from "./components/JsonLd";
 import { serviceSchema } from "@/lib/schema";
+import { BUSINESS_NAME } from "@/config/site";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Photo Booth Hire Swansea & South Wales | PBH",
     description:
       "All-inclusive photo booth hire in Swansea and South Wales. Selfie Pod, Glam and Enclosed booths with attendant and unlimited prints. Booking 2027 now.",

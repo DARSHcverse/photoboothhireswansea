@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PRE_LAUNCH } from "@/config/site";
+import { PRE_LAUNCH, BUSINESS_NAME } from "@/config/site";
 
 const DESCRIPTION = PRE_LAUNCH
   ? "Example photo booth prints and setups. Current photos are from our sister business, The Shan Booth, Australia. UK event photos added from March 2027."
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Photo Booth Gallery | Example Event Photos | PBH",
     description: DESCRIPTION,
     url: PAGE_URL,

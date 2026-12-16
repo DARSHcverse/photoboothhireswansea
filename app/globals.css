@@ -669,6 +669,8 @@
 
   /* FAQ item */
   .faq-item { overflow: hidden; border-radius: var(--radius-lg); }
+  /* FAQ questions are <h3> for structure; keep the button's own look. */
+  .faq-q { margin: 0; font: inherit; letter-spacing: inherit; }
   .faq-answer {
     max-height: 0;
     overflow: hidden;

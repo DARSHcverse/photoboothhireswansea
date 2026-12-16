@@ -10,6 +10,7 @@ import { Analytics } from "@vercel/analytics/next";
 import CookieConsent from "./components/CookieConsent";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { localBusinessSchema } from "@/lib/schema";
+import { BUSINESS_NAME } from "@/config/site";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 
@@ -55,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Photo Booth Hire Swansea & South Wales | PBH",
     description:
       "All-inclusive photo booth hire in Swansea and South Wales. Selfie Pod, Glam and Enclosed booths with attendant and unlimited prints. Booking 2027 now.",
@@ -84,7 +85,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
-      lang="en"
+      lang="en-GB"
       data-scroll-behavior="smooth"
       className={`${manrope.variable} ${plusJakarta.variable}`}
       style={{ fontFamily: "var(--font-manrope, 'Manrope', sans-serif)" }}

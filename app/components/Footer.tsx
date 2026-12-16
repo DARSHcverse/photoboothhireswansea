@@ -19,10 +19,12 @@ const navLinks = [
   { href: "/blog",         label: "Blog" },
 ];
 
+// TODO(page L): add { href: "/photo-booth-hire-south-wales", label: "Photo Booth Hire South Wales" }
+// once that page exists. Until then there is no South Wales link: it used to
+// point at the Cardiff page, which is a different page with a different name.
 const areas = [
-  { href: "/",                            label: "Photo Booth Hire Swansea" },
-  { href: "/photo-booth-hire-cardiff",    label: "Photo Booth Hire Cardiff",      title: "Photo Booth Hire Cardiff — photoboothhirecardiff.co.uk" },
-  { href: "/photo-booth-hire-cardiff",    label: "Photo Booth Hire South Wales" },
+  { href: "/",                                      label: "Photo Booth Hire Swansea" },
+  { href: "https://www.photoboothhirecardiff.co.uk", label: "Photo Booth Hire Cardiff" },
 ];
 
 const eventsLinks = [
@@ -97,7 +99,7 @@ export default function Footer() {
             </p>
             <div className="mt-4 grid gap-2 text-sm" style={{ color: "var(--color-fg-muted)" }}>
               <div className="flex items-center gap-2">
-                <span>📧</span>
+                <span aria-hidden="true">📧</span>
                 <a
                   href={`mailto:${EMAIL}`}
                   className="hover:text-white transition-colors duration-200"
@@ -128,7 +130,7 @@ export default function Footer() {
                   {PHONE_WHATSAPP.label}: {PHONE_WHATSAPP.display}
                 </a>
               </div>
-              <div className="flex items-center gap-2"><span>📍</span><span>Swansea, Wales, UK</span></div>
+              <div className="flex items-center gap-2"><span aria-hidden="true">📍</span><span>Swansea, Wales, UK</span></div>
             </div>
           </div>
 
@@ -153,11 +155,10 @@ export default function Footer() {
           <div>
             <span className="eyebrow">Areas We Cover</span>
             <div className="grid gap-2 mt-1">
-              {areas.map(({ href, label, title }) => (
+              {areas.map(({ href, label }) => (
                 <Link
                   key={label}
                   href={href}
-                  title={title}
                   className="text-sm transition-colors duration-200 hover:text-white"
                   style={{ color: "var(--color-fg-muted)" }}
                 >

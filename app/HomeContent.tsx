@@ -92,13 +92,13 @@ export default function HomePage() {
       <section className="home-hero">
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "100%" }}>
           <div className="hero-stage">
-            <div className="hero-slides" aria-hidden="true">
+            <div className="hero-slides">
               {/* Slide 1 is the LCP element: a real <img> with priority so it
                   is preloaded with fetchpriority="high". */}
               <div className={`hero-slide hero-slide--img${slide === 0 ? " is-active" : ""}`}>
                 <Image
                   src={heroSlides[0]}
-                  alt=""
+                  alt="Party guests in hats and novelty glasses posing together in a photo booth"
                   fill
                   priority
                   sizes="100vw"
@@ -434,24 +434,27 @@ export default function HomePage() {
                   boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.05), 0 14px 34px rgba(0,0,0,0.2)",
                 }}
               >
-                <button
-                  className="w-full flex items-center justify-between gap-4 px-5 py-5 text-left border-0 bg-transparent"
-                  style={{ color: "var(--color-white)", fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)", fontSize: "1rem", fontWeight: 700 }}
-                  aria-expanded={openFaq === i}
-                  onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                >
-                  <span>{q}</span>
-                  <span
-                    className="inline-flex items-center justify-center w-8 h-8 rounded-full shrink-0 transition-transform duration-250"
-                    style={{
-                      color: "var(--color-accent)",
-                      background: "rgba(255,145,76,0.08)",
-                      transform: openFaq === i ? "rotate(45deg)" : "none",
-                    }}
+                <h3 className="faq-q">
+                  <button
+                    className="w-full flex items-center justify-between gap-4 px-5 py-5 text-left border-0 bg-transparent"
+                    style={{ color: "var(--color-white)", fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)", fontSize: "1rem", fontWeight: 700 }}
+                    aria-expanded={openFaq === i}
+                    onClick={() => setOpenFaq(openFaq === i ? null : i)}
                   >
-                    +
-                  </span>
-                </button>
+                    <span>{q}</span>
+                    <span
+                      aria-hidden="true"
+                      className="inline-flex items-center justify-center w-8 h-8 rounded-full shrink-0 transition-transform duration-250"
+                      style={{
+                        color: "var(--color-accent)",
+                        background: "rgba(255,145,76,0.08)",
+                        transform: openFaq === i ? "rotate(45deg)" : "none",
+                      }}
+                    >
+                      +
+                    </span>
+                  </button>
+                </h3>
                 <div
                   className="overflow-hidden transition-all duration-300"
                   style={{ maxHeight: openFaq === i ? "400px" : "0" }}

@@ -69,7 +69,8 @@
       "id": "S10",
       "title": "Cardiff and South Wales footer links, canonicals and og:site_name per domain",
       "session": 1,
-      "done": false
+      "done": true,
+      "notes": "Done. Footer: Cardiff is a plain link to https://www.photoboothhirecardiff.co.uk with no title; the South Wales link is removed until page L exists (it pointed at the Cardiff page). Checked every route on both hosts: shared pages served on the Cardiff domain canonicalise to the Swansea URL; only the Cardiff home canonicalises to the Cardiff domain. og:site_name follows the canonical domain: 'Photo Booth Hire Cardiff' on the Cardiff home, BUSINESS_NAME everywhere else (kept static; no per-request host lookup)."
     },
     {
       "id": "S11",
@@ -96,7 +97,8 @@
       "id": "S14",
       "title": "Accessibility: hero alt, call icon aria-label, FAQ h3, lang en-GB",
       "session": 1,
-      "done": false
+      "done": true,
+      "notes": "Done. <html lang=en-GB>. Hero LCP image alt describes the photo (guests in hats and novelty glasses in a photo booth), slides no longer aria-hidden. Navbar contact icon (opens /contact, does not dial) labelled 'Contact Photobooth Hire Swansea', icon alt=''. Footer emoji aria-hidden. FAQ questions wrapped in <h3 class=faq-q> on home, /faq, /how-it-works, six event pages and Cardiff; the '+' is aria-hidden; computed styles unchanged."
     },
     {
       "id": "S15",
@@ -121,7 +123,8 @@
       "id": "U-home",
       "title": "Update home page title, meta, seasonal block, location links",
       "session": 2,
-      "done": false
+      "done": false,
+      "notes": "The 'Swansea & Surrounding Areas' card in HomeContent links to /photo-booth-hire-cardiff; point it at the location pages / South Wales hub."
     },
     {
       "id": "U-weddings",
@@ -233,7 +236,8 @@
       "id": "L",
       "title": "New page /photo-booth-hire-south-wales (areas hub)",
       "session": 2,
-      "done": false
+      "done": false,
+      "notes": "When built, add it back to the footer areas list in app/components/Footer.tsx (TODO(page L))."
     },
     {
       "id": "M",

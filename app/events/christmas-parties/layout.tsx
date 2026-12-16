@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd } from "../../components/JsonLd";
 import { eventBreadcrumb, faqPageSchema, serviceSchema } from "@/lib/schema";
 import { FAQS } from "./faqs";
+import { BUSINESS_NAME } from "@/config/site";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/events/christmas-parties";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Christmas Party Photo Booth Hire Swansea & Cardiff",
     description:
       "Christmas party photo booth hire across Swansea and Cardiff. Festive backdrops, props, branded prints and attendant. Book Christmas 2027 dates early.",

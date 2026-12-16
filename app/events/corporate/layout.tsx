@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd } from "../../components/JsonLd";
 import { eventBreadcrumb, faqPageSchema, serviceSchema } from "@/lib/schema";
 import { FAQS } from "./faqs";
+import { BUSINESS_NAME } from "@/config/site";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 const PAGE_URL = `${SITE_URL}/events/corporate`;
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Corporate Photo Booth Hire South Wales | Branded",
     description:
       "Branded photo booth hire for corporate events in Swansea and Cardiff. Custom overlays, professional attendant, one clear invoice. From £250.",

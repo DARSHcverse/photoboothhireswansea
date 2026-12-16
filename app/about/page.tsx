@@ -1,6 +1,6 @@
 import Link from "next/link";
 import PageHero from "../components/PageHero";
-import { PRE_LAUNCH } from "@/config/site";
+import { PRE_LAUNCH, BUSINESS_NAME } from "@/config/site";
 
 const DESCRIPTION = PRE_LAUNCH
   ? "Meet Shan, founder of Photo Booth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire launching in March 2027."
@@ -16,7 +16,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "About Us | Founder-Led Photo Booth Hire Swansea",
     description:
       DESCRIPTION,

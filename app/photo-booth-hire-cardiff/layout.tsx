@@ -23,7 +23,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    // The Cardiff domain home: its own site name, matching its canonical domain.
+    siteName: "Photo Booth Hire Cardiff",
     title: "Photo Booth Hire Cardiff & the Vale | From £250",
     description:
       "Photo booth hire in Cardiff, Penarth and the Vale. Selfie Pod, Glam and Enclosed booths, attendant included. From £250, travel quoted upfront.",

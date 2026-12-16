@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PRE_LAUNCH } from "@/config/site";
+import { PRE_LAUNCH, BUSINESS_NAME } from "@/config/site";
 
 // DEPOSIT is 0 in config/site.ts, so this copy must not mention a deposit.
 const TITLE = PRE_LAUNCH
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: TITLE,
     description: DESCRIPTION,
     url: PAGE_URL,

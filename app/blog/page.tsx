@@ -4,6 +4,7 @@ import { JsonLd } from "../components/JsonLd";
 import { getAllPostMeta, SITE_URL } from "../../lib/blog";
 import BlogIndex from "./BlogIndex";
 import { BUSINESS_REF } from "@/lib/schema";
+import { BUSINESS_NAME } from "@/config/site";
 
 const PAGE_URL = `${SITE_URL}/blog`;
 
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Photo Booth Tips, Guides & News | Swansea",
     description:
       "Honest guides to planning a photo booth in Swansea and South Wales: costs, booking timelines, booth comparisons and what to ask suppliers.",

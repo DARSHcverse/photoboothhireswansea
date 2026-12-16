@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd } from "../../components/JsonLd";
 import { eventBreadcrumb, faqPageSchema, serviceSchema } from "@/lib/schema";
 import { FAQS } from "./faqs";
+import { BUSINESS_NAME } from "@/config/site";
 
 const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 const PAGE_URL = `${SITE_URL}/events/proms`;
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Photo Booth Hire Swansea",
+    siteName: BUSINESS_NAME,
     title: "Prom Photo Booth Hire Swansea | Year 11 & Sixth Form",
     description:
       "Prom and graduation photo booth hire for Swansea and South Wales schools. School-branded strips, fast queues, fixed prices. Now booking 2027 proms.",

@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: "article",
       locale: "en_GB",
-      siteName: "Photo Booth Hire Swansea",
+      siteName: BUSINESS_NAME,
       title: post.title,
       description: post.description,
       url,
