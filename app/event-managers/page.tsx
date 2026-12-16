@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     absolute: "Photo Booth Supplier for Event Managers | S. Wales",
   },
   description:
-    "One photo booth supplier for your whole South Wales calendar: block rates, priority dates, one invoice and a single contact. Ask about 2027 bookings.",
+    "One photo booth supplier for your whole South Wales calendar: one quote, priority dates, one invoice and a single contact. Ask about 2027 bookings.",
   keywords:
-    "photo booth supplier event managers, trade photo booth hire wales, event planner photo booth swansea, agency photo booth cardiff, multi event photo booth discount",
+    "photo booth supplier event managers, trade photo booth hire wales, event planner photo booth swansea, agency photo booth cardiff",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     siteName: "Photo Booth Hire Swansea",
     title: "Photo Booth Supplier for Event Managers | S. Wales",
     description:
-      "One photo booth supplier for your whole South Wales calendar: block rates, priority dates, one invoice and a single contact. Ask about 2027 bookings.",
+      "One photo booth supplier for your whole South Wales calendar: one quote, priority dates, one invoice and a single contact. Ask about 2027 bookings.",
     url: PAGE_URL,
     images: [
       {
@@ -47,8 +47,8 @@ const cardStyle = {
 
 const benefits = [
   {
-    title: "Loyalty rates on volume",
-    body: "Place several events with us across a season and you are not paying list price. The rate is agreed up front for the whole block, not negotiated event by event.",
+    title: "One quote for your whole calendar",
+    body: "Send every event you are holding and get one quote back, with one agreed price per event confirmed upfront, not negotiated event by event.",
   },
   {
     title: "Priority on your dates",
@@ -67,14 +67,15 @@ const benefits = [
     body: "We hold dates at no charge while your clients confirm, so you can quote with confidence before anything is signed.",
   },
   {
-    title: "Venue knowledge",
-    body: "We work across Swansea, Cardiff, Bridgend, Neath, Port Talbot and the Vale weekly. Load-in, access and power quirks are already known.",
+    title: "Venue logistics handled",
+    body: "We cover Swansea, Cardiff, Bridgend, Neath, Port Talbot and the Vale, and we check load-in, access and power with each venue before the day.",
   },
 ];
 
 const clientFacing = [
-  "DBS-checked attendant in smart dress for the full hire",
-  "Public liability insurance and PAT certificates from launch, sent straight to your venue",
+  // TODO(confirm): DBS checks not in place yet (COMPLIANCE.dbsChecked in config/site.ts). Do not claim until done.
+  // TODO(confirm): public liability insurance and PAT testing not in place yet (COMPLIANCE in config/site.ts). Do not claim until done.
+  "Attendant in smart dress for the full hire",
   "Custom strip design carrying your client's branding or event identity",
   "Booth built and tested 60–90 minutes before doors, never during",
   "Unlimited prints with copies for everyone in the photo",
@@ -91,7 +92,7 @@ const process = [
   {
     step: "02",
     title: "We quote the block",
-    body: "One rate across the set of events with the loyalty discount applied.",
+    body: "One agreed price per event, confirmed upfront for the whole set.",
   },
   {
     step: "03",
@@ -125,7 +126,7 @@ const serviceSchema = {
   serviceType: "Trade Photo Booth Supply for Event Managers",
   name: "Photo Booth Supply for Event Managers — South Wales",
   description:
-    "Trade photo booth supply for event managers, planners and agencies across South Wales, with loyalty rates on multiple events, priority dates and consolidated invoicing.",
+    "Trade photo booth supply for event managers, planners and agencies across South Wales, with one quote for multiple events, priority dates and consolidated invoicing.",
   areaServed: [
     "Swansea",
     "Cardiff",
@@ -165,7 +166,7 @@ export default function EventManagersPage() {
       <PageHero
         eyebrow="For Event Managers"
         title="ONE BOOTH SUPPLIER FOR YOUR WHOLE CALENDAR"
-        description="Trade rates, priority dates and a single point of contact for planners and agencies running events across Swansea, Cardiff and South Wales."
+        description="One quote for your whole calendar, priority dates and a single point of contact for planners and agencies running events across Swansea, Cardiff and South Wales."
         heroBg="/assets/corporate.webp"
       />
 
@@ -358,7 +359,7 @@ export default function EventManagersPage() {
             <p>
               Bookings for 2027 are open and the best dates go early. Send over
               the events you are holding and we will come back with availability
-              and a partner rate.
+              and one agreed price per event.
             </p>
             <div className="flex flex-wrap gap-3 justify-center mt-6">
               <Link href="/contact" className="btn btn-primary">

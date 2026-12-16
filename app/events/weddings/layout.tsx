@@ -63,7 +63,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "Is the attendant included in wedding packages?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes, a professional attendant is included in every package. For 4 and 5 hour packages you can also choose a male or female attendant to suit your wedding party preference." },
+      acceptedAnswer: { "@type": "Answer", text: "Yes, a professional attendant is included in every package. On 4 and 5 hour packages, a male or female attendant is available." },
     },
   ],
 };

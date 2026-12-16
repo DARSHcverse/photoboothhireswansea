@@ -27,7 +27,7 @@ const includedItems = [
 const faqs = [
   {
     q: "What size venue do you need for a photo booth?",
-    a: "We recommend a clear flat space of at least 3m x 3m for the booth and backdrop plus room for a short queue. We have set up in homes, village halls, hotel function rooms and outdoor marquees across South Wales.",
+    a: "We recommend a clear flat space of at least 3m x 3m for the booth and backdrop plus room for a short queue. The booth works in homes, village halls, hotel function rooms and marquees across South Wales.",
   },
   {
     q: "Can we choose a theme for the props and strip?",

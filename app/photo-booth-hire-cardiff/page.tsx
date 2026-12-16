@@ -36,7 +36,7 @@ const pillars = [
   { icon: "📸", title: "Canon R100 image quality",  desc: "Mirrorless image quality and studio lighting deliver photos that look sharp, vibrant, and premium for every Cardiff event." },
   { icon: "🖨️", title: "Unlimited instant prints",  desc: "Every package includes unlimited instant prints, so guests leave with proper keepsakes on the night." },
   { icon: "🚐", title: "Cardiff covered regularly",desc: "Cardiff is about an hour from our Swansea base and we travel there often. Any travel cost is confirmed with your quote, before you book." },
-  { icon: "👩‍💼", title: "Professional attendants", desc: "Every booking includes a DBS checked attendant who handles setup, hosting, and pack-down." },
+  { icon: "👩‍💼", title: "Professional attendants", desc: "Every booking includes an attendant who handles setup, hosting, and pack-down." },
 ];
 
 const events = [
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "How do I book a photo booth in Cardiff?",
-    a: "The process is exactly the same as any booking. Use our Quick Quote form to tell us your event details, we will confirm availability and send you a quote, then you secure the date with a deposit.",
+    a: "The process is exactly the same as any booking. Use our Quick Quote form to tell us your event details, we will confirm availability and send you a quote, then you book your date online. No deposit is needed.",
   },
   {
     q: "What is the minimum hire for Cardiff events?",
@@ -149,7 +149,7 @@ export default function PhotoBoothHireCardiffPage() {
             ))}
           </div>
           <div className="text-center mt-6">
-            <span className="pill-note text-xs">Prices include VAT. Free travel within 25 miles of Swansea; further afield we confirm any travel cost with your quote, before you book.</span>
+            <span className="pill-note text-xs">Free travel within 25 miles of Swansea; further afield we confirm any travel cost with your quote, before you book.</span>
           </div>
         </div>
       </section>

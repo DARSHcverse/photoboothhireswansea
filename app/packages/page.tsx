@@ -28,12 +28,12 @@ const packages: Package[] = [
   // Selfie Pod
   { hours: "2 Hours", booth: "open",     price: "£250", desc: "Unlimited photos, instant prints, event props, photostrip design, USB digital images, a booth attendant, a standard backdrop, and a custom start screen.", items: ["Unlimited photos and instant prints","Event props and photostrip design","USB digital images and attendant","Standard backdrop and custom start screen"] },
   { hours: "3 Hours", booth: "open",     price: "£325", popular: true, desc: "Everything in the 2-hour package, plus extra prints and an online gallery.", items: ["3 hours of booth hire","All 2-hour inclusions","Extra prints","Online gallery"] },
-  { hours: "4 Hours", booth: "open",     price: "£400", desc: "Everything in the 3-hour package, plus your choice of attendant and a traditional guest book.", items: ["4 hours of booth hire","All 3-hour inclusions","Male or female attendant choice","Traditional guest book"] },
+  { hours: "4 Hours", booth: "open",     price: "£400", desc: "Everything in the 3-hour package, plus a traditional guest book and a male or female attendant available.", items: ["4 hours of booth hire","All 3-hour inclusions","Male or female attendant available","Traditional guest book"] },
   { hours: "5 Hours", booth: "open",     price: "£470", desc: "The full all-inclusive package for events that want the booth running deep into the party.", items: ["5 hours of booth hire","All 4-hour inclusions","Full all-inclusive package"] },
   // Glam Booth
   { hours: "2 Hours", booth: "glam",     price: "£300", desc: "Unlimited photos, postcard prints, event props, photostrip design, USB, an attendant, and a white backdrop.", items: ["Unlimited photos and postcard prints","Event props and photostrip design","USB and attendant","White backdrop"] },
   { hours: "3 Hours", booth: "glam",     price: "£380", popular: true, desc: "Everything in the 2-hour package, plus extra prints and an online gallery.", items: ["3 hours of booth hire","All 2-hour inclusions","Extra prints","Online gallery"] },
-  { hours: "4 Hours", booth: "glam",     price: "£460", desc: "Everything in the 3-hour package, plus your choice of attendant and a guest book.", items: ["4 hours of booth hire","All 3-hour inclusions","Male or female attendant choice","Guest book"] },
+  { hours: "4 Hours", booth: "glam",     price: "£460", desc: "Everything in the 3-hour package, plus a guest book and a male or female attendant available.", items: ["4 hours of booth hire","All 3-hour inclusions","Male or female attendant available","Guest book"] },
   { hours: "5 Hours", booth: "glam",     price: "£530", desc: "The full all-inclusive package for premium events that want extra booth time.", items: ["5 hours of booth hire","All 4-hour inclusions","Full all-inclusive package"] },
   // Enclosed Booth
   { hours: "2 Hours", booth: "enclosed", price: "£250", desc: "Unlimited photos, instant prints, props, an attendant, and a backdrop for a classic private-booth feel.", items: ["Unlimited photos and instant prints","Props included","Attendant included","Backdrop and USB digital images included"] },
@@ -92,10 +92,7 @@ export default function PackagesPage() {
             <AvailabilityNote>
               Peak 2027 dates are filling — summer Saturdays and December go first
             </AvailabilityNote>
-            <p className="text-sm mt-4 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Fully insured and PAT tested from launch — certificates sent to your
-              venue on request.
-            </p>
+            {/* TODO(confirm): public liability insurance and PAT testing not in place yet (COMPLIANCE in config/site.ts). Do not claim until done. */}
           </div>
         </div>
       </section>
@@ -164,7 +161,7 @@ export default function PackagesPage() {
           </div>
 
           <div className="text-center mt-6">
-            <span className="pill-note text-xs">Prices include VAT. Free travel within 25 miles of Swansea; further afield we confirm any travel cost with your quote, before you book.</span>
+            <span className="pill-note text-xs">Free travel within 25 miles of Swansea; further afield we confirm any travel cost with your quote, before you book.</span>
           </div>
         </div>
       </section>
@@ -215,13 +212,13 @@ export default function PackagesPage() {
           >
             <div className="flex-1">
               <span className="eyebrow">Booking Info</span>
-              <h2 className="section-title">Payment &amp; deposit details</h2>
+              <h2 className="section-title">Payment details</h2>
               <p>
-                To secure your date, a booking deposit is required. The remaining balance is usually due ahead of the
-                event, with timings confirmed clearly during booking.
+                No deposit is needed to book. Full payment is due on or before your event date, and we send a
+                secure payment link closer to the time.
               </p>
               <ul className="bullet-list text-sm mb-6">
-                <li>Deposits secure your date and booth package</li>
+                <li>Your price is confirmed at booking</li>
                 <li>Custom quotes available for larger or branded events</li>
                 <li>Free travel within 25 miles of Swansea; travel beyond that is quoted before you book</li>
                 <li>Package upgrades can be added as your plans develop</li>

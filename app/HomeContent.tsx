@@ -49,7 +49,7 @@ const packages = [
   {
     hours: "4 Hours", name: "Selfie Pod", price: "£400",
     desc: "Everything in the 3-hour package, plus your choice of attendant and a traditional guest book.",
-    items: ["4 hours of booth hire", "All 3-hour inclusions", "Male or female attendant choice", "Traditional guest book"],
+    items: ["4 hours of booth hire", "All 3-hour inclusions", "Male or female attendant available", "Traditional guest book"],
   },
   {
     hours: "5 Hours", name: "Selfie Pod", price: "£470",
@@ -64,10 +64,7 @@ const faqs = [
     q: "Do you cover all of Swansea?",
     a: "Yes, we cover all Swansea boroughs and surrounding areas including Cardiff, Bridgend, Neath, Port Talbot, Llanelli, Barry, Penarth and Caerphilly. Travel is free within 25 miles of Swansea. For venues beyond that we work the cost out from your address and confirm it with your quote, before you book.",
   },
-  {
-    q: "Are your attendants DBS checked?",
-    a: "Yes. All attendants hold a current DBS (Disclosure and Barring Service) check and are experienced working with all ages, including school and youth events.",
-  },
+  // TODO(confirm): DBS checks not in place yet (COMPLIANCE.dbsChecked in config/site.ts). Do not claim until done.
   {
     q: "What's included in your packages?",
     a: "Every package includes unlimited photos, instant prints, props, a custom photostrip design, a professional attendant, and your choice of backdrop. USB digital images are included in every package, and an online gallery from 3-hour packages. Guest book is included in 4-hour and 5-hour packages. No hidden fees.",
@@ -341,7 +338,7 @@ export default function HomePage() {
           <div className="grid gap-4" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(200px,1fr))" }}>
             {[
               { pill: "Weddings",   title: "Wedding Photo Booth Hire",       desc: "Soft glam lighting, premium strips, and a setup that stays full from first dance to final song.",       accent: "var(--color-rose)",       href: "/events/weddings" },
-              { pill: "Proms",      title: "Prom & Graduation Events",       desc: "DBS-checked staff, fast queues, and premium output for sixth form, Year 11, and university leavers.",   accent: "var(--color-sky-bright)", href: "/events/proms" },
+              { pill: "Proms",      title: "Prom & Graduation Events",       desc: "Fast queues, school-branded strips and premium output for sixth form, Year 11, and university leavers.",   accent: "var(--color-sky-bright)", href: "/events/proms" },
               { pill: "Corporate",  title: "Corporate & Brand Events",       desc: "Professional hosting, branded templates, and a booth experience that feels fun without losing its edge.", accent: "var(--color-accent)",    href: "/events/corporate" },
               { pill: "Birthdays",  title: "Birthdays & Private Parties",    desc: "Playful props, colourful prints, and a flexible setup for homes, halls, restaurants, and hotels.",       accent: "var(--color-rose)",       href: "/events/birthdays" },
               { pill: "Coverage",   title: "Swansea & Surrounding Areas",     desc: "Covering South Wales and surrounding areas for weddings, corporate events, school proms, and private parties.", accent: "var(--color-sky-bright)", href: "/photo-booth-hire-cardiff" },
@@ -431,7 +428,7 @@ export default function HomePage() {
           </div>
 
           <div className="text-center mt-6">
-            <span className="pill-note text-xs">Prices include VAT. Free travel within 25 miles of Swansea; further afield we confirm any travel cost with your quote, before you book.</span>
+            <span className="pill-note text-xs">Free travel within 25 miles of Swansea; further afield we confirm any travel cost with your quote, before you book.</span>
           </div>
         </div>
       </section>

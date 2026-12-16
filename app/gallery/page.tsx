@@ -73,7 +73,7 @@ export default function GalleryPage() {
       <PageHero
         eyebrow="Our Gallery"
         title="Our Gallery"
-        description="Real moments from real events across Swansea and South Wales."
+        description="Example prints from our sister business in Melbourne. UK event photos are added after each Swansea booking."
         heroBg="/assets/hero-banner-2.webp"
       />
 

@@ -7,7 +7,8 @@ import PageHero from "../../components/PageHero";
 import { useReveal } from "../../components/useReveal";
 
 const introBullets = [
-  "DBS-checked attendant — fully compliant for school and youth events",
+  // TODO(confirm): DBS checks not in place yet (COMPLIANCE.dbsChecked in config/site.ts). Do not claim until done.
+  "Attendant who runs the booth all night and keeps queues moving",
   "Fast high-volume setup — queues move quickly so no one misses the dancefloor",
   "Custom strip design with school name, year group and prom theme",
   "Covering Swansea, Cardiff, Neath, Bridgend and all South Wales schools",
@@ -17,7 +18,7 @@ const introBullets = [
 const includedItems = [
   "Custom strip design with school name and year group",
   "Unlimited photos and instant prints",
-  "DBS-checked professional attendant",
+  "Professional attendant",
   "Fun props and themed accessories suited to the year group",
   "USB digital images included in every package",
   "Online gallery (3+ hour packages)",
@@ -25,10 +26,6 @@ const includedItems = [
 ];
 
 const faqs = [
-  {
-    q: "Are your attendants DBS checked for school events?",
-    a: "Yes. All attendants hold a current DBS (Disclosure and Barring Service) check and are experienced working with young people at school proms and youth events across South Wales.",
-  },
   {
     q: "How far in advance should schools book?",
     a: "Prom dates fill up fast — especially May, June and July which is peak prom season in Wales. We recommend booking at least 3 to 6 months in advance to secure your date.",
@@ -131,7 +128,7 @@ export default function PromsPage() {
             </div>
             <p className="mx-auto mb-6" style={{ maxWidth: "32rem" }}>
               Selfie Pod pricing for school proms starts at £250. See the full breakdown of 2, 3, 4 and 5 hour
-              packages with DBS-checked attendant included.
+              packages with attendant included.
             </p>
             <Link href="/packages" className="btn btn-primary">See Full Pricing</Link>
           </div>

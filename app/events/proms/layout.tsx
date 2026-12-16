@@ -6,17 +6,17 @@ const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 const PAGE_URL = `${SITE_URL}/events/proms`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Prom Photo Booth Hire Swansea | DBS-Checked Staff" },
+  title: { absolute: "Prom Photo Booth Hire Swansea | Year 11 & Sixth Form" },
   description:
-    "Prom and graduation photo booth hire for Swansea and South Wales schools. DBS-checked attendants, fast queues, fixed prices. Now booking 2027 proms.",
+    "Prom and graduation photo booth hire for Swansea and South Wales schools. School-branded strips, fast queues, fixed prices. Now booking 2027 proms.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
     locale: "en_GB",
     siteName: "Photo Booth Hire Swansea",
-    title: "Prom Photo Booth Hire Swansea | DBS-Checked Staff",
+    title: "Prom Photo Booth Hire Swansea | Year 11 & Sixth Form",
     description:
-      "Prom and graduation photo booth hire for Swansea and South Wales schools. DBS-checked attendants, fast queues, fixed prices. Now booking 2027 proms.",
+      "Prom and graduation photo booth hire for Swansea and South Wales schools. School-branded strips, fast queues, fixed prices. Now booking 2027 proms.",
     url: PAGE_URL,
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Prom photo booth hire Swansea Wales" }],
   },
@@ -28,7 +28,7 @@ const serviceSchema = {
   "@type": "Service",
   serviceType: "Prom Photo Booth Hire",
   name: "Prom Photo Booth Hire Swansea",
-  description: "Prom and school event photo booth hire in Swansea and South Wales with DBS-checked attendants.",
+  description: "Prom and school event photo booth hire in Swansea and South Wales.",
   areaServed: ["Swansea", "Cardiff", "South Wales"],
   provider: {
     "@type": "LocalBusiness",
@@ -39,7 +39,7 @@ const serviceSchema = {
     "@type": "Offer",
     price: "250",
     priceCurrency: "GBP",
-    description: "From £250 for 2 hours, inc. VAT",
+    description: "From £250 for 2 hours",
   },
 };
 
@@ -47,11 +47,7 @@ const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: [
-    {
-      "@type": "Question",
-      name: "Are your attendants DBS checked for school events?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes. All attendants hold a current DBS (Disclosure and Barring Service) check and are experienced working with young people at school proms and youth events across South Wales." },
-    },
+    // TODO(confirm): DBS checks not in place yet (COMPLIANCE.dbsChecked in config/site.ts). Do not claim until done.
     {
       "@type": "Question",
       name: "How far in advance should schools book?",

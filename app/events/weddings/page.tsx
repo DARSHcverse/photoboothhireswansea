@@ -11,14 +11,14 @@ const introBullets = [
   "Elegant backdrops and premium props designed to match your wedding theme and colour palette",
   "Custom photo strip layouts with your names, wedding date and personal design",
   "Guest book included in 4 and 5 hour packages — signed, printed and ready to take home",
-  "Professional DBS-checked attendant who blends into your wedding, not over it",
+  "Professional attendant who blends into your wedding, not over it",
   "Covering all Swansea venues plus Cardiff, Bridgend, Neath and wider South Wales",
 ];
 
 const includedItems = [
   "Unlimited photos and instant prints",
   "Custom photo strip design with names and wedding date",
-  "Professional DBS-checked attendant",
+  "Professional attendant",
   "Choice of backdrop and event props",
   "USB digital images included in every package",
   "Online gallery (3+ hour packages)",
@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "Is the attendant included in wedding packages?",
-    a: "Yes, a professional attendant is included in every package. For 4 and 5 hour packages you can also choose a male or female attendant to suit your wedding party preference.",
+    a: "Yes, a professional attendant is included in every package. On 4 and 5 hour packages, a male or female attendant is available.",
   },
 ];
 

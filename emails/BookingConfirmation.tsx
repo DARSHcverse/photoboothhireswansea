@@ -44,11 +44,6 @@ const tableCell = {
   verticalAlign: "top" as const,
 };
 
-const tableCellAlt = {
-  ...tableCell,
-  backgroundColor: "#f9fafb",
-};
-
 const tableTotalCell = {
   backgroundColor: "#0a0a0a",
   color: "#ffffff",
@@ -150,10 +145,6 @@ export default function BookingConfirmation(props: BookingConfirmationProps) {
               </span>
             </td>
             <td style={{ ...tableCell, textAlign: "right" }}>{price}</td>
-          </tr>
-          <tr>
-            <td style={tableCellAlt}>VAT (included)</td>
-            <td style={{ ...tableCellAlt, textAlign: "right" }}>Included</td>
           </tr>
           <tr>
             <td style={tableCell}>

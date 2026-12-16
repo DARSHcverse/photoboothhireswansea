@@ -6,14 +6,14 @@ const PAGE_URL = "https://www.photoboothhireswansea.co.uk/faq";
 export const metadata: Metadata = {
   title: { absolute: "Photo Booth Hire FAQs | Swansea & South Wales" },
   description:
-    "Answers on photo booth hire in Swansea: what's included, space needed, travel, deposits, DBS checks and timings. Still unsure? Get a free quote.",
+    "Answers on photo booth hire in Swansea: what's included, space needed, travel, payment and timings. Still unsure? Get a free quote.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
     locale: "en_GB",
     siteName: "Photo Booth Hire Swansea",
     title: "Photo Booth Hire FAQs | Swansea & South Wales",
-    description: "Answers on photo booth hire in Swansea: what's included, space needed, travel, deposits, DBS checks and timings. Still unsure? Get a free quote.",
+    description: "Answers on photo booth hire in Swansea: what's included, space needed, travel, payment and timings. Still unsure? Get a free quote.",
     url: PAGE_URL,
   },
 };
@@ -30,20 +30,14 @@ const faqSchema = {
         text: "Yes, we cover all Swansea boroughs and surrounding areas including Cardiff, Bridgend, Neath, Port Talbot, Llanelli, Barry, Penarth and Caerphilly. Travel is free within 25 miles of Swansea. For venues beyond that we work the cost out from your address and confirm it with your quote, before you book.",
       },
     },
+    // TODO(confirm): public liability insurance and PAT testing not in place yet (COMPLIANCE in config/site.ts). Do not claim until done.
+    // TODO(confirm): DBS checks not in place yet (COMPLIANCE.dbsChecked in config/site.ts). Do not claim until done.
     {
       "@type": "Question",
-      name: "Are you insured?",
+      name: "Do you have insurance, PAT testing and DBS checks?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Full public liability insurance and PAT testing on all equipment are in place from launch in March 2027, and certificates are available to your venue on request. Most venues in Swansea and Cardiff ask suppliers for both before letting them load in, so it is worth checking your venue's requirements early and we will send whatever they need.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Are your attendants DBS checked?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. All attendants hold a current DBS (Disclosure and Barring Service) check and are experienced working with all ages, including school and youth events.",
+        text: "Public liability insurance, PAT testing and DBS checks are being arranged before our first UK events. If your venue asks for certificates, tell us when you enquire and we will let you know where things stand before you book.",
       },
     },
     {
@@ -91,7 +85,7 @@ const faqSchema = {
       name: "Is it too late to book a photo booth for my event?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Often not. Cancellations happen and midweek dates sit open, and we have set up for events confirmed inside a fortnight. What we cannot do is free up a peak Saturday that is already taken. Checking takes a minute and costs nothing — send us your date and venue and we will tell you straight away.",
+        text: "Often not. Cancellations happen and midweek dates sit open, and we can often set up for events confirmed inside a fortnight. What we cannot do is free up a peak Saturday that is already taken. Checking takes a minute and costs nothing — send us your date and venue and we will tell you straight away.",
       },
     },
     {
@@ -107,7 +101,7 @@ const faqSchema = {
       name: "What payment methods do you accept?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We accept secure online payment via Stripe. A deposit is required to secure your date, with the balance due before the event.",
+        text: "We accept secure online payment via Stripe. No deposit is needed to book. Full payment is due on or before your event date, and we send a payment link closer to the time.",
       },
     },
     {

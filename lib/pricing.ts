@@ -41,7 +41,8 @@ export function getPrice(booth: BoothType, hours: Hours): number {
 export const ALWAYS_INCLUDED = [
   "Unlimited photos and instant prints",
   "Custom photo strip design",
-  "Professional DBS-checked attendant",
+  // TODO(confirm): DBS checks not in place yet (COMPLIANCE.dbsChecked in config/site.ts). Do not claim until done.
+  "Professional attendant for the whole hire",
   "Backdrop and event props",
   "USB digital images",
   "Delivery, setup and pack-down",
@@ -51,7 +52,7 @@ export const ALWAYS_INCLUDED = [
 export const UNLOCKED_AT: { hours: Hours; label: string }[] = [
   { hours: 3, label: "Online gallery" },
   { hours: 4, label: "Traditional guest book" },
-  { hours: 4, label: "Choice of male or female attendant" },
+  { hours: 4, label: "Male or female attendant available" },
 ];
 
 export function getIncluded(hours: Hours): string[] {

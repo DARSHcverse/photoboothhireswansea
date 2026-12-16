@@ -10,17 +10,17 @@ const introBullets = [
   "Custom branded photo strip overlays with your company logo, event name and brand colours",
   "Professional presentation — setup looks polished, not like a party hire afterthought",
   "Fast, high volume output for large groups — no long queues, no waiting",
-  "DBS-checked attendant who represents your brand professionally all evening",
+  "An attendant who represents your brand professionally all evening",
   "Covering Cardiff Bay, Swansea city centre and all South Wales corporate venues",
 ];
 
 const includedItems = [
   "Custom branded photo strip overlay with your logo and event name",
   "Unlimited photos and instant prints",
-  "Professional DBS-checked attendant",
+  "Professional attendant",
   "USB digital images and online gallery",
   "Choice of backdrop and corporate-friendly props",
-  "VAT invoice provided for all corporate bookings",
+  "One clear invoice for your accounts team",
 ];
 
 const faqs = [
@@ -34,11 +34,11 @@ const faqs = [
   },
   {
     q: "Can you set up at Cardiff venues for corporate events?",
-    a: "Absolutely. Cardiff is about an hour from our Swansea base and we regularly cover Cardiff Bay and city centre venues. Travel is free within 25 miles of Swansea; Cardiff sits beyond that, so we confirm the travel cost with your quote, before you book.",
+    a: "Absolutely. Cardiff is about an hour from our Swansea base and we cover Cardiff Bay and city centre venues. Travel is free within 25 miles of Swansea; Cardiff sits beyond that, so we confirm the travel cost with your quote, before you book.",
   },
   {
-    q: "Do you provide a VAT invoice for corporate bookings?",
-    a: "Yes, a full VAT invoice is provided for all corporate bookings. Get in touch and we will confirm details when you enquire.",
+    q: "Can you invoice our company?",
+    a: "Yes. We send one clear invoice to your company for the booking. Get in touch and we will confirm the details when you enquire.",
   },
 ];
 

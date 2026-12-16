@@ -29,7 +29,7 @@ const services = [
   {
     icon: "🎓", eyebrow: "Prom Photo Booth Hire", title: "Prom Photo Booth Hire for Year 11 & Sixth Form",
     paras: ["Proms need energy, pace, and a booth setup that can keep up with hundreds of outfit photos and group shots. Shan keeps queues moving while making sure every guest still gets their moment.", "Whether it's a Year 11 GCSE prom or a Year 13 / Sixth Form leavers event, we bring a fun, safe, organised setup that schools and venues can trust."],
-    items: ["Great for school halls, hotels, and formal venues", "Fast prints for friendship groups and full-year squads", "DBS-checked hosting and prom-friendly energy"],
+    items: ["Great for school halls, hotels, and formal venues", "Fast prints for friendship groups and full-year squads", "Friendly hosting and prom-friendly energy"],
     cta: "Plan Your Prom Booth", href: "/quickquote",
   },
   {

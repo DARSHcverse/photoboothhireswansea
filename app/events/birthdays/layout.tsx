@@ -38,7 +38,7 @@ const serviceSchema = {
     "@type": "Offer",
     price: "250",
     priceCurrency: "GBP",
-    description: "From £250 for 2 hours, inc. VAT",
+    description: "From £250 for 2 hours",
   },
 };
 
@@ -49,7 +49,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "What size venue do you need for a photo booth?",
-      acceptedAnswer: { "@type": "Answer", text: "We recommend a clear flat space of at least 3m x 3m for the booth and backdrop plus room for a short queue. We have set up in homes, village halls, hotel function rooms and outdoor marquees across South Wales." },
+      acceptedAnswer: { "@type": "Answer", text: "We recommend a clear flat space of at least 3m x 3m for the booth and backdrop plus room for a short queue. The booth works in homes, village halls, hotel function rooms and marquees across South Wales." },
     },
     {
       "@type": "Question",

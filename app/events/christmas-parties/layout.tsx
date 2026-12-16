@@ -38,7 +38,7 @@ const serviceSchema = {
     "@type": "Offer",
     price: "250",
     priceCurrency: "GBP",
-    description: "From £250 for 2 hours, inc. VAT",
+    description: "From £250 for 2 hours",
   },
 };
 

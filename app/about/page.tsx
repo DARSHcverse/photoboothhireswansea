@@ -79,11 +79,7 @@ export default function AboutPage() {
             <div className="story-stats">
               <div className="story-stat">
                 <span className="story-stat-num">15+</span>
-                <span className="story-stat-label">Real Events</span>
-              </div>
-              <div className="story-stat">
-                <span className="story-stat-num">100%</span>
-                <span className="story-stat-label">5-Star Rated</span>
+                <span className="story-stat-label">Events run by our sister business in Melbourne</span>
               </div>
               <div className="story-stat">
                 <span className="story-stat-num">2</span>
@@ -140,19 +136,13 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* DBS */}
+      {/* TODO(confirm): DBS checks not in place yet (COMPLIANCE.dbsChecked in config/site.ts). Do not claim until done. */}
       <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
         <div className="mx-auto px-4 md:px-3 grid gap-8 items-center" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))" }}>
           <div className="reveal p-5 md:p-8 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Peace Of Mind</span>
-            <h2 className="section-title">DBS checked and event-ready</h2>
-            <p>For school events, community venues, family celebrations, and corporate bookings, reassurance matters. All attendants hold a current DBS check and are experienced working with all ages, including school and youth events.</p>
-            <div
-              className="inline-flex items-center gap-3 px-4 py-3 rounded-full text-sm font-bold"
-              style={{ color: "var(--color-sky-bright)", background: "rgba(49,209,252,0.1)", boxShadow: "inset 0 0 0 1px rgba(49,209,252,0.18)" }}
-            >
-              🛡️ DBS Checked Attendants
-            </div>
+            <h2 className="section-title">Clear prices, no surprises</h2>
+            <p>Every package includes the attendant, unlimited prints, props, a backdrop and travel within 25 miles of Swansea. The price on your quote is the price you pay.</p>
           </div>
           <div className="reveal p-5 md:p-8 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Coverage</span>

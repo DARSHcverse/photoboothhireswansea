@@ -56,7 +56,7 @@
       "title": "Packages inclusions wording, 5-hour list, gallery-from-3-hours FAQ, deposit",
       "session": 1,
       "done": false,
-      "notes": "Decisions: not VAT registered, remove all VAT wording; DEPOSIT=0, remove 'deposit required' (faq payment answer). Booking meta deposit wording already removed in Part 1."
+      "notes": "Part 6 did the VAT and deposit parts: no VAT wording anywhere (incl. booking email row), no deposit wording; payment copy now matches the booking email (full payment on or before the event, link sent closer to the time). Still to do in Part 4: (a) replace 'no hidden extras' wording, (b) list 5-hour inclusions item by item, (c) 2-hour online gallery FAQ to match packages."
     },
     {
       "id": "S9",
@@ -75,15 +75,15 @@
       "id": "S11",
       "title": "Trust claims: Melbourne stats, gallery intro, DBS/insurance/PAT TODO(confirm)",
       "session": 1,
-      "done": false,
-      "notes": "Decisions: DBS, insurance, PAT NOT in place. Remove every claim (incl. ALWAYS_INCLUDED 'DBS-checked attendant' in lib/pricing.ts). At most one plain line in FAQ or footer, TODO(confirm) kept. Includes the 4 insurance 'from launch' lines left from S1."
+      "done": true,
+      "notes": "Done: every DBS, insurance and PAT claim removed (pricing inclusions, home, faq, packages, proms, weddings, corporate, cardiff, events hub, event managers, about card, 4 blog posts), with TODO(confirm) comments. One plain FAQ answer on /faq says they are being arranged. About: 5-star stat removed, 15+ relabelled as Melbourne sister business. Gallery intro relabelled. Also reworded implied UK track-record claims ('regularly cover Cardiff Bay', 'work across ... weekly', 'we have set up ...'). Left on purpose: generic reader advice in the questions-to-ask blog post (ask suppliers about DBS and insurance)."
     },
     {
       "id": "S12",
       "title": "Remove offer wording (loyalty, trade rates, pricing locked in)",
       "session": 1,
-      "done": false,
-      "notes": "Homepage card renamed to 'Your price confirmed at booking' in Part 1. Event managers page and blog post still to do."
+      "done": true,
+      "notes": "Done: loyalty rates, trade rates, loyalty discount, partner rate, block rates and early-bird wording replaced on /event-managers, its blog post, the cost post and the 2027 wedding season post. Homepage card done in Part 1."
     },
     {
       "id": "S13",
