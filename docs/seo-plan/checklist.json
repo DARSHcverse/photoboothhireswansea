@@ -48,15 +48,15 @@
       "id": "S7",
       "title": "One prices data file and a reusable PriceTable component",
       "session": 1,
-      "done": false,
-      "notes": "Prices already live in lib/pricing.ts. Component still to build."
+      "done": true,
+      "notes": "Done: prices stay in lib/pricing.ts (PRICES); package copy moved there too (PACKAGE_LIST), so /packages, the homepage cards and the Cardiff 'From' prices no longer hard-code any price. <PriceTable /> (app/components/PriceTable.tsx; props booths, popularHours, note) is on /packages and the six event pages, replacing 'From £250 for 2 hours'. Weddings highlights 4 hours with the brief's note. Checked at 320 to 1280px: no page overflow; table fits from 360px. NEW PAGES: use <PriceTable booths={[...]} /> with the booths that suit the event."
     },
     {
       "id": "S8",
       "title": "Packages inclusions wording, 5-hour list, gallery-from-3-hours FAQ, deposit",
       "session": 1,
-      "done": false,
-      "notes": "Part 6 did the VAT and deposit parts: no VAT wording anywhere (incl. booking email row), no deposit wording; payment copy now matches the booking email (full payment on or before the event, link sent closer to the time). Still to do in Part 4: (a) replace 'no hidden extras' wording, (b) list 5-hour inclusions item by item, (c) 2-hour online gallery FAQ to match packages."
+      "done": true,
+      "notes": "Done. (a) 'no hidden extras' replaced by NO_HIDDEN_FEES in lib/pricing.ts (no VAT wording); (b) 5-hour packages list every inclusion; (c) every online gallery mention says from 3 hours, and 'we include everything in every package' (home, about) now says what each length includes; (d) DEPOSIT=0, no deposit wording (Part 6). Male or female attendant now applies at 4+ hours on all booths, matching the calculator. Open question for Darshan: 3-hour Selfie Pod and Glam list 'Extra prints' although every package has unlimited prints."
     },
     {
       "id": "S9",
@@ -152,7 +152,8 @@
       "id": "U-packages",
       "title": "/packages: apply S7 and S8",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done via S7 and S8 in Part 4."
     },
     {
       "id": "U-faq",

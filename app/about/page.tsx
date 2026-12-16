@@ -27,7 +27,7 @@ export const metadata = {
 const features = [
   { icon: "📸", title: "Canon R100 camera quality",  desc: "Mirrorless image quality and studio lighting deliver photos that look sharp, vibrant, and premium." },
   { icon: "🖨️", title: "Unlimited instant prints",   desc: "Every package includes unlimited instant prints, so guests leave with proper keepsakes on the night." },
-  { icon: "💾", title: "All-inclusive extras",        desc: "USB digital images and online galleries are included, with no hidden extras added later." },
+  { icon: "💾", title: "All-inclusive extras",        desc: "USB digital images in every package and an online gallery from 3 hours. No hidden fees added later." },
   { icon: "👩‍💼", title: "Professional attendants",  desc: "Every booking includes a professional attendant who handles setup, hosting, and pack-down." },
 ];
 
@@ -105,7 +105,7 @@ export default function AboutPage() {
           <div className="reveal p-5 md:p-8 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Our Story</span>
             <h2 className="section-title">All-inclusive photo booth hire, done properly</h2>
-            <p>Photo Booth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Unlike most UK providers who charge extra for USB drives, online galleries, and guest books, we include everything in every package.</p>
+            <p>Photo Booth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Unlike most UK providers who charge extra for USB drives, online galleries, and guest books, we include USB images in every package, an online gallery from 3 hours and a guest book from 4 hours, with no add-on fees for any of them.</p>
             <p>Powered by Canon R100 mirrorless cameras and studio-grade lighting, our booths deliver photos that are sharp, vibrant, and worth keeping.</p>
             <p>Friendly service, polished presentation, and clear communication stay at the centre of every booking, whether the event is in central Swansea, South Wales, or a surrounding area venue.</p>
           </div>

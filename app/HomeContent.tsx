@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useReveal } from "./components/useReveal";
 import { PRE_LAUNCH } from "@/config/site";
+import { BOOTH_LABELS, NO_HIDDEN_FEES, PACKAGE_LIST, formatGBP } from "@/lib/pricing";
 
 /* ── Hero slideshow ─────────────────────────────────────────────── */
 const heroSlides = [
@@ -35,28 +36,8 @@ const launchReasons = [
 ];
 
 /* ── Packages data ──────────────────────────────────────────────── */
-const packages = [
-  {
-    hours: "2 Hours", name: "Selfie Pod", price: "£250",
-    desc: "Unlimited photos, instant prints, event props, photostrip design, USB digital images, a booth attendant, a standard backdrop, and a custom start screen.",
-    items: ["Unlimited photos and instant prints", "Event props and photostrip design", "USB digital images and attendant", "Standard backdrop and custom start screen"],
-  },
-  {
-    hours: "3 Hours", name: "Selfie Pod", price: "£325", popular: true,
-    desc: "Everything in the 2-hour package, plus extra prints and an online gallery.",
-    items: ["3 hours of booth hire", "All 2-hour inclusions", "Extra prints", "Online gallery"],
-  },
-  {
-    hours: "4 Hours", name: "Selfie Pod", price: "£400",
-    desc: "Everything in the 3-hour package, plus your choice of attendant and a traditional guest book.",
-    items: ["4 hours of booth hire", "All 3-hour inclusions", "Male or female attendant available", "Traditional guest book"],
-  },
-  {
-    hours: "5 Hours", name: "Selfie Pod", price: "£470",
-    desc: "The full all-inclusive package for events that want the booth running deep into the party.",
-    items: ["5 hours of booth hire", "All 4-hour inclusions", "Full all-inclusive package"],
-  },
-];
+// Prices and copy come from lib/pricing.ts so the homepage can never disagree with /packages.
+const packages = PACKAGE_LIST.filter((p) => p.booth === "open");
 
 /* ── FAQ data ───────────────────────────────────────────────────── */
 const faqs = [
@@ -272,8 +253,8 @@ export default function HomePage() {
             <h2 className="section-title">All-inclusive photo booth hire across Swansea.</h2>
             <p style={{ fontSize: "1.04rem" }}>
               Photo Booth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Unlike most UK
-              providers who charge extra for USB drives, online galleries, and guest books, we include everything in
-              every package. Powered by Canon R100 mirrorless cameras and studio-grade lighting, our booths deliver
+              providers who charge extra for USB drives, online galleries, and guest books,
+              we include USB images in every package, an online gallery from 3 hours and a guest book from 4 hours, with no add-on fees for any of them. Powered by Canon R100 mirrorless cameras and studio-grade lighting, our booths deliver
               photos that are sharp, vibrant, and worth keeping.
             </p>
           </div>
@@ -384,9 +365,9 @@ export default function HomePage() {
           </div>
 
           <div className="grid gap-5" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(220px,1fr))" }}>
-            {packages.map(({ hours, name, price, popular, desc, items }) => (
+            {packages.map(({ hours, booth, price, popular, desc, items }) => (
               <article
-                key={`${name}-${hours}`}
+                key={`${booth}-${hours}`}
                 className="reveal flex flex-col gap-4 p-6 rounded-[var(--radius-lg)]"
                 style={popular ? {
                   background: "linear-gradient(180deg, rgba(255,145,76,0.14), rgba(255,110,129,0.08)), rgba(20,20,20,0.88)",
@@ -402,24 +383,23 @@ export default function HomePage() {
                 }}
               >
                 {popular && <span className="popular-label">Most Popular</span>}
-                <span className="package-badge">{hours}</span>
+                <span className="package-badge">{hours} Hours</span>
                 <div
                   className="text-[1.2rem] font-extrabold uppercase text-white"
                   style={{ fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)", letterSpacing: "-0.03em" }}
                 >
-                  {name}
+                  {BOOTH_LABELS[booth]}
                 </div>
                 <div
                   className="font-extrabold text-white"
                   style={{ fontSize: "clamp(2.2rem,6vw,3.3rem)", lineHeight: 0.92, letterSpacing: "-0.06em", fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)" }}
                 >
-                  {price}
+                  {formatGBP(price)}
                 </div>
                 <p className="text-sm m-0">{desc}</p>
                 <ul className="bullet-list text-sm flex-1">
                   {items.map((item) => <li key={item}>{item}</li>)}
                 </ul>
-                <span className="pill-note text-xs">Includes everything — no hidden extras.</span>
                 <Link href="/booking" className="btn btn-secondary text-[0.82rem] min-h-[44px]">
                   Book This Package
                 </Link>
@@ -427,7 +407,8 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="text-center mt-6">
+          <div className="text-center mt-6 grid gap-2 justify-items-center">
+            <span className="pill-note text-xs">{NO_HIDDEN_FEES}</span>
             <span className="pill-note text-xs">Free travel within 25 miles of Swansea; further afield we confirm any travel cost with your quote, before you book.</span>
           </div>
         </div>

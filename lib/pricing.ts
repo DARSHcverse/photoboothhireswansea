@@ -61,3 +61,101 @@ export function getIncluded(hours: Hours): string[] {
     ...UNLOCKED_AT.filter((x) => hours >= x.hours).map((x) => x.label),
   ];
 }
+
+/** "£250". Prices are whole pounds. */
+export function formatGBP(amount: number): string {
+  return `£${amount}`;
+}
+
+/** The lowest price for a booth (its 2-hour package). */
+export function fromPrice(booth: BoothType): number {
+  return PRICES[booth][HOURS[0]];
+}
+
+/** Shown under package prices. No VAT wording: the business is not VAT registered. */
+export const NO_HIDDEN_FEES =
+  "No hidden fees: the attendant, unlimited prints and travel within 25 miles of Swansea are included.";
+
+export interface PackageDetail {
+  booth: BoothType;
+  hours: Hours;
+  price: number;
+  popular: boolean;
+  desc: string;
+  items: string[];
+}
+
+/**
+ * What each package card on /packages and the homepage says. Prices come
+ * from PRICES above, never from this copy. The 5-hour packages list every
+ * inclusion item by item rather than saying "all-inclusive".
+ */
+const PACKAGE_COPY: Record<BoothType, Record<Hours, { desc: string; items: string[] }>> = {
+  open: {
+    2: {
+      desc: "Unlimited photos, instant prints, event props, photostrip design, USB digital images, a booth attendant, a standard backdrop, and a custom start screen.",
+      items: ["Unlimited photos and instant prints", "Event props and photostrip design", "USB digital images and attendant", "Standard backdrop and custom start screen"],
+    },
+    3: {
+      desc: "Everything in the 2-hour package, plus extra prints and an online gallery.",
+      items: ["3 hours of booth hire", "All 2-hour inclusions", "Extra prints", "Online gallery"],
+    },
+    4: {
+      desc: "Everything in the 3-hour package, plus a traditional guest book and a male or female attendant available.",
+      items: ["4 hours of booth hire", "All 3-hour inclusions", "Male or female attendant available", "Traditional guest book"],
+    },
+    5: {
+      desc: "Our longest hire, for events that want the booth running deep into the party.",
+      items: ["5 hours of booth hire", "Unlimited photos and instant prints", "Event props and photostrip design", "Standard backdrop and custom start screen", "USB digital images and online gallery", "Traditional guest book", "Attendant for the whole hire (male or female available)"],
+    },
+  },
+  glam: {
+    2: {
+      desc: "Unlimited photos, postcard prints, event props, photostrip design, USB, an attendant, and a white backdrop.",
+      items: ["Unlimited photos and postcard prints", "Event props and photostrip design", "USB and attendant", "White backdrop"],
+    },
+    3: {
+      desc: "Everything in the 2-hour package, plus extra prints and an online gallery.",
+      items: ["3 hours of booth hire", "All 2-hour inclusions", "Extra prints", "Online gallery"],
+    },
+    4: {
+      desc: "Everything in the 3-hour package, plus a guest book and a male or female attendant available.",
+      items: ["4 hours of booth hire", "All 3-hour inclusions", "Male or female attendant available", "Guest book"],
+    },
+    5: {
+      desc: "Our longest Glam hire, for premium events that want extra booth time.",
+      items: ["5 hours of booth hire", "Unlimited photos and postcard prints", "Event props and photostrip design", "White backdrop", "USB digital images and online gallery", "Guest book", "Attendant for the whole hire (male or female available)"],
+    },
+  },
+  enclosed: {
+    2: {
+      desc: "Unlimited photos, instant prints, props, an attendant, and a backdrop for a classic private-booth feel.",
+      items: ["Unlimited photos and instant prints", "Props included", "Attendant included", "Backdrop and USB digital images included"],
+    },
+    3: {
+      desc: "Everything in the 2-hour package, plus an online gallery.",
+      items: ["3 hours of booth hire", "All 2-hour inclusions", "Online gallery"],
+    },
+    4: {
+      desc: "Everything in the 3-hour package, plus a guest book and a male or female attendant available.",
+      items: ["4 hours of booth hire", "All 3-hour inclusions", "Male or female attendant available", "Guest book"],
+    },
+    5: {
+      desc: "Our longest Enclosed hire, for guests who want the classic booth running all evening.",
+      items: ["5 hours of booth hire", "Unlimited photos and instant prints", "Props and backdrop", "USB digital images and online gallery", "Guest book", "Attendant for the whole hire (male or female available)"],
+    },
+  },
+};
+
+export const BOOTH_ORDER: BoothType[] = ["open", "glam", "enclosed"];
+
+/** Every package, ordered by booth then hours, with prices from PRICES. */
+export const PACKAGE_LIST: PackageDetail[] = BOOTH_ORDER.flatMap((booth) =>
+  HOURS.map((hours) => ({
+    booth,
+    hours,
+    price: PRICES[booth][hours],
+    popular: hours === POPULAR_HOURS,
+    ...PACKAGE_COPY[booth][hours],
+  })),
+);

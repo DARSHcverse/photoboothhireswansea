@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import PageHero from "../../components/PageHero";
+import PriceTable from "../../components/PriceTable";
 import AvailabilityNote from "../../components/AvailabilityNote";
 import { useReveal } from "../../components/useReveal";
 
@@ -129,19 +130,12 @@ export default function WeddingsPage() {
       {/* PRICING PREVIEW */}
       <section className="bg-mist" style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
-          <div className="reveal text-center p-10 md:p-14 rounded-[var(--radius-xl)]" style={cardStyle}>
+          <div className="reveal text-center p-5 sm:p-10 md:p-14 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Pricing</span>
             <h2 className="section-title">Wedding photo booth pricing</h2>
-            <div
-              className="font-extrabold text-white my-4"
-              style={{ fontSize: "clamp(2.4rem,6vw,3.4rem)", lineHeight: 1, letterSpacing: "-0.04em", fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)" }}
-            >
-              From £250 for 2 hours
+            <div className="my-6">
+              <PriceTable popularHours={4} note="Most couples choose 4 hours, from the evening reception to the last dance." />
             </div>
-            <p className="mx-auto mb-6" style={{ maxWidth: "32rem" }}>
-              Selfie Pod pricing for weddings; the Glam Booth starts at £300. See the full package breakdown for 3, 4 and 5 hour wedding packages
-              including guest books and attendant choice.
-            </p>
             <Link href="/packages" className="btn btn-primary">See Full Pricing</Link>
           </div>
         </div>

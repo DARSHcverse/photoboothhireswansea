@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import PageHero from "../../components/PageHero";
+import PriceTable from "../../components/PriceTable";
 import { useReveal } from "../../components/useReveal";
 
 const introBullets = [
@@ -117,19 +118,12 @@ export default function PromsPage() {
 
       <section className="bg-mist" style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
-          <div className="reveal text-center p-10 md:p-14 rounded-[var(--radius-xl)]" style={cardStyle}>
+          <div className="reveal text-center p-5 sm:p-10 md:p-14 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Pricing</span>
             <h2 className="section-title">Prom photo booth pricing</h2>
-            <div
-              className="font-extrabold text-white my-4"
-              style={{ fontSize: "clamp(2.4rem,6vw,3.4rem)", lineHeight: 1, letterSpacing: "-0.04em", fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)" }}
-            >
-              From £250 for 2 hours
+            <div className="my-6">
+              <PriceTable />
             </div>
-            <p className="mx-auto mb-6" style={{ maxWidth: "32rem" }}>
-              Selfie Pod pricing for school proms starts at £250. See the full breakdown of 2, 3, 4 and 5 hour
-              packages with attendant included.
-            </p>
             <Link href="/packages" className="btn btn-primary">See Full Pricing</Link>
           </div>
         </div>
