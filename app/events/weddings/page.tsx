@@ -211,8 +211,7 @@ export default function WeddingsPage() {
             <p className="text-sm mt-4 mb-0" style={{ color: "var(--color-fg-muted)" }}>
               Free travel within 25 miles of Swansea.
             </p>
-            {/* TODO(Part 7): add /events/engagement-parties and /photo-booth-hire-gower once built. */}
-            <RelatedLinks hrefs={["/packages", "/events/birthdays", "/photobooths"]} />
+            <RelatedLinks hrefs={["/events/engagement-parties", "/photo-booth-hire-gower", "/packages"]} />
           </div>
         </div>
       </section>

@@ -125,8 +125,8 @@
       "id": "U-home",
       "title": "Update home page title, meta, seasonal block, location links",
       "session": 2,
-      "done": false,
-      "notes": "The 'Swansea & Surrounding Areas' card in HomeContent links to /photo-booth-hire-cardiff; point it at the location pages / South Wales hub."
+      "done": true,
+      "notes": "Done (session 2, Part 2): title 'Photo Booth Hire Swansea & South Wales | Photobooth Hire Swansea', new meta (also the root layout defaults), OG alt; S16 block already live. Still to do in Part 7: point the 'Swansea & Surrounding Areas' card at the South Wales hub and add the location links."
     },
     {
       "id": "U-weddings",
@@ -146,13 +146,15 @@
       "id": "U-birthdays",
       "title": "Make /events/birthdays a hub",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 2): hub title and meta, EventCards row for /events/18th-birthday and /events/21st-birthday (appears automatically once those pages are in config/events.ts), Milestone birthdays, Kids' parties, Rugby clubs/social clubs/halls sections, PriceTable, refreshed FAQs."
     },
     {
       "id": "U-corporate",
       "title": "Add summer parties and awards sections to /events/corporate",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 2): title 'Corporate Event Photo Booth Hire Swansea & South Wales', meta, Summer parties and staff fun days (links page H once built), Awards nights and conferences."
     },
     {
       "id": "U-packages",
@@ -165,7 +167,8 @@
       "id": "U-faq",
       "title": "/faq: area, Welsh strip and 2028 questions with FAQPage schema",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 2): added Gower and Mumbles, Neath/Port Talbot/Llanelli, Welsh strip and 2028 questions; FAQPage schema reads the same list (15 questions). S8/S11 already applied in session 1."
     },
     {
       "id": "A",

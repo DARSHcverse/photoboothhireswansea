@@ -5,13 +5,14 @@ import Image from "next/image";
 import Link from "next/link";
 import PageHero from "../../components/PageHero";
 import PriceTable from "../../components/PriceTable";
+import RelatedLinks from "../../components/RelatedLinks";
 import { useReveal } from "../../components/useReveal";
 import { FAQS as faqs } from "./faqs";
 
 const introBullets = [
   "Custom branded photo strip overlays with your company logo, event name and brand colours",
   "Professional presentation — setup looks polished, not like a party hire afterthought",
-  "Fast, high volume output for large groups — no long queues, no waiting",
+  "Quick prints for large groups, so the queue keeps moving",
   "An attendant who represents your brand professionally all evening",
   "Covering Cardiff Bay, Swansea city centre and all South Wales corporate venues",
 ];
@@ -42,7 +43,7 @@ export default function CorporatePage() {
     <main>
       <PageHero
         eyebrow="Corporate Events"
-        title="CORPORATE PHOTO BOOTH HIRE SWANSEA"
+        title="CORPORATE EVENT PHOTO BOOTH HIRE IN SWANSEA"
         description="Professional, branded, and genuinely fun. A photo booth that earns its place at your next team event, product launch or client night."
         heroBg="/assets/corporate.webp"
       />
@@ -59,8 +60,8 @@ export default function CorporatePage() {
       <section style={{ padding: "clamp(4rem,7vw,6rem) 0" }}>
         <div className="mx-auto px-4 md:px-3 grid gap-8 items-center" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))" }}>
           <div className="reveal">
-            <span className="eyebrow">Why PBH</span>
-            <h2 className="section-title">Why Businesses Choose PBH For Corporate Events</h2>
+            <span className="eyebrow">Why Us</span>
+            <h2 className="section-title">Why businesses choose us</h2>
             <ul className="bullet-list text-sm mb-6">
               {introBullets.map((b) => <li key={b}>{b}</li>)}
             </ul>
@@ -90,7 +91,7 @@ export default function CorporatePage() {
             <span className="eyebrow">Which Booth</span>
             <h2 className="section-title">Which booth suits a corporate event?</h2>
             <p>
-              The Selfie Pod is the go-to for corporate events — open air, high capacity, and easy to brand. For
+              The Selfie Pod is the go-to for corporate events — an open design, high capacity, and easy to brand. For
               product launches or premium client events where you want something more striking, the Glam Booth
               delivers a dramatic black and white finish that photographs beautifully on social media.
             </p>
@@ -102,11 +103,37 @@ export default function CorporatePage() {
         </div>
       </section>
 
+      <section style={{ padding: "0 0 clamp(4.75rem,8vw,7.5rem)" }}>
+        <div className="mx-auto px-4 md:px-3 grid gap-6" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,340px),1fr))" }}>
+          <div className="reveal p-8 md:p-10 rounded-[var(--radius-xl)]" style={cardStyle}>
+            <span className="eyebrow">June to August</span>
+            <h2 className="section-title">Summer parties and staff fun days</h2>
+            <p>
+              Staff summer parties and family fun days run from June to August. A booth gives teams and their families
+              something to do together, and branded strips go home on every fridge in the company.
+            </p>
+            <p className="m-0">
+              Indoors, or outdoors under a marquee or tent on stable, level ground with power nearby.
+            </p>
+            <RelatedLinks hrefs={["/events/summer-parties", "/events/brand-activations"]} heading="See also" />
+          </div>
+          <div className="reveal p-8 md:p-10 rounded-[var(--radius-xl)]" style={cardStyle}>
+            <span className="eyebrow">Awards and Conferences</span>
+            <h2 className="section-title">Awards nights and conferences</h2>
+            <p className="m-0">
+              At an awards night, the booth gives winners and their tables a branded keepsake of the evening. At a
+              conference, it gives delegates a reason to stop at your stand and share a photo with your event name on
+              it. We send every photo afterwards on a USB, with an online gallery from 3 hours.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="bg-mist" style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div className="reveal text-center p-5 sm:p-10 md:p-14 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Pricing</span>
-            <h2 className="section-title">Corporate photo booth pricing</h2>
+            <h2 className="section-title">Corporate packages</h2>
             <div className="my-6">
               <PriceTable />
             </div>
@@ -167,11 +194,9 @@ export default function CorporatePage() {
             </p>
             <Link href="/quickquote" className="btn btn-light">Get a Free Quote</Link>
             <p className="text-sm mt-4 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Now taking bookings for 2027 events — secure your date early.
+              Free travel within 25 miles of Swansea.
             </p>
-            <p className="text-sm mt-2 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Corporate end of year events book up from September — plan ahead for 2027.
-            </p>
+            <RelatedLinks hrefs={["/events/christmas-parties", "/events/summer-parties", "/event-managers", "/packages"]} />
           </div>
         </div>
       </section>

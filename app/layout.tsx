@@ -35,11 +35,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Photo Booth Hire Swansea & South Wales | PBH",
+    default: "Photo Booth Hire Swansea & South Wales | Photobooth Hire Swansea",
     template: "%s | Photo Booth Hire Swansea",
   },
   description:
-    "All-inclusive photo booth hire in Swansea and South Wales. Selfie Pod, Glam and Enclosed booths with attendant and unlimited prints. Booking 2027 now.",
+    "Photo booth hire in Swansea, Gower and South Wales for weddings, proms, graduations and parties. Attendant and unlimited prints included. From £250.",
   alternates: {
     canonical: SITE_URL,
   },
@@ -57,16 +57,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_GB",
     siteName: BUSINESS_NAME,
-    title: "Photo Booth Hire Swansea & South Wales | PBH",
+    title: "Photo Booth Hire Swansea & South Wales | Photobooth Hire Swansea",
     description:
-      "All-inclusive photo booth hire in Swansea and South Wales. Selfie Pod, Glam and Enclosed booths with attendant and unlimited prints. Booking 2027 now.",
+      "Photo booth hire in Swansea, Gower and South Wales for weddings, proms, graduations and parties. Attendant and unlimited prints included. From £250.",
     url: SITE_URL,
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Photo Booth Hire Swansea — PBH",
+        alt: "Photo booth hire in Swansea and South Wales",
       },
     ],
   },

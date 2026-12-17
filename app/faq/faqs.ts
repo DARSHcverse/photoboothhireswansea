@@ -3,6 +3,10 @@ import type { Faq } from "@/lib/schema";
 
 export const FAQS: Faq[] = [
   { q: "Do you cover all of Swansea?", a: "Yes, we cover all Swansea boroughs and surrounding areas including Cardiff, Bridgend, Neath, Port Talbot, Llanelli, Barry, Penarth and Caerphilly. Travel is free within 25 miles of Swansea. For venues beyond that we work the cost out from your address and confirm it with your quote, before you book." },
+  { q: "Do you cover Gower and Mumbles?", a: "Yes. Gower (Gŵyr) and Mumbles (Y Mwmbwls) are within 25 miles of Swansea, so travel is free. We set up at hotels, golf clubs, barns and function rooms across the peninsula, indoors or under a marquee on stable, level ground." },
+  { q: "Do you cover Neath, Port Talbot and Llanelli?", a: "Yes. Neath, Port Talbot and Llanelli are all within 25 miles of Swansea, so travel is free. We cover the valleys and the rest of Carmarthenshire too; for venues more than 25 miles away, we quote the travel before you book." },
+  { q: "Can the strip be in Welsh?", a: "Yes. The wording on your strip can be in English, Welsh or both, for example Llongyfarchiadau (Congratulations), Penblwydd Hapus (Happy birthday) or Iechyd da (Cheers). Send us your wording and we design it in." },
+  { q: "Can we book for 2028?", a: "Yes. We take bookings for 2027 and 2028 dates now. Send us your date and venue and we will confirm availability and your price at booking." },
   // TODO(confirm): public liability insurance and PAT testing not in place yet (COMPLIANCE in config/site.ts). Do not claim until done.
   // TODO(confirm): DBS checks not in place yet (COMPLIANCE.dbsChecked in config/site.ts). Do not claim until done.
   { q: "Do you have insurance, PAT testing and DBS checks?", a: "Public liability insurance, PAT testing and DBS checks are being arranged before our first UK events. If your venue asks for certificates, tell us when you enquire and we will let you know where things stand before you book." },

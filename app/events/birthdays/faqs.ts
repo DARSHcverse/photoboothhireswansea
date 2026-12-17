@@ -3,19 +3,23 @@ import type { Faq } from "@/lib/schema";
 
 export const FAQS: Faq[] = [
   {
-    q: "What size venue do you need for a photo booth?",
-    a: "We recommend a clear flat space of at least 3m x 3m for the booth and backdrop plus room for a short queue. The booth works in homes, village halls, hotel function rooms and marquees across South Wales.",
+    q: "How much space does the booth need?",
+    a: "About 3 m by 3 m of flat floor near a standard socket, plus room for a short queue. It fits in the corner of a rugby club or social club function room, a community hall, a restaurant or a home. Outdoors, it goes under a tent or marquee on stable, level ground.",
   },
   {
     q: "Can we choose a theme for the props and strip?",
-    a: "Yes — let us know your party theme when booking and we will tailor the props selection and photo strip design to match.",
+    a: "Yes. Tell us your party theme when you book and we match the props and the strip design to it, with the name and age. The wording can be in English, Welsh or both.",
+  },
+  {
+    q: "Is the booth suitable for a children's party?",
+    a: "Yes. Our props suit all ages, and the attendant runs the booth for the whole booking, and keeps things fun and orderly while parents enjoy the party. Two hours suits most children's parties.",
   },
   {
     q: "How far in advance should I book for a birthday?",
-    a: "Weekend dates especially Saturdays book up fast. We recommend booking at least 6 to 8 weeks in advance for birthday parties, and longer for summer and December dates.",
+    a: "Saturdays are booked first, so we suggest 6 to 8 weeks ahead for a birthday party, and longer for summer and December dates.",
   },
   {
     q: "Do you travel to birthday parties outside Swansea?",
-    a: "Yes, we cover all of South Wales including Cardiff, Bridgend, Neath, Llanelli, Barry and surrounding areas.",
+    a: "Yes. We cover Gower, Neath, Port Talbot, Llanelli, Bridgend, Cardiff and the rest of South Wales. Travel is free within 25 miles of Swansea; further afield, we quote it before you book.",
   },
 ];

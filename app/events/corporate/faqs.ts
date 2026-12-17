@@ -4,11 +4,11 @@ import type { Faq } from "@/lib/schema";
 export const FAQS: Faq[] = [
   {
     q: "Can you add our company branding to the prints?",
-    a: "Yes — every corporate booking includes a custom branded photo strip overlay. Send us your logo and brand guidelines and we create a template that fits your event perfectly.",
+    a: "Yes. Every corporate booking includes a custom branded photo strip overlay. Send us your logo and brand guidelines and we create a template that fits your event perfectly.",
   },
   {
     q: "Do you handle large corporate groups?",
-    a: "Yes. Our open air Selfie Pod is designed for high throughput — we can comfortably handle large corporate groups without queues building up. Let us know your expected guest numbers when enquiring.",
+    a: "Yes. The open Selfie Pod suits big groups and prints in seconds, so the queue keeps moving. Let us know your expected guest numbers when enquiring.",
   },
   {
     q: "Can you set up at Cardiff venues for corporate events?",

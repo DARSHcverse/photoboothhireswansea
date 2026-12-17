@@ -5,6 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import PageHero from "../../components/PageHero";
 import PriceTable from "../../components/PriceTable";
+import EventCards from "../../components/EventCards";
+import RelatedLinks from "../../components/RelatedLinks";
 import { useReveal } from "../../components/useReveal";
 import { FAQS as faqs } from "./faqs";
 
@@ -12,7 +14,7 @@ const introBullets = [
   "Fun themed props matched to your party theme and age group",
   "Instant prints guests take home as keepsakes from the night",
   "Custom strip design with the birthday person's name and age",
-  "Works in homes, halls, restaurants, hotels and outdoor marquees",
+  "Works in homes, clubs, halls, restaurants and hotels, or in a marquee",
   "Flexible 2 to 5 hour packages to suit any party length",
 ];
 
@@ -43,8 +45,8 @@ export default function BirthdaysPage() {
     <main>
       <PageHero
         eyebrow="Birthdays and Parties"
-        title="BIRTHDAY PARTY PHOTO BOOTH HIRE SWANSEA"
-        description="Whether it is a 21st, a 40th, or a 50th milestone — make it a night they will actually remember. Fun props, instant prints, and a booth that runs itself."
+        title="BIRTHDAY PARTY PHOTO BOOTH HIRE IN SWANSEA"
+        description="18ths, 21sts, milestone birthdays and kids' parties across Swansea and South Wales. Fun props, unlimited prints and an attendant who runs the booth all night."
         heroBg="/assets/hero-banner-4.webp"
       />
 
@@ -60,14 +62,59 @@ export default function BirthdaysPage() {
       <section style={{ padding: "clamp(4rem,7vw,6rem) 0" }}>
         <div className="mx-auto px-4 md:px-3 grid gap-8 items-center" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))" }}>
           <div className="reveal">
-            <span className="eyebrow">Why PBH</span>
-            <h2 className="section-title">Why Birthday Parties Love PBH</h2>
+            <span className="eyebrow">Why Us</span>
+            <h2 className="section-title">Why birthday parties book us</h2>
             <ul className="bullet-list text-sm mb-6">
               {introBullets.map((b) => <li key={b}>{b}</li>)}
             </ul>
           </div>
           <div className="reveal relative w-full overflow-hidden rounded-[var(--radius-xl)]" style={{ aspectRatio: "4 / 3", ...cardStyle }}>
-            <Image src="/assets/hero-banner-4.webp" alt="Birthday party photo booth" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+            <Image src="/assets/hero-banner-4.webp" alt="Party guests in hats and novelty glasses posing in a photo booth" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+          </div>
+        </div>
+      </section>
+
+      <section style={{ padding: "0 0 clamp(4rem,7vw,6rem)" }}>
+        <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
+          <EventCards hrefs={["/events/18th-birthday", "/events/21st-birthday"]} headingLevel="h2" />
+        </div>
+      </section>
+
+      <section style={{ padding: "0 0 clamp(4.75rem,8vw,7.5rem)" }}>
+        <div className="mx-auto px-4 md:px-3 grid gap-6" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,340px),1fr))" }}>
+          <div className="reveal p-8 md:p-10 rounded-[var(--radius-xl)]" style={cardStyle}>
+            <span className="eyebrow">Milestones</span>
+            <h2 className="section-title">Milestone birthdays</h2>
+            <p>
+              30th, 40th, 50th or 60th, a milestone birthday brings together friends and family who may not have
+              been in the same room for years. The booth gets everyone in one photo, and each guest takes home a strip
+              with the name, the number and your colours.
+            </p>
+            <p className="m-0">
+              For a grown-up party, the Glam Booth&rsquo;s black and white portraits make a lovely keepsake. Four hours
+              adds a guest book, so you go home with a strip and a message from every guest.
+            </p>
+          </div>
+          <div className="reveal p-8 md:p-10 rounded-[var(--radius-xl)]" style={cardStyle}>
+            <span className="eyebrow">Kids&rsquo; Parties</span>
+            <h2 className="section-title">Kids&rsquo; parties</h2>
+            <p>
+              Children love dressing up with props and seeing their strip print in seconds. A 2 hour booking suits
+              most children&rsquo;s parties, and the attendant runs the booth the whole time, so parents can enjoy the
+              party too.
+            </p>
+            <p className="m-0">
+              Strips can carry the birthday child&rsquo;s name, age and party theme, from superheroes to princesses.
+            </p>
+          </div>
+          <div className="reveal p-8 md:p-10 rounded-[var(--radius-xl)]" style={cardStyle}>
+            <span className="eyebrow">Venues</span>
+            <h2 className="section-title">Rugby clubs, social clubs and halls</h2>
+            <p className="m-0">
+              Many South Wales parties are held at rugby clubs, cricket clubs, social clubs and community halls. The
+              booth fits in a corner of the function room: about 3 m by 3 m of flat floor near a socket. We also set
+              up at homes, restaurants and hotels across Swansea (Abertawe), Neath, Port Talbot, Llanelli and Bridgend.
+            </p>
           </div>
         </div>
       </section>
@@ -108,7 +155,7 @@ export default function BirthdaysPage() {
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div className="reveal text-center p-5 sm:p-10 md:p-14 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Pricing</span>
-            <h2 className="section-title">Birthday photo booth pricing</h2>
+            <h2 className="section-title">Birthday packages</h2>
             <div className="my-6">
               <PriceTable />
             </div>
@@ -169,8 +216,9 @@ export default function BirthdaysPage() {
             </p>
             <Link href="/quickquote" className="btn btn-light">Get a Free Quote</Link>
             <p className="text-sm mt-4 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Now taking bookings for 2027 events — secure your date early.
+              Free travel within 25 miles of Swansea.
             </p>
+            <RelatedLinks hrefs={["/events/18th-birthday", "/events/21st-birthday", "/events/christenings-and-communions", "/packages"]} />
           </div>
         </div>
       </section>

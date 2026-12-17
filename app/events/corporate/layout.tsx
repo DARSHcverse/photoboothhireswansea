@@ -8,17 +8,17 @@ const SITE_URL = "https://www.photoboothhireswansea.co.uk";
 const PAGE_URL = `${SITE_URL}/events/corporate`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Corporate Photo Booth Hire South Wales | Branded" },
+  title: { absolute: "Corporate Event Photo Booth Hire Swansea & South Wales" },
   description:
-    "Branded photo booth hire for corporate events in Swansea and Cardiff. Custom overlays, professional attendant, one clear invoice. From £250.",
+    "Branded photo booths for staff summer parties, awards nights and corporate events in Swansea and South Wales. Attendant and one clear invoice. From £250.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
     locale: "en_GB",
     siteName: BUSINESS_NAME,
-    title: "Corporate Photo Booth Hire South Wales | Branded",
+    title: "Corporate Event Photo Booth Hire Swansea & South Wales",
     description:
-      "Branded photo booth hire for corporate events in Swansea and Cardiff. Custom overlays, professional attendant, one clear invoice. From £250.",
+      "Branded photo booths for staff summer parties, awards nights and corporate events in Swansea and South Wales. Attendant and one clear invoice. From £250.",
     url: PAGE_URL,
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Corporate photo booth hire Swansea Cardiff" }],
   },

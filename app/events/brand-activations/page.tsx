@@ -91,7 +91,7 @@ export default function BrandActivationsPage() {
             <span className="eyebrow">Which Booth</span>
             <h2 className="section-title">Which booth suits a brand activation?</h2>
             <p>
-              The Selfie Pod is the most versatile for brand activations — open air, highly brandable, and handles
+              The Selfie Pod is the most versatile for brand activations — an open design, highly brandable, and handles
               high footfall environments well. For premium launches or luxury brand events the Glam Booth creates
               a more exclusive, editorial feel with its black and white glamour output.
             </p>
