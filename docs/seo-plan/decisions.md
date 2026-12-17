@@ -36,8 +36,15 @@ Darshan changed the hire prices, overriding the brief's "do not change prices" r
 - Enclosed Booth: £275 / £345 / £420 / £490
 - Glam Booth: £325 / £425 / £475 / £550
 
-Range £250 to £550 (computed in lib/schema.ts). Package contents, inclusions and extra prints are unchanged. Prices live only in `PRICES` in lib/pricing.ts; the blog cost guide and the content guides were updated by hand. The old public/*.html files and public/js/main.js still hold old prices but are never served: next.config.ts permanently redirects every .html page to the live route.
+Range £250 to £550 (computed in lib/schema.ts). Package contents, inclusions and extra prints are unchanged. Prices live only in `PRICES` in lib/pricing.ts; the blog cost guide and the content guides were updated by hand. The old public/*.html pages, js/main.js and css/style.css were deleted on 17 December 2026; next.config.ts sends each old .html URL to its live page with a 301.
 
 ## Eid page (17 December 2026)
 - The women-only space (female attendant) is available with any package, including 2 and 3 hours.
 - Don't promise to hold two possible Eid dates for one booking. The page only says dates depend on the moon sighting.
+
+## Follow-ups (17 December 2026)
+- Legacy files: delete public/*.html (keep google-site-verification.html), js/main.js and css/style.css. Every old .html URL 301s to its live page from next.config.ts.
+- Travel near the edge: Pencoed, Kidwelly and the Garw and Ogmore valleys. Never state exact miles for them; say "about 25 miles" and "travel may apply". The free-travel promise stays "within 25 miles of Swansea".
+- Enquiry hours (calls and WhatsApp): Monday to Sunday, 9am to 8pm. Set in ENQUIRY_HOURS in config/site.ts; feeds the schema's openingHoursSpecification and the contact page.
+- Demand claims: we haven't run UK events yet. Never say dates are "already held", "book out fast" or "fill by mid-year", or that a booth is "the most popular". Use neutral lines: "Summer Saturdays are the most popular dates, so enquire early" and "December is our busiest month, so enquire early".
+- Blog title tags stay under 60 characters with the main keyword near the start. Set them with `seoTitle` in the post's frontmatter (used as the whole <title>); the H1 and URL keep the full title and slug.
