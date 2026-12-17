@@ -209,20 +209,22 @@
       "id": "E",
       "title": "New page /events/rugby-club-presentation-nights",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 5): /events/rugby-club-presentation-nights with the brief's title (60 chars), meta, H1 'Photo Booths for Club Presentation Nights', clubhouse points, season timing (rugby Apr-May, football May, cricket Sep), links to 18th/21st/weddings, 4 FAQs. DBS line for junior nights is a TODO(confirm) only."
     },
     {
       "id": "F",
       "title": "New page /events/christenings-and-communions",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 5): /events/christenings-and-communions with the brief's title, meta, H1, daytime 2-3h, soft strip designs, communion season May-June, naming days and baby showers, 3 FAQs. Engagement related link appears once page I exists."
     },
     {
       "id": "G",
       "title": "New page /events/eid",
       "session": 2,
-      "done": false,
-      "notes": "Women-only space offered: highlighted callout with the exact wording in decisions.md 8."
+      "done": true,
+      "notes": "Done (session 2, Part 5): /events/eid with the brief's title, meta, H1, intro, 2027 dates (provisional, moon sighting), Eid Mubarak in English and Arabic, and Darshan's women-only wording as a full-width highlighted callout plus the FAQ answer (one constant, WOMEN_ONLY_TEXT in faqs.ts). EventLanding now renders highlighted sections full width above the cards."
     },
     {
       "id": "H",

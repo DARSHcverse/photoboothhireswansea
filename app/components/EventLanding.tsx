@@ -62,6 +62,17 @@ const faqCardStyle = {
   boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.05), 0 14px 34px rgba(0,0,0,0.2)",
 };
 
+function SectionCard({ section: s }: { section: LandingSection }) {
+  return (
+    <div className="reveal p-8 md:p-10 rounded-[var(--radius-xl)]" style={s.highlight ? highlightStyle : cardStyle}>
+      <span className="eyebrow">{s.eyebrow}</span>
+      <h2 className="section-title">{s.title}</h2>
+      <div className="flex flex-col gap-4 [&>p]:m-0">{s.body}</div>
+      {s.cta && <Link href={s.cta.href} className="btn btn-primary mt-6">{s.cta.label}</Link>}
+    </div>
+  );
+}
+
 export default function EventLanding(props: EventLandingProps) {
   const { hero, availability, intro, included, booth, sections = [], cards, pricing, faqTitle, faqs, cta, related } = props;
   const [open, setOpen] = useState<number | null>(null);
@@ -140,22 +151,20 @@ export default function EventLanding(props: EventLandingProps) {
         </div>
       </section>
 
-      {/* PAGE-SPECIFIC SECTIONS */}
+      {/* PAGE-SPECIFIC SECTIONS: highlighted callouts full width first, then the cards */}
       {sections.length > 0 && (
         <section style={{ padding: "0 0 clamp(4.75rem,8vw,7.5rem)" }}>
-          <div className="mx-auto px-4 md:px-3 grid gap-6" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,340px),1fr))" }}>
-            {sections.map((s) => (
-              <div
-                key={s.title}
-                className="reveal p-8 md:p-10 rounded-[var(--radius-xl)]"
-                style={s.highlight ? { ...highlightStyle, gridColumn: "1 / -1" } : cardStyle}
-              >
-                <span className="eyebrow">{s.eyebrow}</span>
-                <h2 className="section-title">{s.title}</h2>
-                <div className="flex flex-col gap-4 [&>p]:m-0">{s.body}</div>
-                {s.cta && <Link href={s.cta.href} className="btn btn-primary mt-6">{s.cta.label}</Link>}
-              </div>
+          <div className="mx-auto px-4 md:px-3 grid gap-6" style={{ maxWidth: "1240px" }}>
+            {sections.filter((s) => s.highlight).map((s) => (
+              <SectionCard key={s.title} section={s} />
             ))}
+            {sections.some((s) => !s.highlight) && (
+              <div className="grid gap-6" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,340px),1fr))" }}>
+                {sections.filter((s) => !s.highlight).map((s) => (
+                  <SectionCard key={s.title} section={s} />
+                ))}
+              </div>
+            )}
           </div>
         </section>
       )}
