@@ -147,8 +147,11 @@ export default function WeddingsPage() {
             <span className="eyebrow">Venues</span>
             <h2 className="section-title">Gower, Mumbles and South Wales venues</h2>
             <p>
-              We travel to hotels, barns, coastal venues and rugby clubs across Swansea, Gower (Gŵyr), Mumbles,
-              Neath, Port Talbot, Llanelli and Bridgend. The booth goes indoors, or in a marquee on stable, level
+              We travel to hotels, barns, coastal venues and rugby clubs across Swansea,{" "}
+              <Link href="/photo-booth-hire-gower" style={{ color: "var(--color-accent)" }}>Gower (Gŵyr) and Mumbles</Link>,{" "}
+              <Link href="/photo-booth-hire-neath-port-talbot" style={{ color: "var(--color-accent)" }}>Neath and Port Talbot</Link>,{" "}
+              <Link href="/photo-booth-hire-llanelli" style={{ color: "var(--color-accent)" }}>Llanelli</Link> and{" "}
+              <Link href="/photo-booth-hire-bridgend" style={{ color: "var(--color-accent)" }}>Bridgend</Link>. The booth goes indoors, or in a marquee on stable, level
               ground. Travel is free within 25 miles of Swansea; beyond that, we quote it before you book.
             </p>
           </div>

@@ -131,3 +131,12 @@ export function eventBreadcrumb(name: string, url: string) {
 }
 
 export { BUSINESS_REF };
+
+/** Home > South Wales (the areas hub) > page. */
+export function areaBreadcrumb(name: string, url: string) {
+  return breadcrumbSchema([
+    ["Home", SITE_URL],
+    ["South Wales", `${SITE_URL}/photo-booth-hire-south-wales`],
+    [name, url],
+  ]);
+}

@@ -25,8 +25,9 @@ const OUT = path.join(ROOT, "data", "page-dates.json");
 
 /** Shared files whose content appears on a route, keyed by route. */
 const EXTRA_DEPS = {
-  "/": ["app/HomeContent.tsx", "lib/pricing.ts", "app/components/PopularNow.tsx", "config/seasons.ts", "config/events.ts"],
+  "/": ["app/HomeContent.tsx", "lib/pricing.ts", "app/components/PopularNow.tsx", "config/seasons.ts", "config/events.ts", "config/areas.ts"],
   "/events": ["config/events.ts"],
+  "/photo-booth-hire-south-wales": ["config/areas.ts"],
   "/packages": ["lib/pricing.ts"],
   "/quickquote": ["lib/pricing.ts", "app/components/PriceCalculator.tsx"],
   "/gallery": ["app/data/gallery-images.ts"],
@@ -38,6 +39,9 @@ const SKIP_DIRS = new Set(["api", "components", "data"]);
 function git(args) {
   return execFileSync("git", args, { cwd: ROOT, encoding: "utf8" }).trim();
 }
+
+/** Shared page layouts: a page that imports one also depends on it. */
+const SHARED_LAYOUTS = ["app/components/EventLanding.tsx", "app/components/LocationLanding.tsx"];
 
 function findRoutes(dir, segments = []) {
   const routes = [];
@@ -64,7 +68,12 @@ function filesFor({ route, dir }) {
     .filter((full) => statSync(full).isFile())
     .map((full) => path.relative(ROOT, full));
   const extra = (EXTRA_DEPS[route] ?? []).filter((f) => existsSync(path.join(ROOT, f)));
-  return [...own, ...extra];
+  // Pages built on a shared layout also change when that layout does.
+  const page = path.join(ROOT, own.find((f) => f.endsWith("page.tsx")) ?? "");
+  const shared = existsSync(page) && statSync(page).isFile()
+    ? SHARED_LAYOUTS.filter((f) => readFileSync(page, "utf8").includes(path.basename(f, ".tsx")))
+    : [];
+  return [...own, ...extra, ...shared];
 }
 
 function lastChanged(files) {

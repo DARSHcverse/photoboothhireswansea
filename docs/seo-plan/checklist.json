@@ -126,14 +126,14 @@
       "title": "Update home page title, meta, seasonal block, location links",
       "session": 2,
       "done": true,
-      "notes": "Done (session 2, Part 2): title 'Photo Booth Hire Swansea & South Wales | Photobooth Hire Swansea', new meta (also the root layout defaults), OG alt; S16 block already live. Still to do in Part 7: point the 'Swansea & Surrounding Areas' card at the South Wales hub and add the location links."
+      "notes": "Done (session 2, Part 2): title 'Photo Booth Hire Swansea & South Wales | Photobooth Hire Swansea', new meta (also the root layout defaults), OG alt; S16 block already live. Part 7: 'Swansea & Surrounding Areas' card now links to the South Wales hub, and an 'Areas we cover' link row under the events cards lists the four location pages and the hub."
     },
     {
       "id": "U-weddings",
       "title": "Rewrite /events/weddings body",
       "session": 2,
       "done": true,
-      "notes": "Done (session 2, Part 1): title, meta, H1, intro, Why couples choose us, Wedding packages (PriceTable, 4h note), Booking a summer wedding, Gower/Mumbles/South Wales venues, 8 FAQs (beach/marquee answer per decisions.md 8; certificates line is a TODO(confirm)). Related links to engagement parties and Gower page added in Part 7 once those pages exist (TODO in page)."
+      "notes": "Done (session 2, Part 1): title, meta, H1, intro, Why couples choose us, Wedding packages (PriceTable, 4h note), Booking a summer wedding, Gower/Mumbles/South Wales venues, 8 FAQs (beach/marquee answer per decisions.md 8; certificates line is a TODO(confirm)). Related links to engagement parties and Gower page added in Part 7 once those pages exist (TODO in page). Part 7: venues section links the Gower, Neath Port Talbot, Llanelli and Bridgend pages; related links show engagement parties and Gower."
     },
     {
       "id": "U-proms",
@@ -244,32 +244,36 @@
       "id": "J",
       "title": "New page /photo-booth-hire-gower",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 7): /photo-booth-hire-gower. Popular: weddings, engagement parties, summer parties. All of Gower within 25 miles, free. Built on the shared LocationLanding layout: own intro (no copy shared between location pages), towns list, venue types (no named venue described as a past booking), travel note, 'Popular here' row of 3 event pages, PriceTable, 4 FAQs (travel, quote, booth), Service schema with areaServed for the area, FAQPage, breadcrumb Home > South Wales > page. No map: the site has no map pattern. Registered in config/areas.ts (footer, hub, homepage links)."
     },
     {
       "id": "K",
       "title": "New page /photo-booth-hire-neath-port-talbot",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 7): /photo-booth-hire-neath-port-talbot. Popular: 18th, club presentation nights, weddings. Every listed town (incl. Glynneath, Seven Sisters) estimated inside 25 miles by road, free. Built on the shared LocationLanding layout: own intro (no copy shared between location pages), towns list, venue types (no named venue described as a past booking), travel note, 'Popular here' row of 3 event pages, PriceTable, 4 FAQs (travel, quote, booth), Service schema with areaServed for the area, FAQPage, breadcrumb Home > South Wales > page. No map: the site has no map pattern. Registered in config/areas.ts (footer, hub, homepage links)."
     },
     {
       "id": "L",
       "title": "New page /photo-booth-hire-south-wales (areas hub)",
       "session": 2,
-      "done": false,
-      "notes": "When built, add it back to the footer areas list in app/components/Footer.tsx (TODO(page L))."
+      "done": true,
+      "notes": "Done (session 2, Part 7): /photo-booth-hire-south-wales hub with a card per location page plus the Cardiff site, travel paragraph, free and quoted town lists, PriceTable, Service schema (all AREAS_SERVED) and breadcrumb Home > South Wales. Footer 'Areas we cover' now: Swansea, South Wales hub, the four location pages, Cardiff site."
     },
     {
       "id": "M",
       "title": "New page /photo-booth-hire-llanelli",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 7): /photo-booth-hire-llanelli. Popular: birthdays, weddings, Eid. Free: Llanelli, Burry Port, Pembrey, Kidwelly, Llangennech, Pontarddulais, Ammanford. Quoted: Carmarthen. Parc y Scarlets named as a venue type only. Built on the shared LocationLanding layout: own intro (no copy shared between location pages), towns list, venue types (no named venue described as a past booking), travel note, 'Popular here' row of 3 event pages, PriceTable, 4 FAQs (travel, quote, booth), Service schema with areaServed for the area, FAQPage, breadcrumb Home > South Wales > page. No map: the site has no map pattern. Registered in config/areas.ts (footer, hub, homepage links)."
     },
     {
       "id": "N",
       "title": "New page /photo-booth-hire-bridgend",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 7): /photo-booth-hire-bridgend. Popular: weddings, birthdays, club nights. Free: Bridgend, Porthcawl, Maesteg, Pyle, Kenfig Hill. Quoted/confirmed in quote: Pencoed, Garw and Ogmore valleys (around or just over 25 miles by road; estimates, Darshan to sanity-check). Built on the shared LocationLanding layout: own intro (no copy shared between location pages), towns list, venue types (no named venue described as a past booking), travel note, 'Popular here' row of 3 event pages, PriceTable, 4 FAQs (travel, quote, booth), Service schema with areaServed for the area, FAQPage, breadcrumb Home > South Wales > page. No map: the site has no map pattern. Registered in config/areas.ts (footer, hub, homepage links)."
     },
     {
       "id": "BLOG",

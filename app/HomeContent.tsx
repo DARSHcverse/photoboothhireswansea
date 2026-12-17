@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import RelatedLinks from "./components/RelatedLinks";
+import { AREA_PAGES } from "@/config/areas";
 import { useReveal } from "./components/useReveal";
 import { PRE_LAUNCH } from "@/config/site";
 import { BOOTH_LABELS, NO_HIDDEN_FEES, PACKAGE_LIST, formatGBP } from "@/lib/pricing";
@@ -325,7 +327,7 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
               { pill: "Proms",      title: "Prom Events",                    desc: "Fast queues and school-branded strips for Year 11 proms and sixth-form leavers' balls.",   accent: "var(--color-sky-bright)", href: "/events/proms" },
               { pill: "Corporate",  title: "Corporate & Brand Events",       desc: "Professional hosting, branded templates, and a booth experience that feels fun without losing its edge.", accent: "var(--color-accent)",    href: "/events/corporate" },
               { pill: "Birthdays",  title: "Birthdays & Private Parties",    desc: "Playful props, colourful prints, and a flexible setup for homes, halls, restaurants, and hotels.",       accent: "var(--color-rose)",       href: "/events/birthdays" },
-              { pill: "Coverage",   title: "Swansea & Surrounding Areas",     desc: "Covering South Wales and surrounding areas for weddings, corporate events, school proms, and private parties.", accent: "var(--color-sky-bright)", href: "/photo-booth-hire-cardiff" },
+              { pill: "Coverage",   title: "Swansea & Surrounding Areas",     desc: "Gower, Mumbles, Neath, Port Talbot, Llanelli, Bridgend and the rest of South Wales, with free travel within 25 miles of Swansea.", accent: "var(--color-sky-bright)", href: "/photo-booth-hire-south-wales" },
             ].map(({ pill, title, desc, accent, href }) => (
               <article
                 key={title}
@@ -355,6 +357,12 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
                 </Link>
               </article>
             ))}
+          </div>
+          <div className="reveal text-center">
+            <RelatedLinks
+              heading="Areas we cover"
+              hrefs={[...AREA_PAGES.map((a) => a.href), "/photo-booth-hire-south-wales"]}
+            />
           </div>
         </div>
       </section>

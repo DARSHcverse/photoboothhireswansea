@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import { FOOTER_EVENTS } from "@/config/events";
+import { AREA_PAGES, CARDIFF_SITE_URL, HUB_HREF } from "@/config/areas";
 import { trackCtaClick, trackPhoneClick, trackEmailClick, trackSocialClick, trackWhatsAppClick } from "@/lib/analytics";
 import { EMAIL, INSTAGRAM_URL, PHONE_CALL, PHONE_WHATSAPP, CALLS_ENABLED } from "@/config/site";
 
@@ -20,12 +21,12 @@ const navLinks = [
   { href: "/blog",         label: "Blog" },
 ];
 
-// TODO(page L): add { href: "/photo-booth-hire-south-wales", label: "Photo Booth Hire South Wales" }
-// once that page exists. Until then there is no South Wales link: it used to
-// point at the Cardiff page, which is a different page with a different name.
+// Swansea, the South Wales hub, each location page (config/areas.ts), then the Cardiff site.
 const areas = [
   { href: "/",                                      label: "Photo Booth Hire Swansea" },
-  { href: "https://www.photoboothhirecardiff.co.uk", label: "Photo Booth Hire Cardiff" },
+  { href: HUB_HREF,                                 label: "Photo Booth Hire South Wales" },
+  ...AREA_PAGES.map(({ href, title }) => ({ href, label: title })),
+  { href: CARDIFF_SITE_URL,                         label: "Photo Booth Hire Cardiff" },
 ];
 
 // Top event pages from config/events.ts (footerRank), then the trade page.

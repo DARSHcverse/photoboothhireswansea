@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { eventByHref } from "@/config/events";
+import { areaByHref, HUB_HREF } from "@/config/areas";
 
 /** Pages that are not event pages but are often linked as "related". */
 const OTHER_PAGES: Record<string, string> = {
@@ -8,16 +9,17 @@ const OTHER_PAGES: Record<string, string> = {
   "/photobooths": "Compare our booths",
   "/backdrop": "Backdrops",
   "/event-managers": "For event managers",
+  [HUB_HREF]: "Photo Booth Hire South Wales",
 };
 
 /**
  * A short row of links to related pages, resolved from config so titles stay in step.
- * A page that is not in config/events.ts or OTHER_PAGES yet is left out, so a page can
+ * A page that is not in config/events.ts, config/areas.ts or OTHER_PAGES yet is left out, so a page can
  * list related pages that are still to be built and they appear once they are added.
  */
 export default function RelatedLinks({ hrefs, heading = "You might also like" }: { hrefs: string[]; heading?: string }) {
   const links = hrefs.flatMap((href) => {
-    const title = eventByHref(href)?.title ?? OTHER_PAGES[href];
+    const title = eventByHref(href)?.title ?? areaByHref(href)?.title ?? OTHER_PAGES[href];
     return title ? [{ href, title }] : [];
   });
   if (links.length === 0) return null;
