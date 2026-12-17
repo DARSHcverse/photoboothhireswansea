@@ -3,10 +3,10 @@
 import { useState } from "react";
 import Link from "next/link";
 import PageHero from "../components/PageHero";
-import { FormInput, FormSelect, FormTextarea } from "../components/FormCard";
+import { FormInput, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
 import { AREA_PAGES, CARDIFF_SITE_URL, HUB_HREF } from "@/config/areas";
-import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, CALLS_ENABLED, ENQUIRY_HOURS, LAUNCH_DATE_ISO } from "@/config/site";
+import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, CALLS_ENABLED, ENQUIRY_HOURS } from "@/config/site";
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -91,22 +91,21 @@ export default function ContactPage() {
 
           {/* Form card */}
           <div className="reveal p-5 md:p-8 rounded-[var(--radius-xl)]" style={cardStyle}>
-            <span className="eyebrow">Enquiry Form</span>
-            <h2 className="section-title">Let&rsquo;s plan your event</h2>
+            <span className="eyebrow">Contact Form</span>
+            <h2 className="section-title">Send us a message</h2>
+            <p className="text-sm mb-4">
+              Planning an event? <Link href="/quickquote" style={{ color: "var(--color-accent)" }}>Get a quick quote</Link> instead
+              and see your price straight away.
+            </p>
             <form onSubmit={handleSubmit} className="grid gap-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <FormInput id="contact-fullName" name="fullName" label="Full Name" type="text" required />
-                <FormInput id="contact-email" name="email" label="Email" type="email" required />
-                <FormInput id="contact-phoneNumber" name="phoneNumber" label="Phone" type="tel" required />
-                <FormSelect id="contact-service" name="service" label="Event Type" options={["Wedding","Prom","Graduation","Corporate Event","Birthday Party","Other Celebration"]} />
-                <FormInput id="contact-eventDate" name="eventDate" label="Event Date" type="date" min={LAUNCH_DATE_ISO} />
-                <FormInput id="contact-eventLocation" name="eventLocation" label="Venue / Location" type="text" />
-                <FormSelect id="contact-packageInterest" name="packageInterest" label="Package Interest" options={["Selfie Pod","Glam Booth","Enclosed Booth","Not sure yet"]} />
+                <FormInput id="contact-fullName" name="fullName" label="Name" type="text" autoComplete="name" required />
+                <FormInput id="contact-email" name="email" label="Email" type="email" autoComplete="email" required />
               </div>
-              <FormTextarea id="contact-message" name="message" label="Message" placeholder="Tell us about your event, timings, guest numbers, or any styling ideas." required />
+              <FormTextarea id="contact-message" name="message" label="What are you contacting us about?" placeholder="Your message" required />
               {status === "error" && <p className="text-sm text-red-400">Something went wrong. Please try again or email us directly.</p>}
               <button type="submit" className="btn btn-primary" disabled={status === "sending"}>
-                {status === "sending" ? "Sending…" : "Send My Enquiry"}
+                {status === "sending" ? "Sending…" : "Send Message"}
               </button>
             </form>
           </div>
