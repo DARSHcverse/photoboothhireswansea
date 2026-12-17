@@ -6,6 +6,7 @@ import Link from "next/link";
 import PageHero from "../../components/PageHero";
 import PriceTable from "../../components/PriceTable";
 import AvailabilityNote from "../../components/AvailabilityNote";
+import { PRE_LAUNCH } from "@/config/site";
 import { useReveal } from "../../components/useReveal";
 import { FAQS as faqs } from "./faqs";
 
@@ -172,7 +173,9 @@ export default function ChristmasPartiesPage() {
             </p>
             <Link href="/quickquote" className="btn btn-light">Get a Free Quote</Link>
             <p className="text-sm mt-4 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Now taking bookings for 2027 events — secure your date early.
+              {PRE_LAUNCH
+                ? "Now taking bookings for 2027 events — secure your date early."
+                : "Now booking 2027 and 2028 events — secure your date early."}
             </p>
             <p className="text-sm mt-2 mb-0" style={{ color: "var(--color-fg-muted)" }}>
               Christmas 2027 party dates will fill by mid-year — get in touch early to avoid missing out.

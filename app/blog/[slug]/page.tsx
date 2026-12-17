@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url = postUrl(post.slug);
 
   return {
-    title: { absolute: `${post.title} | Photo Booth Hire Swansea` },
+    title: { absolute: post.seoTitle ?? `${post.title} | Photo Booth Hire Swansea` },
     description: post.description,
     alternates: { canonical: url },
     openGraph: {
@@ -160,7 +160,8 @@ export default async function BlogPostPage({ params }: Props) {
                 src={post.image}
                 alt={post.imageAlt}
                 fill
-                priority
+                preload
+                fetchPriority="high"
                 sizes="(max-width: 860px) 100vw, 820px"
                 className="object-cover"
               />

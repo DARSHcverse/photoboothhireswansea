@@ -107,6 +107,7 @@ function toPost(fileName: string): Post {
   return {
     slug,
     title: asString(data.title, slug),
+    seoTitle: asString(data.seoTitle) || undefined,
     description: asString(data.description),
     date,
     // Posts that have never been revised report their publish date.

@@ -279,7 +279,7 @@
       "id": "BLOG",
       "title": "Prom and leavers' checklist post; flag 2027-wedding-season post for March review",
       "session": 2,
-      "done": false
+      "done": true
     }
   ],
   "decisions": "docs/seo-plan/decisions.md (Darshan's answers to every [confirm] item; overrides the brief)"

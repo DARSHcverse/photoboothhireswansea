@@ -6,6 +6,7 @@ import Link from "next/link";
 import PageHero from "../../components/PageHero";
 import PriceTable from "../../components/PriceTable";
 import { useReveal } from "../../components/useReveal";
+import { PRE_LAUNCH } from "@/config/site";
 import { FAQS as faqs } from "./faqs";
 
 const introBullets = [
@@ -168,7 +169,9 @@ export default function BrandActivationsPage() {
             </p>
             <Link href="/quickquote" className="btn btn-light">Get a Free Quote</Link>
             <p className="text-sm mt-4 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Now taking bookings for 2027 events — secure your date early.
+              {PRE_LAUNCH
+                ? "Now taking bookings for 2027 events — secure your date early."
+                : "Now booking 2027 and 2028 events — secure your date early."}
             </p>
           </div>
         </div>

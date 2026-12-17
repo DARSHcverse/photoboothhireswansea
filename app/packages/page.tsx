@@ -60,7 +60,7 @@ export default function PackagesPage() {
               Swansea and surrounding area events.
             </p>
             <AvailabilityNote>
-              Peak 2027 dates are filling — summer Saturdays and December go first
+              Booking 2027 now: ask early for summer Saturdays and December
             </AvailabilityNote>
             {/* TODO(confirm): public liability insurance and PAT testing not in place yet (COMPLIANCE in config/site.ts). Do not claim until done. */}
           </div>

@@ -21,6 +21,8 @@ export type Category = (typeof CATEGORIES)[number];
 export interface Post {
   slug: string;
   title: string;
+  /** Optional shorter <title> tag (used as-is, no suffix) when `title` is too long for search results. */
+  seoTitle?: string;
   description: string;
   /** ISO date (YYYY-MM-DD) the post was first published. */
   date: string;
