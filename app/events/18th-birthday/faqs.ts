@@ -16,6 +16,6 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How early should we book?",
-    a: "Saturdays are booked first, so we suggest 6 to 8 weeks ahead, and longer for summer and December dates.",
+    a: "Saturdays are the most popular, so we suggest 6 to 8 weeks ahead, and longer for summer and December dates.",
   },
 ];

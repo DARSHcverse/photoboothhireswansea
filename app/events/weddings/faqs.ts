@@ -26,7 +26,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "When should we book?",
-    a: "As soon as your date is set. Summer Saturdays are booked first, so the earlier you send your date, the better. Weekday and Friday weddings are popular too.",
+    a: "As soon as your date is set. Summer Saturdays are the most popular, so the earlier you send your date, the better. Weekday and Friday weddings are popular too.",
   },
   {
     q: "Is the attendant included?",

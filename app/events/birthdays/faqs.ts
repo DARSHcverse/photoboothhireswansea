@@ -16,7 +16,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How far in advance should I book for a birthday?",
-    a: "Saturdays are booked first, so we suggest 6 to 8 weeks ahead for a birthday party, and longer for summer and December dates.",
+    a: "Saturdays are the most popular, so we suggest 6 to 8 weeks ahead for a birthday party, and longer for summer and December dates.",
   },
   {
     q: "Do you travel to birthday parties outside Swansea?",

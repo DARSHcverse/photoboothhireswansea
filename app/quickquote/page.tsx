@@ -101,7 +101,7 @@ export default function QuickQuotePage() {
             <span className="eyebrow">Check Your Date</span>
             <h2 className="section-title">Tell us about the event</h2>
             <div className="availability-notice mb-5">
-              📅 {PRE_LAUNCH ? "Now booking March 2027 onwards." : "Now booking 2027 and 2028 dates."} Summer Saturdays and December fill first — checking your date takes a minute and costs nothing.
+              📅 {PRE_LAUNCH ? "Now booking March 2027 onwards." : "Now booking 2027 and 2028 dates."} Summer Saturdays and December are the most popular dates, so it&rsquo;s worth checking early. It takes a minute and costs nothing.
             </div>
             <form onSubmit={handleSubmit} className="grid gap-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

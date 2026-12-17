@@ -12,6 +12,6 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How soon should we book?",
-    a: "Once your date and venue are set. Saturdays are booked first, so we suggest 6 to 8 weeks ahead, and longer for summer and December dates.",
+    a: "Once your date and venue are set. Saturdays are the most popular, so we suggest 6 to 8 weeks ahead, and longer for summer and December dates.",
   },
 ];

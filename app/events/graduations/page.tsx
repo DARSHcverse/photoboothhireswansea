@@ -11,7 +11,7 @@ export default function GraduationsPage() {
           "Years of work, one day to celebrate. Whether it is a family party after the ceremony, a department reception or a graduation ball, a photo booth gives every graduate and guest a printed keepsake.",
         image: "/assets/graduation.webp",
       }}
-      availability="Graduation weeks in July are booked first, so send your date once the ceremony is announced"
+      availability="Graduation weeks in July are popular, so send your date once the ceremony is announced"
       intro={{
         eyebrow: "Graduation Parties",
         title: "More than phone snaps",
@@ -59,7 +59,7 @@ export default function GraduationsPage() {
             <p>
               UWTSD&rsquo;s Swansea ceremonies are usually in mid July at the Brangwyn Hall, and Swansea
               University&rsquo;s summer ceremonies are in the last full week of July at the Bay Campus, with winter
-              ceremonies in December. Parties follow on the same days, so those weeks are booked first.
+              ceremonies in December. Parties follow on the same days, so those weeks are popular.
             </p>
           ),
           cta: { href: "/quickquote", label: "Check Your Date" },

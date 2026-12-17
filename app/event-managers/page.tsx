@@ -51,7 +51,7 @@ const benefits = [
   },
   {
     title: "Priority on your dates",
-    body: "Partners get first refusal on summer Saturdays and December dates before they are released generally — the dates that otherwise disappear first.",
+    body: "Partners get first refusal on summer Saturdays and December dates before they are released generally. These are the most popular dates of the year, so it pays to plan them early.",
   },
   {
     title: "One point of contact",

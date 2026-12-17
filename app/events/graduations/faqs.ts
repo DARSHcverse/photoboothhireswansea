@@ -16,6 +16,6 @@ export const FAQS: Faq[] = [
   },
   {
     q: "When should we book?",
-    a: "As soon as the ceremony date is announced. Graduation parties fall on the same few days in July, so those dates are booked first.",
+    a: "As soon as the ceremony date is announced. Graduation parties fall on the same few days in July, so those dates are popular and it's worth enquiring early.",
   },
 ];
