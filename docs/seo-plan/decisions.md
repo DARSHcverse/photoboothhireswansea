@@ -48,3 +48,17 @@ Range £250 to £550 (computed in lib/schema.ts). Package contents, inclusions a
 - Enquiry hours (calls and WhatsApp): Monday to Sunday, 9am to 8pm. Set in ENQUIRY_HOURS in config/site.ts; feeds the schema's openingHoursSpecification and the contact page.
 - Demand claims (internal note, never on the site): we haven't run UK events yet. Never say or hint on the site that we are new, haven't run UK events or have no UK bookings. Just don't claim specific demand for our own dates: no "already held", "booked first", "fills first", "books out/up", "disappears", "first to go", or "the most popular booth". Write general booking advice in a confident, helpful tone instead, e.g. "Summer Saturdays, December and bank holiday weekends are the most popular dates, so it's worth enquiring early", "December is our busiest month, so enquire early", "Many couples book 6 to 12 months ahead" (general, never "book us").
 - Blog title tags stay under 60 characters with the main keyword near the start. Set them with `seoTitle` in the post's frontmatter (used as the whole <title>); the H1 and URL keep the full title and slug.
+
+## Pre-push answers (17 December 2026)
+1. **No claims about what our own customers choose.** The highlight badge reads "Recommended", never "Most popular": 3 hours everywhere, 4 hours on the weddings page (`popularHours={4}`). Use "4 hours suits most weddings", "Our best all-rounder" (Selfie Pod), "a great choice" (never "the most popular choice"), and general advice such as "Summer weekends and December are busy dates for events, so it's worth enquiring early". No "go fast", "first pick", "first choice" or "already being requested".
+2. **Pre-launch wording never hints we're new.** Say "Now taking bookings from March 2027", never "Launching March 2027", "launches in", "advance bookings" or "before our first UK events". The FAQ answer on insurance, PAT and DBS no longer says they are being arranged. The gallery keeps the Melbourne (The Shan Booth) note but drops "UK event photos added from March 2027".
+3. **Booth styles are "open design", never "open-air".** "Open air" appears only in the outdoor rule (we can't set up in the open air).
+4. **The 308 redirects** (/services, /testimonials, /shop, non-www) stay as they are.
+5. **/packages hero** gets the same image preload as PageHero (in app/packages/layout.tsx).
+6. **Contact page:** the map placeholder is replaced by the "Areas we cover" list.
+
+Also decided:
+- **Contact:** CALLS_ENABLED stays false. No call option or 07544 number anywhere, including the schema. Show only "WhatsApp us: 07351 799563" and say people can message or call on WhatsApp.
+- **Payments:** bank transfer only for now. `CARD_PAYMENTS_ENABLED = false` in config/site.ts: the booking API never creates a Stripe invoice, /pay explains bank transfer, "Pay Here" is gone from the footer, and nothing mentions card or online payment. The Stripe env vars stay empty and nothing breaks without them. Bank details go on the invoice, never on the site.
+- **Name:** the business name is "Photobooth Hire Swansea" everywhere it is used as a name (header, footer, page kicker, emails, schema `name`, title suffix). "Photo Booth Hire Swansea" remains only as a search phrase (e.g. "Wedding Photo Booth Hire Swansea", the footer's area link, the schema's `alternateName`). The Cardiff domain keeps "Photo Booth Hire Cardiff" for its own title, site name and schema.
+- **Event dates:** the booking and quote APIs reject dates before 1 March 2027 (lib/event-date.ts), not only the browser.
