@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HomeContent from "./HomeContent";
+import PopularNow from "./components/PopularNow";
 import { JsonLd } from "./components/JsonLd";
 import { serviceSchema } from "@/lib/schema";
 import { BUSINESS_NAME } from "@/config/site";
@@ -31,11 +32,15 @@ const serviceNode = serviceSchema({
   url: SITE_URL,
 });
 
+// Regenerate hourly so the "Popular right now" block follows the date
+// (config/seasons.ts) without a redeploy.
+export const revalidate = 3600;
+
 export default function HomePage() {
   return (
     <>
       <JsonLd data={serviceNode} />
-      <HomeContent />
+      <HomeContent popular={<PopularNow />} />
     </>
   );
 }

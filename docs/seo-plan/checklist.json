@@ -104,20 +104,22 @@
       "id": "S15",
       "title": "Internal links: /events seasonal grid, footer Areas and Events columns",
       "session": 1,
-      "done": false
+      "done": true,
+      "notes": "Done for existing pages. config/events.ts is the one list of event pages: /events renders it grouped by season (Spring and summer, Autumn, Christmas and New Year, All year round; empty groups hidden, so Autumn appears when brief 2 adds pages), and the footer Events column takes the top 8 by footerRank plus For Event Managers. Footer Areas column: Swansea and the Cardiff site for now; add each location page (and page L) as it is built. (d) applies to every new page in session 2."
     },
     {
       "id": "S16",
       "title": "Seasonal 'Popular right now' homepage block from seasons config",
       "session": 1,
-      "done": false
+      "done": true,
+      "notes": "Done. config/seasons.ts maps UK dates to featured event hrefs: spring-summer 1 Mar to 31 Aug (weddings, proms, graduations, 18th, 21st), Christmas 15 Nov to 31 Dec (Christmas parties, corporate), default otherwise. Hrefs not yet in config/events.ts are skipped and the block tops up to 3 cards from the default, so new pages appear as soon as they are added. Homepage revalidates hourly (export const revalidate = 3600). Brief 2 adds autumn."
     },
     {
       "id": "S17",
       "title": "Welsh-language strip line (only if Darshan confirms)",
       "session": 1,
-      "done": false,
-      "notes": "Confirmed: any wording and design, including Welsh or bilingual. Add the line plainly, no TODO."
+      "done": true,
+      "notes": "Done. 'Strip wording in English, Welsh or both' added to What's included on all six event pages. New event pages must include it too."
     },
     {
       "id": "U-home",

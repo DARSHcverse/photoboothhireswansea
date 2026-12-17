@@ -23,6 +23,7 @@ const includedItems = [
   "USB digital images, plus an online gallery from 3 hours",
   "Choice of backdrop and corporate-friendly props",
   "One clear invoice for your accounts team",
+  "Strip wording in English, Welsh or both",
 ];
 
 

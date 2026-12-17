@@ -57,7 +57,7 @@ const faqs = [
 ];
 
 /* ── Component ──────────────────────────────────────────────────── */
-export default function HomePage() {
+export default function HomePage({ popular }: { popular?: React.ReactNode }) {
   const [slide, setSlide] = useState(0);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   // Slides 2-4 are decorative and not seen for at least 4.5s. Holding them
@@ -152,6 +152,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ── Popular right now (server-rendered, chosen by date) ─────── */}
+      {popular}
 
       {/* ── Launch Booking Section ─────────────────────────────────── */}
       <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0 0" }}>

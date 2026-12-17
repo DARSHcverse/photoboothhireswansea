@@ -24,6 +24,7 @@ const includedItems = [
   "USB digital images included in every package",
   "Online gallery (3+ hour packages)",
   "Choice of backdrop to match the party theme",
+  "Strip wording in English, Welsh or both",
 ];
 
 

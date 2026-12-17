@@ -1,0 +1,145 @@
+/**
+ * Every event page, in one list. /events, the footer's Events column and the
+ * homepage "Popular right now" block all read from here.
+ *
+ * To add an event page: build it, add it to STATIC_PAGES in app/sitemap.ts,
+ * then add one entry below. It then appears on /events under its season,
+ * in the footer (if footerRank is set) and on the homepage in season (if
+ * its href is listed in config/seasons.ts).
+ */
+
+export type SeasonGroup = "spring-summer" | "autumn" | "christmas" | "all-year";
+
+export interface EventPage {
+  href: string;
+  /** Card heading and footer link text. */
+  title: string;
+  eyebrow: string;
+  icon: string;
+  /** /events card text. */
+  desc: string;
+  items: string[];
+  /** Short text for the homepage card. */
+  short: string;
+  /** Pill text and colour on the homepage card. */
+  pill: string;
+  accent: string;
+  /** Which /events section it sits in. */
+  group: SeasonGroup;
+  /** Position in the footer's Events column (1 = first); omit to leave it out. */
+  footerRank?: number;
+}
+
+/** /events sections, in page order. A section with no pages is not shown. */
+export const SEASON_GROUPS: { id: SeasonGroup; title: string; intro: string }[] = [
+  {
+    id: "spring-summer",
+    title: "Spring and summer",
+    intro: "Weddings, proms and summer celebrations. Saturdays from May to September book first.",
+  },
+  {
+    id: "autumn",
+    title: "Autumn",
+    intro: "Autumn parties and celebrations across Swansea and South Wales.",
+  },
+  {
+    id: "christmas",
+    title: "Christmas and New Year",
+    intro: "Office parties, festive nights out and New Year celebrations. December dates go early.",
+  },
+  {
+    id: "all-year",
+    title: "All year round",
+    intro: "Birthdays, corporate events and brand activations, whatever the month.",
+  },
+];
+
+export const EVENT_PAGES: EventPage[] = [
+  {
+    href: "/events/weddings",
+    title: "Wedding Photo Booth Hire",
+    eyebrow: "Wedding Receptions",
+    icon: "💍",
+    desc: "Keep the energy high after the speeches with elegant prints, premium lighting, and a booth setup that feels like part of the celebration.",
+    items: ["Custom photo strip design with names and wedding date", "Guest book upgrades and stylish backdrop options", "Friendly host to keep guests moving and smiling"],
+    short: "Soft glam lighting, premium strips, and a setup that stays full from first dance to final song.",
+    pill: "Weddings",
+    accent: "var(--color-rose)",
+    group: "spring-summer",
+    footerRank: 1,
+  },
+  {
+    href: "/events/proms",
+    title: "Prom Photo Booth Hire",
+    eyebrow: "Proms & Graduations",
+    icon: "🎓",
+    desc: "Built for Year 11, Sixth Form, and university celebrations where queues need to move quickly and the setup needs to feel safe.",
+    items: ["An attendant who runs the booth for the whole event", "Fast prints for friendship groups and family photos", "Custom school or graduation branding on the strips"],
+    short: "Fast queues, school-branded strips and premium output for sixth form, Year 11, and university leavers.",
+    pill: "Proms",
+    accent: "var(--color-sky-bright)",
+    group: "spring-summer",
+    footerRank: 2,
+  },
+  {
+    href: "/events/birthdays",
+    title: "Birthday Party Photo Booth Hire",
+    eyebrow: "Birthday Parties",
+    icon: "🎉",
+    desc: "Milestone birthdays, engagement parties, baby showers, and family celebrations all benefit from a booth that keeps guests entertained.",
+    items: ["Flexible hire windows for daytime and evening parties", "Props, themed strip layouts, and digital sharing", "Suitable for homes, halls, hotels, and restaurants"],
+    short: "Playful props, colourful prints, and a flexible setup for homes, halls, restaurants, and hotels.",
+    pill: "Birthdays",
+    accent: "var(--color-rose)",
+    group: "all-year",
+    footerRank: 3,
+  },
+  {
+    href: "/events/corporate",
+    title: "Corporate Photo Booth Hire",
+    eyebrow: "Corporate Events",
+    icon: "🏢",
+    desc: "Launches, office parties, awards nights, and brand activations need something polished — a booth experience that stays on-brand.",
+    items: ["Branded overlays and print templates", "Professional hosting for client-facing events", "Ideal for social sharing and internal events"],
+    short: "Professional hosting, branded templates, and a booth experience that feels fun without losing its edge.",
+    pill: "Corporate",
+    accent: "var(--color-accent)",
+    group: "all-year",
+    footerRank: 4,
+  },
+  {
+    href: "/events/christmas-parties",
+    title: "Christmas Party Photo Booth Hire",
+    eyebrow: "Christmas Parties",
+    icon: "🎄",
+    desc: "Christmas parties, seasonal celebrations, and festive activations add a booth that keeps the room buzzing.",
+    items: ["Festive backdrop and props options", "Works for office, hotel, and venue hire nights", "USB and online gallery included in all packages from 3 hours"],
+    short: "Festive props and backdrops for office parties, hotel nights and venue hire across Swansea.",
+    pill: "Christmas",
+    accent: "var(--color-accent)",
+    group: "christmas",
+    footerRank: 5,
+  },
+  {
+    href: "/events/brand-activations",
+    title: "Brand Activation Photo Booth",
+    eyebrow: "Brand Activations",
+    icon: "📣",
+    desc: "Launches, pop-ups, and marketing campaigns where every photo needs to be on-brand and ready to share.",
+    items: ["Fully branded overlays with logo and campaign details", "High footfall throughput with quick turnaround", "QR code and digital gallery sharing for guests"],
+    short: "Fully branded overlays and fast throughput for launches, pop-ups and campaigns.",
+    pill: "Brands",
+    accent: "var(--color-sky-bright)",
+    group: "all-year",
+    footerRank: 6,
+  },
+];
+
+export function eventByHref(href: string): EventPage | undefined {
+  return EVENT_PAGES.find((e) => e.href === href);
+}
+
+/** The footer's Events column: up to 8 pages by footerRank. */
+export const FOOTER_EVENTS = EVENT_PAGES.filter((e) => e.footerRank !== undefined)
+  .sort((a, b) => (a.footerRank ?? 0) - (b.footerRank ?? 0))
+  .slice(0, 8);

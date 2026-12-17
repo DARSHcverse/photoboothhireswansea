@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Logo from "./Logo";
+import { FOOTER_EVENTS } from "@/config/events";
 import { trackCtaClick, trackPhoneClick, trackEmailClick, trackSocialClick, trackWhatsAppClick } from "@/lib/analytics";
 import { EMAIL, INSTAGRAM_URL, PHONE_CALL, PHONE_WHATSAPP, CALLS_ENABLED } from "@/config/site";
 
@@ -27,16 +28,11 @@ const areas = [
   { href: "https://www.photoboothhirecardiff.co.uk", label: "Photo Booth Hire Cardiff" },
 ];
 
+// Top event pages from config/events.ts (footerRank), then the trade page.
 const eventsLinks = [
-  { href: "/events/weddings",            label: "Wedding Photo Booth Hire" },
-  { href: "/events/corporate",           label: "Corporate Photo Booth Hire" },
-  { href: "/events/proms",               label: "Prom Photo Booth Hire" },
-  { href: "/events/birthdays",           label: "Birthday Party Photo Booth Hire" },
-  { href: "/events/christmas-parties",   label: "Christmas Party Photo Booth Hire" },
-  { href: "/events/brand-activations",   label: "Brand Activation Photo Booth" },
-  { href: "/event-managers",             label: "For Event Managers" },
+  ...FOOTER_EVENTS.map(({ href, title }) => ({ href, label: title })),
+  { href: "/event-managers", label: "For Event Managers" },
 ];
-
 const socials = [
   {
     href: INSTAGRAM_URL,

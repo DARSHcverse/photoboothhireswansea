@@ -24,6 +24,7 @@ const includedItems = [
   "Digital copies via QR code or online gallery (3+ hour packages)",
   "Choice of backdrop to match brand aesthetic",
   "Quick turnaround for high footfall activation environments",
+  "Strip wording in English, Welsh or both",
 ];
 
 

@@ -25,7 +25,8 @@ const OUT = path.join(ROOT, "data", "page-dates.json");
 
 /** Shared files whose content appears on a route, keyed by route. */
 const EXTRA_DEPS = {
-  "/": ["app/HomeContent.tsx", "lib/pricing.ts"],
+  "/": ["app/HomeContent.tsx", "lib/pricing.ts", "app/components/PopularNow.tsx", "config/seasons.ts", "config/events.ts"],
+  "/events": ["config/events.ts"],
   "/packages": ["lib/pricing.ts"],
   "/quickquote": ["lib/pricing.ts", "app/components/PriceCalculator.tsx"],
   "/gallery": ["app/data/gallery-images.ts"],

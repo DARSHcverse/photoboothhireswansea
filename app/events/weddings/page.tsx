@@ -25,6 +25,7 @@ const includedItems = [
   "USB digital images included in every package",
   "Online gallery (3+ hour packages)",
   "Guest book (4 and 5 hour packages)",
+  "Strip wording in English, Welsh or both",
 ];
 
 
