@@ -171,6 +171,13 @@
       "notes": "Done (session 2, Part 2): added Gower and Mumbles, Neath/Port Talbot/Llanelli, Welsh strip and 2028 questions; FAQPage schema reads the same list (15 questions). S8/S11 already applied in session 1."
     },
     {
+      "id": "PRICES-2026-12",
+      "title": "Update booth prices: Enclosed £275-£490, Glam £325-£550 (Darshan, 17 Dec 2026)",
+      "session": 2,
+      "done": true,
+      "notes": "Done: PRICES in lib/pricing.ts (Selfie Pod confirmed unchanged), priceRange now £250 to £550 via lib/schema.ts, blog cost guide tables and 2027 wedding post, content/ROUTINE-PROMPT.md and INSTAGRAM-VOICE.md. Legacy public/*.html and public/js/main.js left as they are: all .html routes 301 to live pages. See decisions.md."
+    },
+    {
       "id": "A",
       "title": "New page /events/graduations",
       "session": 2,

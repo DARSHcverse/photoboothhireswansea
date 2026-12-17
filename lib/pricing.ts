@@ -26,8 +26,8 @@ export type Hours = (typeof HOURS)[number];
 /** Prices in GBP, by booth then hire length. */
 export const PRICES: Record<BoothType, Record<Hours, number>> = {
   open: { 2: 250, 3: 325, 4: 400, 5: 470 },
-  glam: { 2: 300, 3: 380, 4: 460, 5: 530 },
-  enclosed: { 2: 250, 3: 325, 4: 400, 5: 470 },
+  glam: { 2: 325, 3: 425, 4: 475, 5: 550 },
+  enclosed: { 2: 275, 3: 345, 4: 420, 5: 490 },
 };
 
 /** The hire length most people book, highlighted in the calculator. */

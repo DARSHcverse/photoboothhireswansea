@@ -29,3 +29,11 @@ Keep "Extra prints" in the package lists. Every session gets its unlimited print
 ## Phone calls (17 December 2026)
 Calls are hidden for now: CALLS_ENABLED = false in config/site.ts hides every call link, the menu call icon, the call number in emails and the schema telephone. WhatsApp and email stay. Set it to true to bring them back.
 Confirmed 17 December 2026: extra prints come with every package of 4 hours or more, on every booth (Selfie Pod, Glam Booth and Enclosed Booth).
+
+## Prices (17 December 2026)
+Darshan changed the hire prices, overriding the brief's "do not change prices" rule. 2h / 3h / 4h / 5h:
+- Selfie Pod: £250 / £325 / £400 / £470 (unchanged)
+- Enclosed Booth: £275 / £345 / £420 / £490
+- Glam Booth: £325 / £425 / £475 / £550
+
+Range £250 to £550 (computed in lib/schema.ts). Package contents, inclusions and extra prints are unchanged. Prices live only in `PRICES` in lib/pricing.ts; the blog cost guide and the content guides were updated by hand. The old public/*.html files and public/js/main.js still hold old prices but are never served: next.config.ts permanently redirects every .html page to the live route.

@@ -54,7 +54,7 @@ Rotate two or three topical ones in: `#CanonR100`, `#PromNight`,
 
 Only these. Anything else must be verified against the site first.
 
-- Prices from **£250** (Selfie Pod / Enclosed, 2hr); Glam Booth from **£300**
+- Prices from **£250** (Selfie Pod, 2hr); Enclosed Booth from **£275**; Glam Booth from **£325**
 - Canon EOS R100 mirrorless camera, professional studio lighting
 - Unlimited photos, instant prints, custom strip design, props, backdrop
 - DBS-checked attendant, included in every package

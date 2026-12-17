@@ -59,10 +59,10 @@ Copy the exact format from an existing post. Specifically:
 - NEVER invent statistics, prices, reviews, awards, testimonials or customer
   names. If you need a figure you cannot verify from the existing site content,
   leave it out or write around it.
-- PRICES: the only valid source is the package table in `app/packages/page.tsx`.
+- PRICES: the only valid source is `PRICES` in `lib/pricing.ts`.
   Read it and use those figures exactly. Never state a price that is not in
-  that file. As of writing: Selfie Pod and Enclosed from £250 (2hr), Glam Booth
-  from £300 (2hr) — but always re-read the file rather than trusting this line.
+  that file. As of writing: Selfie Pod from £250, Enclosed Booth from £275 and
+  Glam Booth from £325 (2hr) — but always re-read the file rather than trusting this line.
 - INCLUSIONS: USB digital images are in EVERY package including 2 hours. The
   online gallery starts at 3 hours; guest book and attendant choice at 4.
   Verify against `app/packages/page.tsx` before stating any of this.
