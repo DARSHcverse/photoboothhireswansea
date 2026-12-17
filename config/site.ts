@@ -64,6 +64,17 @@ export function whatsappLink(prefill?: string): string {
     : PHONE_WHATSAPP.href;
 }
 
+/**
+ * When we answer enquiries (calls and WhatsApp). Feeds the LocalBusiness
+ * schema's openingHoursSpecification and the contact page. Change it here only.
+ */
+export const ENQUIRY_HOURS = {
+  days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  opens: "09:00",
+  closes: "20:00",
+  label: "Monday to Sunday, 9am to 8pm",
+} as const;
+
 export const INSTAGRAM_URL = "https://www.instagram.com/photoboothhireswansea/";
 
 /**

@@ -10,6 +10,7 @@ import {
   BUSINESS_NAME,
   CALLS_ENABLED,
   EMAIL,
+  ENQUIRY_HOURS,
   INSTAGRAM_URL,
   PHONE_CALL,
   SITE_URL,
@@ -55,7 +56,13 @@ export function localBusinessSchema() {
     areaServed: AREAS_SERVED.map((name) => ({ "@type": "Place", name })),
     priceRange: PRICE_RANGE,
     currenciesAccepted: "GBP",
-    // TODO(confirm): add openingHoursSpecification once enquiry hours are set.
+    // Enquiry hours: we travel to events, so these are when we answer.
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [...ENQUIRY_HOURS.days],
+      opens: ENQUIRY_HOURS.opens,
+      closes: ENQUIRY_HOURS.closes,
+    },
     sameAs: [INSTAGRAM_URL],
   };
 }

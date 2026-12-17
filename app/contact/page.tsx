@@ -4,7 +4,7 @@ import { useState } from "react";
 import PageHero from "../components/PageHero";
 import { FormInput, FormSelect, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
-import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, CALLS_ENABLED } from "@/config/site";
+import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, CALLS_ENABLED, ENQUIRY_HOURS } from "@/config/site";
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -120,6 +120,7 @@ export default function ContactPage() {
                   ? [{ icon: "📱", strong: `${PHONE_CALL.label}: ${PHONE_CALL.display}`, href: PHONE_CALL.href, external: false, detail: "Call us for event enquiries and planning follow-ups." }]
                   : []),
                 { icon: "💬", strong: `${PHONE_WHATSAPP.label}: ${PHONE_WHATSAPP.display}`, href: PHONE_WHATSAPP.href, external: true, detail: "WhatsApp Business, often the quickest way to check a date." },
+                { icon: "🕘", strong: ENQUIRY_HOURS.label, href: undefined, external: false, detail: CALLS_ENABLED ? "Enquiry hours for calls and WhatsApp." : "Enquiry hours for WhatsApp." },
                 { icon: "📍", strong: "Swansea, Wales, UK", href: undefined, external: false, detail: "Covering South Wales and surrounding areas." },
                 { icon: "📸", strong: "@photoboothhireswansea", href: undefined, external: false, detail: "Follow on Instagram for recent events, backdrops and booth setups." },
               ].map(({ icon, strong, href, external, detail }) => (
