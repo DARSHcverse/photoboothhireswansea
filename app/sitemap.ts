@@ -41,6 +41,8 @@ const STATIC_PAGES: [string, Freq, number][] = [
   ["/events/rugby-club-presentation-nights", "monthly", 0.7],
   ["/events/christenings-and-communions",    "monthly", 0.7],
   ["/events/eid",               "monthly", 0.7],
+  ["/events/summer-parties",    "monthly", 0.7],
+  ["/events/engagement-parties", "monthly", 0.7],
   ["/events/christmas-parties", "monthly", 0.8],
   ["/events/brand-activations", "monthly", 0.7],
   ["/event-managers",           "monthly", 0.9],

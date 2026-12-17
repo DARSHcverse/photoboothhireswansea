@@ -37,3 +37,7 @@ Darshan changed the hire prices, overriding the brief's "do not change prices" r
 - Glam Booth: £325 / £425 / £475 / £550
 
 Range £250 to £550 (computed in lib/schema.ts). Package contents, inclusions and extra prints are unchanged. Prices live only in `PRICES` in lib/pricing.ts; the blog cost guide and the content guides were updated by hand. The old public/*.html files and public/js/main.js still hold old prices but are never served: next.config.ts permanently redirects every .html page to the live route.
+
+## Eid page (17 December 2026)
+- The women-only space (female attendant) is available with any package, including 2 and 3 hours.
+- Don't promise to hold two possible Eid dates for one booking. The page only says dates depend on the moon sighting.

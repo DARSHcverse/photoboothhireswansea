@@ -224,19 +224,21 @@
       "title": "New page /events/eid",
       "session": 2,
       "done": true,
-      "notes": "Done (session 2, Part 5): /events/eid with the brief's title, meta, H1, intro, 2027 dates (provisional, moon sighting), Eid Mubarak in English and Arabic, and Darshan's women-only wording as a full-width highlighted callout plus the FAQ answer (one constant, WOMEN_ONLY_TEXT in faqs.ts). EventLanding now renders highlighted sections full width above the cards."
+      "notes": "Done (session 2, Part 5): /events/eid with the brief's title, meta, H1, intro, 2027 dates (provisional, moon sighting), Eid Mubarak in English and Arabic, and Darshan's women-only wording as a full-width highlighted callout plus the FAQ answer (one constant, WOMEN_ONLY_TEXT in faqs.ts). EventLanding now renders highlighted sections full width above the cards. Updated 17 Dec: women-only space available with any package; removed 'we hold both likely days' and its FAQ (Darshan)."
     },
     {
       "id": "H",
       "title": "New page /events/summer-parties",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 6): /events/summer-parties with the brief's title, meta, H1, events list (staff parties, fun days, school fairs, garden/marquee, community), outdoor rule (tent/gazebo/marquee, no open air or sand), Swansea Pride in May and Wales Airshow 24-25 July 2027, branded strips linking corporate and brand activations, 3 FAQs. Linked from /events/corporate."
     },
     {
       "id": "I",
       "title": "New page /events/engagement-parties",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 6): /events/engagement-parties with the brief's title, meta, H1, intro, names-and-date strip, guest book of messages (4h), 'Planning the wedding too?' linking weddings, 3 FAQs. 'Many couples try the booth first' reworded to avoid an unsupported claim. Now shows as a related link on weddings, christenings and 21st."
     },
     {
       "id": "J",

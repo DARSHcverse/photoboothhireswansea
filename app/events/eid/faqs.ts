@@ -7,10 +7,6 @@ export const WOMEN_ONLY_TEXT =
 
 export const FAQS: Faq[] = [
   {
-    q: "Can we book before the Eid date is confirmed?",
-    a: "Yes. Eid dates depend on the moon sighting, so we hold both likely days for you and confirm the final date as soon as it is announced.",
-  },
-  {
     q: "Can the strip be in Arabic?",
     a: "Yes. We design the strip with \"Eid Mubarak\" in English and Arabic, or any wording you would like, with your family name and the year.",
   },
@@ -20,6 +16,6 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Can we have a women-only space?",
-    a: `Yes. ${WOMEN_ONLY_TEXT}`,
+    a: `Yes, with any package. ${WOMEN_ONLY_TEXT}`,
   },
 ];
