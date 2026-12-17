@@ -10,72 +10,72 @@ const nextConfig: NextConfig = {
       {
         source: "/index.html",
         destination: "https://www.photoboothhireswansea.co.uk/",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/about.html",
         destination: "https://www.photoboothhireswansea.co.uk/about",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/backdrop.html",
         destination: "https://www.photoboothhireswansea.co.uk/backdrop",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/booking.html",
         destination: "https://www.photoboothhireswansea.co.uk/booking",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/contact.html",
         destination: "https://www.photoboothhireswansea.co.uk/contact",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/events.html",
         destination: "https://www.photoboothhireswansea.co.uk/events",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/faq.html",
         destination: "https://www.photoboothhireswansea.co.uk/faq",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/gallery.html",
         destination: "https://www.photoboothhireswansea.co.uk/gallery",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/how-it-works.html",
         destination: "https://www.photoboothhireswansea.co.uk/how-it-works",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/packages.html",
         destination: "https://www.photoboothhireswansea.co.uk/packages",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/pay.html",
         destination: "https://www.photoboothhireswansea.co.uk/pay",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/photobooths.html",
         destination: "https://www.photoboothhireswansea.co.uk/photobooths",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/quickquote.html",
         destination: "https://www.photoboothhireswansea.co.uk/quickquote",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/services.html",
         destination: "https://www.photoboothhireswansea.co.uk/events",
-        permanent: true,
+        statusCode: 301,
       },
       // /services repeated /events and nothing linked to it. Its graduation
       // copy moves to /events/graduations.
@@ -89,7 +89,7 @@ const nextConfig: NextConfig = {
       {
         source: "/testimonials.html",
         destination: "https://www.photoboothhireswansea.co.uk/gallery",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/testimonials",
