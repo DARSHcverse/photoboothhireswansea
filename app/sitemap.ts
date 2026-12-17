@@ -33,6 +33,8 @@ const STATIC_PAGES: [string, Freq, number][] = [
   ["/events/weddings",          "monthly", 0.9],
   ["/events/corporate",         "monthly", 0.9],
   ["/events/proms",             "monthly", 0.8],
+  ["/events/graduations",       "monthly", 0.8],
+  ["/events/year-6-leavers",    "monthly", 0.7],
   ["/events/birthdays",         "monthly", 0.8],
   ["/events/christmas-parties", "monthly", 0.8],
   ["/events/brand-activations", "monthly", 0.7],

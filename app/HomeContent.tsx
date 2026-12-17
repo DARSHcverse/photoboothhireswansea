@@ -265,7 +265,7 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
           <div className="grid gap-4" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(240px,1fr))" }}>
             {[
               { img: "/assets/wedding.webp",     alt: "Wedding photo booth hire Swansea South Wales",   title: "Weddings",                  desc: "Elegant prints, custom strip layouts, guest book add-ons, and a booth that feels part of the room.", href: "/events/weddings" },
-              { img: "/assets/graduation.jpg",   alt: "Prom photo booth hire Swansea Wales",            title: "Proms & Graduations",       desc: "Fast queues, sharp photos, and a safe, organised setup for Year 11, Sixth Form, and uni celebrations.", href: "/events/proms" },
+              { img: "/assets/graduation.jpg",   alt: "Smiling student in a cap and gown celebrating",  title: "Graduations",               desc: "Mortarboard props and strips with the degree and year, for family parties, department receptions and balls.", href: "/events/graduations" },
               { img: "/assets/corporate.webp",   alt: "Corporate photo booth hire Swansea Cardiff",     title: "Brand & Corporate Events",  desc: "Branded prints, on-point presentation, and a booth that fits launches, activations, and team nights.", href: "/events/corporate" },
               { img: "/assets/packages.webp",    alt: "Photo booth package setup",                       title: "Transparent Packages",      desc: "Simple pricing with delivery, setup, unlimited prints, and optional upgrades when you want more.", href: "/packages" },
             ].map(({ img, alt, title, desc, href }) => (
@@ -322,7 +322,7 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
           <div className="grid gap-4" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(200px,1fr))" }}>
             {[
               { pill: "Weddings",   title: "Wedding Photo Booth Hire",       desc: "Soft glam lighting, premium strips, and a setup that stays full from first dance to final song.",       accent: "var(--color-rose)",       href: "/events/weddings" },
-              { pill: "Proms",      title: "Prom & Graduation Events",       desc: "Fast queues, school-branded strips and premium output for sixth form, Year 11, and university leavers.",   accent: "var(--color-sky-bright)", href: "/events/proms" },
+              { pill: "Proms",      title: "Prom Events",                    desc: "Fast queues and school-branded strips for Year 11 proms and sixth-form leavers' balls.",   accent: "var(--color-sky-bright)", href: "/events/proms" },
               { pill: "Corporate",  title: "Corporate & Brand Events",       desc: "Professional hosting, branded templates, and a booth experience that feels fun without losing its edge.", accent: "var(--color-accent)",    href: "/events/corporate" },
               { pill: "Birthdays",  title: "Birthdays & Private Parties",    desc: "Playful props, colourful prints, and a flexible setup for homes, halls, restaurants, and hotels.",       accent: "var(--color-rose)",       href: "/events/birthdays" },
               { pill: "Coverage",   title: "Swansea & Surrounding Areas",     desc: "Covering South Wales and surrounding areas for weddings, corporate events, school proms, and private parties.", accent: "var(--color-sky-bright)", href: "/photo-booth-hire-cardiff" },

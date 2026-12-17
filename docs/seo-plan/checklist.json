@@ -174,14 +174,15 @@
       "id": "A",
       "title": "New page /events/graduations",
       "session": 2,
-      "done": false,
-      "notes": "Use docs/seo-plan/notes-graduation-copy.md (copy from the removed /services page), then delete that file."
+      "done": true,
+      "notes": "Done (session 2, Part 3): /events/graduations built on the shared EventLanding layout, with the brief's title, meta (160 chars), H1, intro, When Swansea graduates, What's included, Who books us, PriceTable, 4 FAQs, Service/FAQPage/Breadcrumb schema. /services graduation copy reused; notes-graduation-copy.md deleted. Footer rank 7; homepage events card now links here. Related: proms, packages (21st appears once page D exists)."
     },
     {
       "id": "B",
       "title": "New page /events/year-6-leavers",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 3): /events/year-6-leavers with the brief's title, meta, H1, intro, primary schools/PTAs points (no DBS line: TODO(confirm) in page), Leavers' season, PriceTable, 4 FAQs, schema. No photos of children used."
     },
     {
       "id": "C",
