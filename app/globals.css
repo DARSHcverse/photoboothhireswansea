@@ -577,7 +577,8 @@
     bottom: 1.1rem;
     z-index: 3;
     display: flex;
-    gap: 0.55rem;
+    /* 0.85rem keeps each dot's 24px tap area clear of its neighbours. */
+    gap: 0.85rem;
     transform: none;
   }
   .hero-dot {

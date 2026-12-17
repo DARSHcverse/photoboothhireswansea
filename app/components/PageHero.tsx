@@ -1,3 +1,5 @@
+import { preload } from "react-dom";
+
 interface PageHeroProps {
   eyebrow: string;
   title: string;
@@ -6,6 +8,9 @@ interface PageHeroProps {
 }
 
 export default function PageHero({ eyebrow, title, description, heroBg = "/assets/hero-banner-1.webp" }: PageHeroProps) {
+  // The hero image is a CSS background, which the browser finds late. It is
+  // usually the LCP element, so hint it in <head> with high priority.
+  preload(heroBg, { as: "image", fetchPriority: "high" });
   return (
     <section
       className="page-hero"

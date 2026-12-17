@@ -133,7 +133,7 @@ export default function Navbar() {
                 fontFamily: "var(--font-plus-jakarta, 'Plus Jakarta Sans', sans-serif)",
                 color: "rgba(255,255,255,0.88)",
               }}
-              aria-label="Go to homepage"
+              aria-label="PBH Swansea home"
               onClick={() => setMenuOpen(false)}
             >
               PBH Swansea

@@ -95,14 +95,15 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "100%" }}>
           <div className="hero-stage">
             <div className="hero-slides">
-              {/* Slide 1 is the LCP element: a real <img> with priority so it
-                  is preloaded with fetchpriority="high". */}
+              {/* Slide 1 is the LCP element: a real <img>, preloaded with
+                  fetchpriority="high". */}
               <div className={`hero-slide hero-slide--img${slide === 0 ? " is-active" : ""}`}>
                 <Image
                   src={heroSlides[0]}
                   alt="Party guests in hats and novelty glasses posing together in a photo booth"
                   fill
-                  priority
+                  preload
+                  fetchPriority="high"
                   sizes="100vw"
                   quality={74}
                   className="hero-slide-image"
@@ -267,7 +268,7 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
           <div className="grid gap-4" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(240px,1fr))" }}>
             {[
               { img: "/assets/wedding.webp",     alt: "Wedding photo booth hire Swansea South Wales",   title: "Weddings",                  desc: "Elegant prints, custom strip layouts, guest book add-ons, and a booth that feels part of the room.", href: "/events/weddings" },
-              { img: "/assets/graduation.jpg",   alt: "Smiling student in a cap and gown celebrating",  title: "Graduations",               desc: "Mortarboard props and strips with the degree and year, for family parties, department receptions and balls.", href: "/events/graduations" },
+              { img: "/assets/graduation.webp",   alt: "Smiling student in a cap and gown celebrating",  title: "Graduations",               desc: "Mortarboard props and strips with the degree and year, for family parties, department receptions and balls.", href: "/events/graduations" },
               { img: "/assets/corporate.webp",   alt: "Corporate photo booth hire Swansea Cardiff",     title: "Brand & Corporate Events",  desc: "Branded prints, on-point presentation, and a booth that fits launches, activations, and team nights.", href: "/events/corporate" },
               { img: "/assets/packages.webp",    alt: "Photo booth package setup",                       title: "Transparent Packages",      desc: "Simple pricing with delivery, setup, unlimited prints, and optional upgrades when you want more.", href: "/packages" },
             ].map(({ img, alt, title, desc, href }) => (
@@ -292,15 +293,13 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
                     {title}
                   </h3>
                   <p className="text-sm m-0">{desc}</p>
-                  {/* Visible text stays short, but the accessible name says
-                      where the link goes — Lighthouse flagged four identical
-                      "Learn More" links as non-descriptive. */}
+                  {/* Visible text stays short; the sr-only suffix makes each
+                      link's text say where it goes (Lighthouse link-text). */}
                   <Link
                     href={href}
-                    aria-label={`Learn more about ${title}`}
                     className="btn btn-secondary mt-auto text-[0.82rem] min-h-[44px]"
                   >
-                    Learn More
+                    Learn More<span className="sr-only"> about {title}</span>
                   </Link>
                 </div>
               </article>

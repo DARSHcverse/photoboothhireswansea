@@ -9,7 +9,7 @@ export default function GraduationsPage() {
         title: "GRADUATION PHOTO BOOTH HIRE IN SWANSEA",
         description:
           "Years of work, one day to celebrate. Whether it is a family party after the ceremony, a department reception or a graduation ball, a photo booth gives every graduate and guest a printed keepsake.",
-        image: "/assets/graduation.jpg",
+        image: "/assets/graduation.webp",
       }}
       availability="Graduation weeks in July are booked first, so send your date once the ceremony is announced"
       intro={{

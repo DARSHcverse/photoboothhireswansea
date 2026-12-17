@@ -47,7 +47,7 @@ export default function PromsPage() {
         eyebrow="Year 11 and Sixth Form Proms"
         title="PROM PHOTO BOOTH HIRE IN SWANSEA"
         description="Photo booths for Year 11 proms and sixth-form leavers' balls across Swansea and South Wales. The night they will talk about for years, with a strip for every friendship group."
-        heroBg="/assets/graduation.jpg"
+        heroBg="/assets/graduation.webp"
       />
 
       <section style={{ padding: "clamp(2rem,4vw,3rem) 0 0" }}>
@@ -73,7 +73,7 @@ export default function PromsPage() {
             </ul>
           </div>
           <div className="reveal relative w-full overflow-hidden rounded-[var(--radius-xl)]" style={{ aspectRatio: "4 / 3", ...cardStyle }}>
-            <Image src="/assets/graduation.jpg" alt="Smiling student in a cap and gown celebrating" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+            <Image src="/assets/graduation.webp" alt="Smiling student in a cap and gown celebrating" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
           </div>
         </div>
       </section>

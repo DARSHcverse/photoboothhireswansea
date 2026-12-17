@@ -222,7 +222,7 @@ export default function GalleryPage() {
               quality={90}
               sizes="90vw"
               style={{ maxHeight: "90vh", width: "auto", height: "auto", maxWidth: "100%" }}
-              priority
+              loading="eager"
             />
           </div>
           <button
