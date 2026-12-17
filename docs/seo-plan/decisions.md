@@ -24,4 +24,7 @@ The values that code reads live in `config/site.ts`.
 - Check that the `RESEND_TO_EMAIL` environment variable on Vercel is photoboothhireswansea@gmail.com, so enquiry emails go to the right inbox. The code falls back to `RESEND_FROM_EMAIL` if it is unset.
 
 ## Extra prints (answered 17 December 2026)
-Keep "Extra prints" in the package lists. Every session gets its unlimited prints as normal: each photo session prints 2 strips (one 4x6 print cut into two 2x6 strips), and guests can queue again for as many sessions as they like. "Extra prints" means that on packages that list it, if a guest asks for more copies of a strip they already printed, we print them. On packages without it, we don't reprint copies of an earlier session.
+Keep "Extra prints" in the package lists. Every session gets its unlimited prints as normal: each photo session prints 2 strips (one 4x6 print cut into two 2x6 strips), and guests can queue again for as many sessions as they like. "Extra prints" means that if a guest asks for more copies of a strip they already printed, we print them. This comes with 4 and 5 hour packages on every booth (moved from 3 hours on Darshan's answer, 17 December 2026). On 2 and 3 hour packages we don't reprint copies of an earlier session.
+
+## Phone calls (17 December 2026)
+Calls are hidden for now: CALLS_ENABLED = false in config/site.ts hides every call link, the menu call icon, the call number in emails and the schema telephone. WhatsApp and email stay. Set it to true to bring them back.

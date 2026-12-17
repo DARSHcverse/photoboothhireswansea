@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import Logo from "./Logo";
-import { PRE_LAUNCH, BUSINESS_NAME } from "@/config/site";
+import { PRE_LAUNCH, BUSINESS_NAME, CALLS_ENABLED } from "@/config/site";
 
 const navLinks = [
   { href: "/",             label: "Homepage" },
@@ -211,7 +211,8 @@ export default function Navbar() {
               );
             })}
 
-            {/* Contact icon */}
+            {/* Call/contact icon: hidden while CALLS_ENABLED is false */}
+            {CALLS_ENABLED && (
             <Link
               href="/contact"
               aria-label={`Contact ${BUSINESS_NAME}`}
@@ -232,6 +233,7 @@ export default function Navbar() {
             >
               <Image src="/assets/call-icon.png" alt="" width={22} height={22} className="object-contain" />
             </Link>
+            )}
           </div>
           </div>
         </div>

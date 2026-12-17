@@ -1,6 +1,6 @@
 import { Button, Column, Hr, Row, Section, Text } from "@react-email/components";
 import * as React from "react";
-import { PHONE_CALL } from "@/config/site";
+import { CALLS_ENABLED, PHONE_CALL, PHONE_WHATSAPP } from "@/config/site";
 import { EmailLayout, emailStyles } from "./components/EmailLayout";
 
 export type BookingConfirmationProps = {
@@ -216,7 +216,7 @@ export default function BookingConfirmation(props: BookingConfirmationProps) {
         <br />
         Photo Booth Hire Swansea
         <br />
-        📱 {PHONE_CALL.display}
+        {CALLS_ENABLED ? `📱 ${PHONE_CALL.display}` : `💬 WhatsApp ${PHONE_WHATSAPP.display}`}
       </Text>
     </EmailLayout>
   );

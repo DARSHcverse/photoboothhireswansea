@@ -8,6 +8,7 @@
 import {
   AREAS_SERVED,
   BUSINESS_NAME,
+  CALLS_ENABLED,
   EMAIL,
   INSTAGRAM_URL,
   PHONE_CALL,
@@ -43,7 +44,7 @@ export function localBusinessSchema() {
     logo: `${SITE_URL}/favicon_io/android-chrome-512x512.png`,
     image: `${SITE_URL}/og-image.png`,
     email: EMAIL,
-    telephone: PHONE_CALL.e164,
+    ...(CALLS_ENABLED ? { telephone: PHONE_CALL.e164 } : {}),
     // No street address: we travel to the venue and don't publish a home address.
     address: {
       "@type": "PostalAddress",

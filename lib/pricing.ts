@@ -52,6 +52,9 @@ export const ALWAYS_INCLUDED = [
 export const UNLOCKED_AT: { hours: Hours; label: string }[] = [
   { hours: 3, label: "Online gallery" },
   { hours: 4, label: "Traditional guest book" },
+  // Extra prints: on top of the unlimited prints every session gets, guests
+  // can ask for more copies of a strip they already printed (decisions.md).
+  { hours: 4, label: "Extra prints" },
   { hours: 4, label: "Male or female attendant available" },
 ];
 
@@ -97,16 +100,16 @@ const PACKAGE_COPY: Record<BoothType, Record<Hours, { desc: string; items: strin
       items: ["Unlimited photos and instant prints", "Event props and photostrip design", "USB digital images and attendant", "Standard backdrop and custom start screen"],
     },
     3: {
-      desc: "Everything in the 2-hour package, plus extra prints and an online gallery.",
-      items: ["3 hours of booth hire", "All 2-hour inclusions", "Extra prints", "Online gallery"],
+      desc: "Everything in the 2-hour package, plus an online gallery.",
+      items: ["3 hours of booth hire", "All 2-hour inclusions", "Online gallery"],
     },
     4: {
-      desc: "Everything in the 3-hour package, plus a traditional guest book and a male or female attendant available.",
-      items: ["4 hours of booth hire", "All 3-hour inclusions", "Male or female attendant available", "Traditional guest book"],
+      desc: "Everything in the 3-hour package, plus a traditional guest book, extra prints and a male or female attendant available.",
+      items: ["4 hours of booth hire", "All 3-hour inclusions", "Traditional guest book", "Extra prints", "Male or female attendant available"],
     },
     5: {
       desc: "Our longest hire, for events that want the booth running deep into the party.",
-      items: ["5 hours of booth hire", "Unlimited photos and instant prints", "Event props and photostrip design", "Standard backdrop and custom start screen", "USB digital images and online gallery", "Traditional guest book", "Attendant for the whole hire (male or female available)"],
+      items: ["5 hours of booth hire", "Unlimited photos and instant prints", "Event props and photostrip design", "Standard backdrop and custom start screen", "USB digital images and online gallery", "Traditional guest book", "Extra prints", "Attendant for the whole hire (male or female available)"],
     },
   },
   glam: {
@@ -115,16 +118,16 @@ const PACKAGE_COPY: Record<BoothType, Record<Hours, { desc: string; items: strin
       items: ["Unlimited photos and postcard prints", "Event props and photostrip design", "USB and attendant", "White backdrop"],
     },
     3: {
-      desc: "Everything in the 2-hour package, plus extra prints and an online gallery.",
-      items: ["3 hours of booth hire", "All 2-hour inclusions", "Extra prints", "Online gallery"],
+      desc: "Everything in the 2-hour package, plus an online gallery.",
+      items: ["3 hours of booth hire", "All 2-hour inclusions", "Online gallery"],
     },
     4: {
-      desc: "Everything in the 3-hour package, plus a guest book and a male or female attendant available.",
-      items: ["4 hours of booth hire", "All 3-hour inclusions", "Male or female attendant available", "Guest book"],
+      desc: "Everything in the 3-hour package, plus a guest book, extra prints and a male or female attendant available.",
+      items: ["4 hours of booth hire", "All 3-hour inclusions", "Guest book", "Extra prints", "Male or female attendant available"],
     },
     5: {
       desc: "Our longest Glam hire, for premium events that want extra booth time.",
-      items: ["5 hours of booth hire", "Unlimited photos and postcard prints", "Event props and photostrip design", "White backdrop", "USB digital images and online gallery", "Guest book", "Attendant for the whole hire (male or female available)"],
+      items: ["5 hours of booth hire", "Unlimited photos and postcard prints", "Event props and photostrip design", "White backdrop", "USB digital images and online gallery", "Guest book", "Extra prints", "Attendant for the whole hire (male or female available)"],
     },
   },
   enclosed: {
@@ -137,12 +140,12 @@ const PACKAGE_COPY: Record<BoothType, Record<Hours, { desc: string; items: strin
       items: ["3 hours of booth hire", "All 2-hour inclusions", "Online gallery"],
     },
     4: {
-      desc: "Everything in the 3-hour package, plus a guest book and a male or female attendant available.",
-      items: ["4 hours of booth hire", "All 3-hour inclusions", "Male or female attendant available", "Guest book"],
+      desc: "Everything in the 3-hour package, plus a guest book, extra prints and a male or female attendant available.",
+      items: ["4 hours of booth hire", "All 3-hour inclusions", "Guest book", "Extra prints", "Male or female attendant available"],
     },
     5: {
       desc: "Our longest Enclosed hire, for guests who want the classic booth running all evening.",
-      items: ["5 hours of booth hire", "Unlimited photos and instant prints", "Props and backdrop", "USB digital images and online gallery", "Guest book", "Attendant for the whole hire (male or female available)"],
+      items: ["5 hours of booth hire", "Unlimited photos and instant prints", "Props and backdrop", "USB digital images and online gallery", "Guest book", "Extra prints", "Attendant for the whole hire (male or female available)"],
     },
   },
 };

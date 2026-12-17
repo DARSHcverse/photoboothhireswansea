@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import { trackCtaClick, trackPhoneClick, trackEmailClick, trackSocialClick, trackWhatsAppClick } from "@/lib/analytics";
-import { EMAIL, INSTAGRAM_URL, PHONE_CALL, PHONE_WHATSAPP } from "@/config/site";
+import { EMAIL, INSTAGRAM_URL, PHONE_CALL, PHONE_WHATSAPP, CALLS_ENABLED } from "@/config/site";
 
 const navLinks = [
   { href: "/",             label: "Homepage" },
@@ -108,6 +108,7 @@ export default function Footer() {
                   {EMAIL}
                 </a>
               </div>
+              {CALLS_ENABLED && (
               <div className="flex items-center gap-2">
                 <span aria-hidden="true">📱</span>
                 <a
@@ -118,6 +119,7 @@ export default function Footer() {
                   {PHONE_CALL.label}: {PHONE_CALL.display}
                 </a>
               </div>
+              )}
               <div className="flex items-center gap-2">
                 <span aria-hidden="true">💬</span>
                 <a

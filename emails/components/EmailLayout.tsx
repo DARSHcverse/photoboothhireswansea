@@ -9,7 +9,7 @@ import {
   Text,
 } from "@react-email/components";
 import * as React from "react";
-import { EMAIL, PHONE_CALL, PHONE_WHATSAPP } from "@/config/site";
+import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, CALLS_ENABLED } from "@/config/site";
 
 type EmailLayoutProps = {
   preview: string;
@@ -123,7 +123,9 @@ export function EmailLayout({ preview, children }: EmailLayoutProps) {
           <Section style={footer}>
             <Text style={footerTitle}>Photo Booth Hire Swansea</Text>
             <Text style={footerLine}>📧 {EMAIL}</Text>
-            <Text style={footerLine}>📱 {PHONE_CALL.label}: {PHONE_CALL.display}</Text>
+            {CALLS_ENABLED && (
+              <Text style={footerLine}>📱 {PHONE_CALL.label}: {PHONE_CALL.display}</Text>
+            )}
             <Text style={footerLine}>💬 {PHONE_WHATSAPP.label}: {PHONE_WHATSAPP.display}</Text>
             <Text style={footerLine}>📍 Swansea, Wales, UK</Text>
             <Text style={footerSmall}>

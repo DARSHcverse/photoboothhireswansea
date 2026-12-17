@@ -1,6 +1,6 @@
 import { Button, Column, Row, Section, Text } from "@react-email/components";
 import * as React from "react";
-import { PHONE_CALL } from "@/config/site";
+import { CALLS_ENABLED, PHONE_CALL, PHONE_WHATSAPP } from "@/config/site";
 import { EmailLayout, emailStyles } from "./components/EmailLayout";
 
 export type QuoteConfirmationProps = {
@@ -86,7 +86,11 @@ export default function QuoteConfirmation(props: QuoteConfirmationProps) {
 
       <Text style={emailStyles.paragraph}>
         We are really looking forward to hearing more about your event. If you need anything in the
-        meantime, just reply to this email or give us a call on {PHONE_CALL.display}.
+        meantime, just reply to this email or{" "}
+        {CALLS_ENABLED
+          ? `give us a call on ${PHONE_CALL.display}`
+          : `message us on WhatsApp at ${PHONE_WHATSAPP.display}`}
+        .
       </Text>
 
       <Text style={emailStyles.signOff}>

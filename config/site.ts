@@ -32,6 +32,13 @@ export const AREAS_SERVED = [
 export const EMAIL = "photoboothhireswansea@gmail.com";
 
 /**
+ * Phone calls are switched off for now (Darshan, 17 December 2026): no call
+ * links, call icon or call number anywhere on the site, in emails or in the
+ * schema. WhatsApp and email stay. Set to true to bring them all back.
+ */
+export const CALLS_ENABLED = false;
+
+/**
  * Two numbers, two jobs. The call number is used for tel: links and the
  * schema `telephone` field. The WhatsApp Business number is used ONLY for
  * WhatsApp links: a number can be registered to one WhatsApp app at a time.

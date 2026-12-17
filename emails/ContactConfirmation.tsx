@@ -1,6 +1,6 @@
 import { Section, Text } from "@react-email/components";
 import * as React from "react";
-import { PHONE_CALL, PHONE_WHATSAPP } from "@/config/site";
+import { PHONE_CALL, PHONE_WHATSAPP, CALLS_ENABLED } from "@/config/site";
 import { EmailLayout, emailStyles } from "./components/EmailLayout";
 
 export type ContactConfirmationProps = {
@@ -15,8 +15,9 @@ export default function ContactConfirmation({ firstName, message }: ContactConfi
 
       <Text style={emailStyles.paragraph}>
         Thanks for getting in touch! We have received your message and will usually get back to
-        you within minutes. If your query is urgent, call us on {PHONE_CALL.display} or
-        message us on WhatsApp at {PHONE_WHATSAPP.display}.
+        you within minutes. If your query is urgent,{" "}
+        {CALLS_ENABLED ? `call us on ${PHONE_CALL.display} or ` : ""}message us on WhatsApp at{" "}
+        {PHONE_WHATSAPP.display}.
       </Text>
 
       <Section style={emailStyles.summaryBox}>

@@ -47,7 +47,7 @@ export function clip(value: unknown, max: number): string {
 
 export function tooManyRequests() {
   return Response.json(
-    { error: "Too many requests. Please try again later, or call us." },
+    { error: "Too many requests. Please try again later, or message us on WhatsApp." },
     { status: 429 },
   );
 }
