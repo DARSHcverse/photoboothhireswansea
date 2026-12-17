@@ -14,7 +14,7 @@ const introBullets = [
   "Festive themed props — Santa hats, reindeer antlers, tinsel boas and more",
   "Christmas strip designs with your company or party name and the year",
   "Works for work parties, family gatherings and private Christmas celebrations",
-  "Book early — December weekends fill up faster than any other month",
+  "December is our busiest month, so enquire early",
   "Covering Swansea, Cardiff and all South Wales Christmas party venues",
 ];
 
@@ -96,7 +96,7 @@ export default function ChristmasPartiesPage() {
             <span className="eyebrow">Which Booth</span>
             <h2 className="section-title">Which booth suits a Christmas party?</h2>
             <p>
-              The Selfie Pod is the most popular choice for Christmas parties — high capacity, fast turnaround, and
+              The Selfie Pod suits most Christmas parties — high capacity, fast turnaround, and
               the open setup means big group shots that capture the whole team. For more premium Christmas events
               or client nights the Glam Booth adds a touch of luxury with its black and white glamour finish.
             </p>
@@ -169,7 +169,7 @@ export default function ChristmasPartiesPage() {
             <h2 className="section-title mx-auto" style={{ maxWidth: "32rem" }}>Sorting the Christmas party in South Wales?</h2>
             <p className="mx-auto mb-8" style={{ maxWidth: "28rem" }}>
               Tell us your party date, venue, and team size and we&rsquo;ll come back with availability and a tailored
-              quote — but be quick, December books out fast.
+              quote.
             </p>
             <Link href="/quickquote" className="btn btn-light">Get a Free Quote</Link>
             <p className="text-sm mt-4 mb-0" style={{ color: "var(--color-fg-muted)" }}>
@@ -178,7 +178,7 @@ export default function ChristmasPartiesPage() {
                 : "Now booking 2027 and 2028 events — secure your date early."}
             </p>
             <p className="text-sm mt-2 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Christmas 2027 party dates will fill by mid-year — get in touch early to avoid missing out.
+              December is our busiest month, so enquire early.
             </p>
           </div>
         </div>
