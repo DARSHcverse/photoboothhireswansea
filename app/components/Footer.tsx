@@ -5,7 +5,7 @@ import Logo from "./Logo";
 import { FOOTER_EVENTS } from "@/config/events";
 import { AREA_PAGES, CARDIFF_SITE_URL, HUB_HREF } from "@/config/areas";
 import { trackCtaClick, trackPhoneClick, trackEmailClick, trackSocialClick, trackWhatsAppClick } from "@/lib/analytics";
-import { EMAIL, INSTAGRAM_URL, PHONE_CALL, PHONE_WHATSAPP, CALLS_ENABLED } from "@/config/site";
+import { BUSINESS_NAME, ENQUIRY_HOURS, EMAIL, INSTAGRAM_URL, PHONE_CALL, PHONE_WHATSAPP, CALLS_ENABLED } from "@/config/site";
 
 const navLinks = [
   { href: "/",             label: "Homepage" },
@@ -15,7 +15,6 @@ const navLinks = [
   { href: "/backdrop",     label: "Backdrop" },
   { href: "/booking",      label: "Booking" },
   { href: "/quickquote",   label: "Quick Quote" },
-  { href: "/pay",          label: "Pay Here" },
   { href: "/gallery",      label: "Gallery" },
   { href: "/faq",          label: "FAQ" },
   { href: "/blog",         label: "Blog" },
@@ -37,7 +36,7 @@ const eventsLinks = [
 const socials = [
   {
     href: INSTAGRAM_URL,
-    aria: "Photo Booth Hire Swansea on Instagram",
+    aria: `${BUSINESS_NAME} on Instagram`,
     label: "Instagram",
     platform: "instagram",
   },
@@ -195,7 +194,7 @@ export default function Footer() {
               boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.05), 0 30px 60px rgba(0,0,0,0.3)",
             }}
           >
-            <span className="eyebrow">Need Help Fast?</span>
+            <span className="eyebrow">Ready to Book?</span>
             <h3
               className="text-lg font-extrabold mb-3"
               style={{
@@ -203,10 +202,11 @@ export default function Footer() {
                 color: "var(--color-fg)",
               }}
             >
-              Quick quote, booking, or payment.
+              Check your date in a minute.
             </h3>
             <p className="text-sm mb-5" style={{ color: "var(--color-fg-muted)" }}>
-              Use the navigation above for a quick quote, secure booking, backdrop choices, or direct payment.
+              See your price instantly with a quick quote, or book your date online. Questions? WhatsApp us,
+              {" "}{ENQUIRY_HOURS.label}.
             </p>
             <div className="flex flex-wrap gap-2">
               <Link
@@ -260,8 +260,8 @@ export default function Footer() {
           }}
         >
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <span>© {new Date().getFullYear()} Photo Booth Hire Swansea. All rights reserved.</span>
-            <span>Photo Booth Hire Swansea &amp; South Wales</span>
+            <span>© {new Date().getFullYear()} {BUSINESS_NAME}. All rights reserved.</span>
+            <span>Photo booth hire across Swansea &amp; South Wales</span>
           </div>
           <p
             style={{
@@ -272,7 +272,7 @@ export default function Footer() {
               marginTop: "4px",
             }}
           >
-            Photo Booth Hire Swansea is the UK sister business of The Shan Booth, Australia.
+            {BUSINESS_NAME} is the UK sister business of The Shan Booth, Australia.
           </p>
         </div>
       </div>

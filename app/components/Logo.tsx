@@ -33,7 +33,7 @@ export default function Logo({
     >
       <Image
         src="/assets/IconLogo.png"
-        alt="PBH — Photo Booth Hire Swansea"
+        alt="Photobooth Hire Swansea"
         fill
         sizes={`${resolvedWidth}px`}
         style={{

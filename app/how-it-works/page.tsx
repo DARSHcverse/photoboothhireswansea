@@ -24,7 +24,7 @@ export default function HowItWorksPage() {
 
   return (
     <main>
-      <PageHero eyebrow="How It Works" title="How It Works" description="Booking Photo Booth Hire Swansea is designed to feel smooth from the first enquiry to the final print." heroBg="/assets/photobooth.webp" />
+      <PageHero eyebrow="How It Works" title="How It Works" description="Booking Photobooth Hire Swansea is designed to feel smooth from the first enquiry to the final print." heroBg="/assets/photobooth.webp" />
 
       <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
         <div className="mx-auto px-4 md:px-3 grid gap-6" style={{ maxWidth: "1240px" }}>

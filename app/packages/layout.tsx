@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { preload } from "react-dom";
 import { BUSINESS_NAME } from "@/config/site";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/packages";
@@ -18,6 +19,12 @@ export const metadata: Metadata = {
   },
 };
 
+/** Must match the --hero-bg url in app/packages/page.tsx. */
+const HERO_BG = "/assets/packages.webp";
+
 export default function PackagesLayout({ children }: { children: React.ReactNode }) {
+  // The hero image is a CSS background, which the browser finds late, and it
+  // is the LCP element. Same fix as PageHero: hint it with high priority.
+  preload(HERO_BG, { as: "image", fetchPriority: "high" });
   return children;
 }

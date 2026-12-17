@@ -65,7 +65,7 @@ export default function ChristmasPartiesPage() {
       <section style={{ padding: "clamp(4rem,7vw,6rem) 0" }}>
         <div className="mx-auto px-4 md:px-3 grid gap-8 items-center" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))" }}>
           <div className="reveal">
-            <span className="eyebrow">Why PBH</span>
+            <span className="eyebrow">Why Us</span>
             <h2 className="section-title">Why Christmas Parties Need a Photo Booth</h2>
             <ul className="bullet-list text-sm mb-6">
               {introBullets.map((b) => <li key={b}>{b}</li>)}

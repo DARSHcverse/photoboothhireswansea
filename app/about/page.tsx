@@ -3,8 +3,8 @@ import PageHero from "../components/PageHero";
 import { PRE_LAUNCH, BUSINESS_NAME } from "@/config/site";
 
 const DESCRIPTION = PRE_LAUNCH
-  ? "Meet Shan, founder of Photo Booth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire launching in March 2027."
-  : "Meet Shan, founder of Photo Booth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire across Swansea and South Wales.";
+  ? "Meet Shan, founder of Photobooth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire. Now taking bookings from March 2027."
+  : "Meet Shan, founder of Photobooth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire across Swansea and South Wales.";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/about";
 
@@ -41,7 +41,7 @@ const cardStyle = {
 export default function AboutPage() {
   return (
     <main>
-      <PageHero eyebrow="About Photo Booth Hire Swansea" title="About Photo Booth Hire Swansea" description="A fresh, all-inclusive photo booth hire service based in Swansea and built for weddings, corporate events, school proms, and milestone parties." heroBg="/assets/hero-banner-4.webp" />
+      <PageHero eyebrow="About Us" title="About Photobooth Hire Swansea" description="A fresh, all-inclusive photo booth hire service based in Swansea and built for weddings, corporate events, school proms, and milestone parties." heroBg="/assets/hero-banner-4.webp" />
 
       {/* How It Started */}
       <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
@@ -53,7 +53,7 @@ export default function AboutPage() {
             <span className="eyebrow">From Australia to Wales</span>
             <h2 className="section-title">The Story Behind the Booth</h2>
             <p>
-              Photo Booth Hire Swansea started life on the other side of the world. Before relocating to Wales,
+              Photobooth Hire Swansea started life on the other side of the world. Before relocating to Wales,
               our founder Shan ran The Shan Booth in Melbourne, Australia — capturing weddings, Christmas
               parties, corporate events and school formals across Victoria. The reviews were strong, the
               business was growing, and the passion for creating memorable moments was only getting bigger.
@@ -65,7 +65,7 @@ export default function AboutPage() {
               exactly the same.
             </p>
             <p>
-              Photo Booth Hire Swansea is that next chapter. Founder-led, with a Canon R100 mirrorless
+              Photobooth Hire Swansea is that next chapter. Founder-led, with a Canon R100 mirrorless
               camera, unlimited prints, zero hidden fees, and a professional attendant who genuinely cares
               about your event. The only difference is the postcode — and the weather.
             </p>
@@ -91,7 +91,7 @@ export default function AboutPage() {
                 rather than letting them read as UK experience. */}
             <p className="text-sm" style={{ color: "var(--color-fg-muted)", marginTop: "0.75rem" }}>
               All events with The Shan Booth, Australia &mdash; our sister business.
-              {PRE_LAUNCH && " Photo Booth Hire Swansea launches in March 2027."}
+              {PRE_LAUNCH && " Now taking bookings from March 2027."}
             </p>
 
             <hr className="story-divider" />
@@ -105,7 +105,7 @@ export default function AboutPage() {
           <div className="reveal p-5 md:p-8 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Our Story</span>
             <h2 className="section-title">All-inclusive photo booth hire, done properly</h2>
-            <p>Photo Booth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Unlike most UK providers who charge extra for USB drives, online galleries, and guest books, we include USB images in every package, an online gallery from 3 hours and a guest book from 4 hours, with no add-on fees for any of them.</p>
+            <p>Photobooth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Unlike most UK providers who charge extra for USB drives, online galleries, and guest books, we include USB images in every package, an online gallery from 3 hours and a guest book from 4 hours, with no add-on fees for any of them.</p>
             <p>Powered by Canon R100 mirrorless cameras and studio-grade lighting, our booths deliver photos that are sharp, vibrant, and worth keeping.</p>
             <p>Friendly service, polished presentation, and clear communication stay at the centre of every booking, whether the event is in central Swansea, South Wales, or a surrounding area venue.</p>
           </div>
@@ -122,7 +122,7 @@ export default function AboutPage() {
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div className="section-heading reveal">
             <span className="eyebrow">Why Choose Us</span>
-            <h2 className="section-title">Why clients keep booking Photo Booth Hire Swansea</h2>
+            <h2 className="section-title">Why book Photobooth Hire Swansea</h2>
           </div>
           <div className="grid gap-4" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))" }}>
             {features.map(({ icon, title, desc }) => (

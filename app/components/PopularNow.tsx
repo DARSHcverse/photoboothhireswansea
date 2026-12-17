@@ -46,7 +46,7 @@ export default function PopularNow({ date = new Date() }: { date?: Date }) {
               <Link
                 href={href}
                 aria-label={`Explore ${title}`}
-                className="btn btn-primary text-[0.82rem] min-h-[44px] mt-auto w-fit"
+                className="btn btn-primary btn-light-text text-[0.82rem] min-h-[44px] mt-auto w-fit"
               >
                 Explore
               </Link>

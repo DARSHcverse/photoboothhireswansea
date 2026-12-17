@@ -73,7 +73,7 @@ export default function GalleryPage() {
       <PageHero
         eyebrow="Our Gallery"
         title="Our Gallery"
-        description="Example prints from our sister business in Melbourne. UK event photos are added after each Swansea booking."
+        description="Example prints from our sister business in Melbourne."
         heroBg="/assets/hero-banner-2.webp"
       />
 
@@ -160,7 +160,7 @@ export default function GalleryPage() {
             }}
           >
             The gallery images featured on this page were captured at real events by our sister business,
-            The Shan Booth, based in Australia. Photo Booth Hire Swansea is the official UK operation run by
+            The Shan Booth, based in Australia. Photobooth Hire Swansea is the official UK operation run by
             the same team and operator. All images © The Shan Booth Australia. All rights reserved.
           </p>
 

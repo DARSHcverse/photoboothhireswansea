@@ -6,7 +6,7 @@ import { EVENT_PAGES, SEASON_GROUPS } from "@/config/events";
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/events";
 
 export const metadata = {
-  title: { absolute: "Events We Cover | Photo Booth Hire Swansea" },
+  title: { absolute: "Events We Cover | Photobooth Hire Swansea" },
   description:
     "Photo booth hire for weddings, proms, corporate events, birthdays and Christmas parties across Swansea and South Wales.",
   alternates: { canonical: PAGE_URL },
@@ -14,7 +14,7 @@ export const metadata = {
     type: "website",
     locale: "en_GB",
     siteName: BUSINESS_NAME,
-    title: "Events We Cover | Photo Booth Hire Swansea",
+    title: "Events We Cover | Photobooth Hire Swansea",
     description:
       "Photo booth hire for weddings, proms, corporate events, birthdays and Christmas parties across Swansea and South Wales.",
     url: PAGE_URL,

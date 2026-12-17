@@ -15,9 +15,9 @@ import {
 interface PriceTableProps {
   /** Booths that suit this event, in display order. Defaults to all three. */
   booths?: BoothType[];
-  /** Row to highlight; e.g. 4 for weddings. Defaults to the most booked length. */
+  /** Row marked "Recommended"; e.g. 4 for weddings. Defaults to POPULAR_HOURS (3). */
   popularHours?: Hours;
-  /** One line under the table, e.g. "Most couples choose 4 hours…". */
+  /** One line under the table, e.g. "4 hours suits most weddings…". */
   note?: string;
   /** Accessible caption (visually hidden). */
   caption?: string;
@@ -78,7 +78,7 @@ export default function PriceTable({
                 <tr key={hours} className={popular ? "is-popular" : undefined}>
                   <th scope="row">
                     {hours} hours
-                    {popular && <span className="price-table__tag">Most popular</span>}
+                    {popular && <span className="price-table__tag">Recommended</span>}
                   </th>
                   {booths.map((booth) => (
                     <td key={booth}>{formatGBP(PRICES[booth][hours])}</td>

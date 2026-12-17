@@ -106,7 +106,7 @@ export default function WeddingsPage() {
             <p>
               Both the Selfie Pod and Glam Booth work beautifully at weddings. The Selfie Pod is fun and sociable —
               perfect for the dance floor hour. The Glam Booth gives you those timeless black and white portraits
-              that feel like art. Many couples book the Glam Booth for exactly that reason.
+              that feel like art. That&rsquo;s why we recommend the Glam Booth for most weddings.
             </p>
             <p className="text-sm" style={{ color: "var(--color-fg-muted)" }}>
               <strong style={{ color: "var(--color-accent)" }}>Recommended:</strong> Glam Booth
@@ -123,7 +123,7 @@ export default function WeddingsPage() {
             <span className="eyebrow">Pricing</span>
             <h2 className="section-title">Wedding packages</h2>
             <div className="my-6">
-              <PriceTable popularHours={4} note="Most couples choose 4 hours, from the evening reception to the last dance." />
+              <PriceTable popularHours={4} note="4 hours suits most weddings, from the evening reception to the last dance." />
             </div>
             <Link href="/packages" className="btn btn-primary">See Full Pricing</Link>
           </div>

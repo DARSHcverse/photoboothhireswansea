@@ -1,5 +1,5 @@
 /**
- * GA4 event helpers for Photo Booth Hire Swansea.
+ * GA4 event helpers for Photobooth Hire Swansea.
  *
  * All tracked events follow GA4's recommended event schema:
  *   https://support.google.com/analytics/answer/9267735

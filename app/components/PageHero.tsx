@@ -19,7 +19,7 @@ export default function PageHero({ eyebrow, title, description, heroBg = "/asset
       <div className="relative z-10 mx-auto px-4 md:px-3 w-full" style={{ maxWidth: "1240px" }}>
         <div className="page-hero-copy reveal">
           <span className="sr-only">{eyebrow}</span>
-          <span className="page-hero-kicker">Photo Booth Hire Swansea</span>
+          <span className="page-hero-kicker">Photobooth Hire Swansea</span>
           <h1 className="page-hero-title">{title}</h1>
           <p className="page-hero-description">{description}</p>
         </div>

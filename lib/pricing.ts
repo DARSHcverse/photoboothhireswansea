@@ -15,7 +15,7 @@ export const BOOTH_LABELS: Record<BoothType, string> = {
 };
 
 export const BOOTH_BLURBS: Record<BoothType, string> = {
-  open: "Bright, sociable and great for big groups. Our most popular all-rounder.",
+  open: "Bright, sociable and great for big groups. Our best all-rounder.",
   glam: "Black and white Hollywood portraits with soft studio lighting.",
   enclosed: "Curtain closed, nobody watching — gets the shyest guests involved.",
 };
@@ -30,7 +30,7 @@ export const PRICES: Record<BoothType, Record<Hours, number>> = {
   enclosed: { 2: 275, 3: 345, 4: 420, 5: 490 },
 };
 
-/** The hire length most people book, highlighted in the calculator. */
+/** The hire length we recommend for most events, highlighted as "Recommended". */
 export const POPULAR_HOURS: Hours = 3;
 
 export function getPrice(booth: BoothType, hours: Hours): number {

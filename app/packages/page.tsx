@@ -8,7 +8,7 @@ import PriceTable from "../components/PriceTable";
 import { BOOTH_LABELS, NO_HIDDEN_FEES, PACKAGE_LIST, formatGBP } from "@/lib/pricing";
 
 /* ── Data ─────────────────────────────────────────────────────────── */
-// Note: metadata for /packages is set via app/packages/layout.tsx for client-page support.
+// Note: metadata and the hero image preload for /packages are set in app/packages/layout.tsx.
 // Prices and package copy live in lib/pricing.ts; nothing here may hard-code a price.
 type BoothType = (typeof PACKAGE_LIST)[number]["booth"];
 
@@ -111,7 +111,7 @@ export default function PackagesPage() {
                   boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.05), 0 30px 60px rgba(0,0,0,0.3)",
                 }}
               >
-                {popular && <span className="popular-label">Most Popular</span>}
+                {popular && <span className="popular-label">Recommended</span>}
                 <span className="package-badge">{hours} Hours</span>
                 <div
                   className="text-[1.2rem] font-extrabold uppercase text-white"
@@ -176,7 +176,7 @@ export default function PackagesPage() {
       <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div
-            className="reveal flex flex-col md:flex-row gap-10 items-start p-8 md:p-12 rounded-[var(--radius-xl)]"
+            className="reveal p-8 md:p-12 rounded-[var(--radius-xl)]"
             style={{
               background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
               backdropFilter: "blur(18px)",
@@ -184,12 +184,12 @@ export default function PackagesPage() {
               boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.05), 0 30px 60px rgba(0,0,0,0.3)",
             }}
           >
-            <div className="flex-1">
+            <div>
               <span className="eyebrow">Booking Info</span>
               <h2 className="section-title">Payment details</h2>
               <p>
-                No deposit is needed to book. Full payment is due on or before your event date, and we send a
-                secure payment link closer to the time.
+                No deposit is needed to book. We send an invoice with our bank details, and you pay by bank
+                transfer on or before your event date.
               </p>
               <ul className="bullet-list text-sm mb-6">
                 <li>Your price is confirmed at booking</li>
@@ -198,16 +198,6 @@ export default function PackagesPage() {
                 <li>Package upgrades can be added as your plans develop</li>
               </ul>
               <Link href="/quickquote" className="btn btn-primary">Get a Custom Quote</Link>
-            </div>
-            <div
-              className="flex items-center justify-center w-40 h-40 rounded-[var(--radius-lg)] text-5xl shrink-0"
-              style={{
-                background: "rgba(255,255,255,0.03)",
-                boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.06)",
-              }}
-              aria-hidden="true"
-            >
-              💷
             </div>
           </div>
         </div>

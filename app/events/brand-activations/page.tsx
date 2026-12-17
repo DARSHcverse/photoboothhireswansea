@@ -61,8 +61,8 @@ export default function BrandActivationsPage() {
       <section style={{ padding: "clamp(4rem,7vw,6rem) 0" }}>
         <div className="mx-auto px-4 md:px-3 grid gap-8 items-center" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))" }}>
           <div className="reveal">
-            <span className="eyebrow">Why PBH</span>
-            <h2 className="section-title">Why Brands Choose PBH For Activations</h2>
+            <span className="eyebrow">Why Us</span>
+            <h2 className="section-title">Why Book Us For Brand Activations</h2>
             <ul className="bullet-list text-sm mb-6">
               {introBullets.map((b) => <li key={b}>{b}</li>)}
             </ul>

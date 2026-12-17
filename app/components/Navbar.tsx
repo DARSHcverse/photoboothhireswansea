@@ -97,7 +97,7 @@ export default function Navbar() {
           <Link
             href="/"
             className="navbar-brand hidden md:flex items-center shrink-0"
-            aria-label="Photo Booth Hire Swansea home"
+            aria-label={`${BUSINESS_NAME} home`}
             onClick={() => setMenuOpen(false)}
           >
             <Logo variant="dark" width={160} height={48} />
@@ -120,7 +120,7 @@ export default function Navbar() {
             <Link
               href="/"
               className="navbar-brand navbar-brand-mobile md:hidden flex items-center shrink-0 justify-self-start"
-              aria-label="Photo Booth Hire Swansea home"
+              aria-label={`${BUSINESS_NAME} home`}
               onClick={() => setMenuOpen(false)}
             >
               <Logo variant="dark" width={124} height={38} />
@@ -128,15 +128,15 @@ export default function Navbar() {
 
             <Link
               href="/"
-              className="md:hidden justify-self-center text-center text-[0.95rem] font-extrabold tracking-[0.1em] uppercase"
+              className="md:hidden justify-self-center text-center text-[0.72rem] leading-[1.15] font-extrabold tracking-[0.08em] uppercase max-w-[9.5rem]"
               style={{
                 fontFamily: "var(--font-plus-jakarta, 'Plus Jakarta Sans', sans-serif)",
                 color: "rgba(255,255,255,0.88)",
               }}
-              aria-label="PBH Swansea home"
+              aria-label={`${BUSINESS_NAME} home`}
               onClick={() => setMenuOpen(false)}
             >
-              PBH Swansea
+              {BUSINESS_NAME}
             </Link>
 
           {/* Mobile toggle */}

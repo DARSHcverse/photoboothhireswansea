@@ -1,10 +1,12 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import PageHero from "../components/PageHero";
 import { FormInput, FormSelect, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
-import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, CALLS_ENABLED, ENQUIRY_HOURS } from "@/config/site";
+import { AREA_PAGES, CARDIFF_SITE_URL, HUB_HREF } from "@/config/areas";
+import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, CALLS_ENABLED, ENQUIRY_HOURS, LAUNCH_DATE_ISO } from "@/config/site";
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -78,7 +80,7 @@ export default function ContactPage() {
         eyebrow="Get in Touch"
         title="Get in Touch"
         description={PRE_LAUNCH
-          ? "We are launching in Swansea in March 2027 and taking bookings now. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes."
+          ? "Now taking bookings from March 2027 across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes."
           : "Now booking 2027 and 2028 dates across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes."}
         heroBg="/assets/hero-banner-4.webp"
       />
@@ -97,7 +99,7 @@ export default function ContactPage() {
                 <FormInput id="contact-email" name="email" label="Email" type="email" required />
                 <FormInput id="contact-phoneNumber" name="phoneNumber" label="Phone" type="tel" required />
                 <FormSelect id="contact-service" name="service" label="Event Type" options={["Wedding","Prom","Graduation","Corporate Event","Birthday Party","Other Celebration"]} />
-                <FormInput id="contact-eventDate" name="eventDate" label="Event Date" type="date" />
+                <FormInput id="contact-eventDate" name="eventDate" label="Event Date" type="date" min={LAUNCH_DATE_ISO} />
                 <FormInput id="contact-eventLocation" name="eventLocation" label="Venue / Location" type="text" />
                 <FormSelect id="contact-packageInterest" name="packageInterest" label="Package Interest" options={["Selfie Pod","Glam Booth","Enclosed Booth","Not sure yet"]} />
               </div>
@@ -119,7 +121,7 @@ export default function ContactPage() {
                 ...(CALLS_ENABLED
                   ? [{ icon: "📱", strong: `${PHONE_CALL.label}: ${PHONE_CALL.display}`, href: PHONE_CALL.href, external: false, detail: "Call us for event enquiries and planning follow-ups." }]
                   : []),
-                { icon: "💬", strong: `${PHONE_WHATSAPP.label}: ${PHONE_WHATSAPP.display}`, href: PHONE_WHATSAPP.href, external: true, detail: "WhatsApp Business, often the quickest way to check a date." },
+                { icon: "💬", strong: `${PHONE_WHATSAPP.label}: ${PHONE_WHATSAPP.display}`, href: PHONE_WHATSAPP.href, external: true, detail: "Message or call us on WhatsApp. It is often the quickest way to check a date." },
                 { icon: "🕘", strong: ENQUIRY_HOURS.label, href: undefined, external: false, detail: CALLS_ENABLED ? "Enquiry hours for calls and WhatsApp." : "Enquiry hours for WhatsApp." },
                 { icon: "📍", strong: "Swansea, Wales, UK", href: undefined, external: false, detail: "Covering South Wales and surrounding areas." },
                 { icon: "📸", strong: "@photoboothhireswansea", href: undefined, external: false, detail: "Follow on Instagram for recent events, backdrops and booth setups." },
@@ -146,7 +148,7 @@ export default function ContactPage() {
             <div className="flex gap-2 mb-6">
               <a
                 href="https://www.instagram.com/photoboothhireswansea/"
-                aria-label="Photo Booth Hire Swansea on Instagram"
+                aria-label="Photobooth Hire Swansea on Instagram"
                 target="_blank"
                 rel="noopener noreferrer me"
                 className="inline-flex items-center gap-2 h-10 px-4 rounded-full text-xs font-bold transition-all duration-200 hover:bg-white/10"
@@ -156,12 +158,23 @@ export default function ContactPage() {
               </a>
             </div>
             <div
-              className="p-6 rounded-[var(--radius-lg)] flex flex-col gap-2"
+              className="p-6 rounded-[var(--radius-lg)] flex flex-col gap-3"
               style={{ background: "rgba(255,255,255,0.03)", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.06)" }}
             >
-              <span className="eyebrow">Map</span>
-              <h3 className="text-sm font-bold text-white m-0" style={{ fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)" }}>Swansea &amp; surrounding areas coverage</h3>
-              <p className="text-sm m-0">Replace this area with an embedded map when you&rsquo;re ready to connect one.</p>
+              <span className="eyebrow">Areas We Cover</span>
+              <p className="text-sm m-0">Free travel within 25 miles of Swansea. Further afield, travel is quoted before you book.</p>
+              <ul className="grid gap-2 m-0 p-0 list-none text-sm">
+                {[
+                  { href: "/", label: "Swansea" },
+                  ...AREA_PAGES.map(({ href, name }) => ({ href, label: name })),
+                  { href: HUB_HREF, label: "South Wales" },
+                  { href: CARDIFF_SITE_URL, label: "Cardiff" },
+                ].map(({ href, label }) => (
+                  <li key={label}>
+                    <Link href={href} className="text-white font-bold hover:underline">{label}</Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
 

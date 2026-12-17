@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "Photo Booth Hire Swansea & South Wales | Photobooth Hire Swansea",
-    template: "%s | Photo Booth Hire Swansea",
+    template: "%s | Photobooth Hire Swansea",
   },
   description:
     "Photo booth hire in Swansea, Gower and South Wales for weddings, proms, graduations and parties. Attendant and unlimited prints included. From £250.",
@@ -94,7 +94,7 @@ export default function RootLayout({
         <link
           rel="alternate"
           type="application/rss+xml"
-          title="Photo Booth Hire Swansea — Blog"
+          title="Photobooth Hire Swansea — Blog"
           href={`${SITE_URL}/blog/rss.xml`}
         />
       </head>

@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url = postUrl(post.slug);
 
   return {
-    title: { absolute: post.seoTitle ?? `${post.title} | Photo Booth Hire Swansea` },
+    title: { absolute: post.seoTitle ?? `${post.title} | Photobooth Hire Swansea` },
     description: post.description,
     alternates: { canonical: url },
     openGraph: {

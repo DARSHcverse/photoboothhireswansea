@@ -84,7 +84,7 @@ export default function QuickQuotePage() {
       <PageHero
         eyebrow="Quick Quote"
         title={PRE_LAUNCH ? "Check Your 2027 Date" : "Check Your Date"}
-        description={`${PRE_LAUNCH ? "We are now taking advance bookings for events from March 2027 onwards." : "Now booking 2027 and 2028 dates."} See your price instantly below, then send your date over — Shan usually replies within minutes, not days.`}
+        description={`${PRE_LAUNCH ? "Now taking bookings from March 2027." : "Now booking 2027 and 2028 dates."} See your price instantly below, then send your date over — Shan usually replies within minutes, not days.`}
         heroBg="/assets/hero-banner-4.webp"
       />
 

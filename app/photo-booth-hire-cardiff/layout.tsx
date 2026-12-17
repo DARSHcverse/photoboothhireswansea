@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "Photo booth hire in Cardiff, Penarth and the Vale. Selfie Pod, Glam and Enclosed booths, attendant included. From £250, travel quoted upfront.",
     url: PAGE_URL,
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Photo Booth Hire Cardiff — PBH" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Photo Booth Hire Cardiff" }],
   },
 };
 

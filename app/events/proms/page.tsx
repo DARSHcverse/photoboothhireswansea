@@ -97,7 +97,7 @@ export default function PromsPage() {
             <span className="eyebrow">Which Booth</span>
             <h2 className="section-title">Which booth suits a prom?</h2>
             <p>
-              The Selfie Pod is the most popular choice for proms. It handles big groups quickly, its open design
+              The Selfie Pod is a great choice for proms. It handles big groups quickly, its open design
               fits larger group shots, and the props always go down well. The Enclosed Booth works well
               for more intimate prom setups or smaller year groups.
             </p>

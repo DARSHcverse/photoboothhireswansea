@@ -26,7 +26,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Photo Booth Hire Swansea blog",
+        alt: "Photobooth Hire Swansea blog",
       },
     ],
   },
@@ -38,7 +38,7 @@ export default function BlogPage() {
   const blogSchema = {
     "@context": "https://schema.org",
     "@type": "Blog",
-    name: "Photo Booth Hire Swansea Blog",
+    name: "Photobooth Hire Swansea Blog",
     description:
       "Planning guides, booth comparisons and news for photo booth hire across Swansea and South Wales.",
     url: PAGE_URL,

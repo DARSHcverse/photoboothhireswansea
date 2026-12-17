@@ -6,7 +6,7 @@ import { BUSINESS_NAME } from "@/config/site";
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/photobooths";
 
 export const metadata = {
-  title: { absolute: "Photo Booth Types for Hire in Swansea | PBH" },
+  title: { absolute: "Photo Booth Types for Hire | Photobooth Hire Swansea" },
   description:
     "Compare our Selfie Pod, Glam Booth and Enclosed Booth: looks, space, prices and best events. Swansea and South Wales photo booth hire from £250.",
   alternates: { canonical: PAGE_URL },
@@ -14,7 +14,7 @@ export const metadata = {
     type: "website",
     locale: "en_GB",
     siteName: BUSINESS_NAME,
-    title: "Photo Booth Types for Hire in Swansea | PBH",
+    title: "Photo Booth Types for Hire | Photobooth Hire Swansea",
     description:
       "Compare our Selfie Pod, Glam Booth and Enclosed Booth: looks, space, prices and best events. Swansea and South Wales photo booth hire from £250.",
     url: PAGE_URL,
@@ -22,7 +22,7 @@ export const metadata = {
 };
 
 const booths = [
-  { img: "/assets/boothimg6.webp", alt: "Selfie Pod photo booth hire Swansea",                                title: "Selfie Pod",       desc: "A sleek, modern open-air setup that fits any venue and encourages group shots and guest interaction. The most popular choice for weddings, corporate events, and birthday parties.", items: ["Sleek open-air design","Perfect for group shots and guest interaction","Most popular for weddings, brands, and birthdays"] },
+  { img: "/assets/boothimg6.webp", alt: "Selfie Pod photo booth hire Swansea",                                title: "Selfie Pod",       desc: "A sleek, modern open design that fits any venue and encourages group shots and guest interaction. A great choice for weddings, corporate events, and birthday parties.", items: ["Sleek open design","Perfect for group shots and guest interaction","A great choice for weddings, brands, and birthdays"] },
   { img: "/assets/glam.png",       alt: "Glam Booth hire Swansea — Hollywood style black and white",         title: "Glam Booth",       desc: "The Glam Booth is our signature open-style booth — designed for guests who want something a little more elevated. Using professional studio lighting and a carefully tuned black and white finish, every photo comes out with a cinematic, glamour feel. Think classic Hollywood portraits, not standard photo booth snaps. Perfect for weddings, milestone birthdays, and any event where the photos need to look as good as the night feels. Printed on the spot, sharp every time, and a look you will not find from most South Wales photo booth suppliers.", items: ["Full-length portraits with glam styling","Black and white or colour finish","Ideal for weddings and premium events"] },
   { img: "/assets/enclosed.jpeg",  alt: "Enclosed photo booth hire Swansea",                                   title: "Enclosed Booth", desc: "A nostalgic, private photo booth experience. Perfect for school proms, weddings with a vintage theme, and guests who love the classic photo strip feel.", items: ["Classic enclosed booth feel","Great for proms and vintage-style weddings","Perfect for guests who love photo strips"] },
 ];

@@ -52,7 +52,7 @@ export default function SouthWalesPage() {
               <article key={href} className="reveal flex flex-col gap-3 p-5 rounded-[var(--radius-lg)]" style={cardStyle}>
                 <h3 className="text-base font-extrabold text-white m-0" style={headingFont}>{name}</h3>
                 <p className="text-sm m-0 flex-1">{short}</p>
-                <Link href={href} className="btn btn-primary text-[0.82rem] min-h-[44px] mt-auto w-fit" aria-label={title}>
+                <Link href={href} className="btn btn-primary btn-light-text text-[0.82rem] min-h-[44px] mt-auto w-fit" aria-label={title}>
                   Explore
                 </Link>
               </article>
@@ -62,7 +62,7 @@ export default function SouthWalesPage() {
               <p className="text-sm m-0 flex-1">
                 Cardiff, Penarth and the Vale of Glamorgan have their own site. Travel there is quoted before you book.
               </p>
-              <a href={CARDIFF_SITE_URL} className="btn btn-primary text-[0.82rem] min-h-[44px] mt-auto w-fit" aria-label="Photo Booth Hire Cardiff (our Cardiff site)">
+              <a href={CARDIFF_SITE_URL} className="btn btn-primary btn-light-text text-[0.82rem] min-h-[44px] mt-auto w-fit" aria-label="Photo Booth Hire Cardiff (our Cardiff site)">
                 Visit Cardiff Site
               </a>
             </article>

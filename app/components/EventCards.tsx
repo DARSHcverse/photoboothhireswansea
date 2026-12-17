@@ -20,7 +20,7 @@ export default function EventCards({ hrefs, headingLevel = "h3" }: { hrefs: stri
   if (pages.length === 0) return null;
   const Heading = headingLevel;
   return (
-    <div className="grid gap-5" style={{ gridTemplateColumns: "repeat(auto-fill,minmax(min(100%,260px),1fr))" }}>
+    <div className="grid gap-5" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,260px),1fr))" }}>
       {pages.map(({ href, title, short, pill, accent, icon }) => (
         <article key={href} className="reveal flex flex-col gap-3 p-5 rounded-[var(--radius-lg)]" style={cardStyle}>
           <span
@@ -36,7 +36,7 @@ export default function EventCards({ hrefs, headingLevel = "h3" }: { hrefs: stri
             {title}
           </Heading>
           <p className="text-sm m-0 flex-1">{short}</p>
-          <Link href={href} className="btn btn-primary text-[0.82rem] min-h-[44px] mt-auto w-fit" aria-label={`Explore ${title}`}>
+          <Link href={href} className="btn btn-primary btn-light-text text-[0.82rem] min-h-[44px] mt-auto w-fit" aria-label={`Explore ${title}`}>
             Explore
           </Link>
         </article>

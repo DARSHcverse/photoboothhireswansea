@@ -23,7 +23,7 @@ const launchReasons = [
   {
     icon: "📅",
     title: "Best Date Selection",
-    text: "Popular summer weekends and December dates go fast. Early bookings get first pick.",
+    text: "Summer weekends and December are busy dates for events, so it's worth enquiring early.",
   },
   {
     icon: "🏷️",
@@ -171,14 +171,14 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
             }}
           >
             <div className="section-heading section-heading--split" style={{ margin: "0 0 2rem", maxWidth: "52rem" }}>
-              <span className="eyebrow">{PRE_LAUNCH ? "Launching March 2027" : "Now Booking"}</span>
-              <h2 className="section-title">{PRE_LAUNCH ? "Now Taking Advance Bookings" : "Now booking 2027 and 2028 dates"}</h2>
+              <span className="eyebrow">Now Booking</span>
+              <h2 className="section-title">{PRE_LAUNCH ? "Now taking bookings from March 2027" : "Now booking 2027 and 2028 dates"}</h2>
               <p style={{ fontSize: "1.04rem" }}>
                 {PRE_LAUNCH
-                  ? "Photo Booth Hire Swansea officially launches in March 2027 — and we are already taking bookings for events from that date onwards. "
+                  ? "We cover weddings, parties and events across Swansea and South Wales from March 2027 onwards. "
                   : "We are taking bookings for 2027 and 2028 events across Swansea and South Wales. "}
                 Whether you are planning a summer wedding, a school prom, a corporate
-                event or a Christmas party, securing your date now means you get first choice and plenty of time to
+                event or a Christmas party, enquiring early gives you plenty of time to
                 personalise every detail.
               </p>
             </div>
@@ -243,9 +243,9 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
             </div>
             <p className="m-0 flex-1" style={{ color: "var(--color-fg-muted)", alignSelf: "center" }}>
               {PRE_LAUNCH
-                ? "Now taking advance bookings for events from March 2027 across Swansea and South Wales. "
+                ? "Now taking bookings from March 2027 across Swansea and South Wales. "
                 : "Now booking 2027 and 2028 dates across Swansea and South Wales. "}
-              Summer weddings, proms and Christmas parties are already being requested — secure your date early.
+              Summer weekends and December are busy dates for events, so it&rsquo;s worth enquiring early.
             </p>
           </div>
         </div>
@@ -255,10 +255,10 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
       <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div className="section-heading section-heading--split reveal">
-            <span className="eyebrow">About Photo Booth Hire Swansea</span>
+            <span className="eyebrow">About Photobooth Hire Swansea</span>
             <h2 className="section-title">All-inclusive photo booth hire across Swansea.</h2>
             <p style={{ fontSize: "1.04rem" }}>
-              Photo Booth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Unlike most UK
+              Photobooth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Unlike most UK
               providers who charge extra for USB drives, online galleries, and guest books,
               we include USB images in every package, an online gallery from 3 hours and a guest book from 4 hours, with no add-on fees for any of them. Powered by Canon R100 mirrorless cameras and studio-grade lighting, our booths deliver
               photos that are sharp, vibrant, and worth keeping.
@@ -351,7 +351,7 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
                   {title}
                 </h3>
                 <p className="text-sm m-0 flex-1">{desc}</p>
-                <Link href={href} className="btn btn-primary text-[0.82rem] min-h-[44px] mt-auto w-fit">
+                <Link href={href} className="btn btn-primary btn-light-text text-[0.82rem] min-h-[44px] mt-auto w-fit">
                   Explore
                 </Link>
               </article>
@@ -392,7 +392,7 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
                   boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.05), 0 30px 60px rgba(0,0,0,0.3)",
                 }}
               >
-                {popular && <span className="popular-label">Most Popular</span>}
+                {popular && <span className="popular-label">Recommended</span>}
                 <span className="package-badge">{hours} Hours</span>
                 <div
                   className="text-[1.2rem] font-extrabold uppercase text-white"
@@ -504,7 +504,7 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
       </section>
 
       <section aria-label="Service areas" className="sr-only">
-        Photo Booth Hire Swansea serves all areas of Swansea and South Wales including Cardiff,
+        Photobooth Hire Swansea serves all areas of Swansea and South Wales including Cardiff,
         Bridgend, Neath, Port Talbot, Llanelli, Barry, Penarth, Caerphilly, Pontypridd, Maesteg,
         Porthcawl, Merthyr Tydfil and surrounding areas. We provide Selfie Pod hire, Glam Booth
         hire and Enclosed Booth hire for weddings, corporate events, school proms, birthday

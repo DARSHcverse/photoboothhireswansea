@@ -17,13 +17,13 @@ const booths = [
   {
     title: "Selfie Pod",
     price: `From ${formatGBP(fromPrice("open"))}`,
-    desc: "A sleek, modern open-air setup that fits any venue and encourages group shots and guest interaction. The most popular choice for Cardiff weddings, corporate events, and birthday parties.",
-    items: ["Sleek open-air design", "Perfect for group shots", "Most popular for weddings, brands, and birthdays"],
+    desc: "A sleek, modern open design that fits any venue and encourages group shots and guest interaction. A great choice for Cardiff weddings, corporate events, and birthday parties.",
+    items: ["Sleek open design", "Perfect for group shots", "A great choice for weddings, brands, and birthdays"],
   },
   {
     title: "Glam Booth",
     price: `From ${formatGBP(fromPrice("glam"))}`,
-    desc: "Hollywood-style black and white portraits taken in a sleek open air setup. Dramatic lighting, glamour prints, and a finish that looks stunning every time.",
+    desc: "Hollywood-style black and white portraits taken in a sleek open design. Dramatic lighting, glamour prints, and a finish that looks stunning every time.",
     items: ["Full-length portraits with glam styling", "Black and white or colour finish", "Ideal for weddings and premium events"],
   },
   {
@@ -139,7 +139,7 @@ export default function PhotoBoothHireCardiffPage() {
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div className="section-heading reveal">
             <span className="eyebrow">Why Choose Us</span>
-            <h2 className="section-title">Why Cardiff clients book Photo Booth Hire Swansea</h2>
+            <h2 className="section-title">Why Cardiff clients book with us</h2>
           </div>
           <div className="grid gap-4" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))" }}>
             {pillars.map(({ icon, title, desc }) => (
