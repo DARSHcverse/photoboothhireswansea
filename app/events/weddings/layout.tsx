@@ -7,17 +7,17 @@ import { BUSINESS_NAME } from "@/config/site";
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/events/weddings";
 
 export const metadata: Metadata = {
-  title: { absolute: "Wedding Photo Booth Hire Swansea & South Wales" },
+  title: { absolute: "Wedding Photo Booth Hire Swansea & Gower | From £250" },
   description:
-    "Elegant wedding photo booth hire in Swansea and South Wales. Custom strips, guest books and a professional attendant. Summer 2027 booking now.",
+    "Wedding photo booths for Swansea, Gower and South Wales venues. Attendant, unlimited prints, custom strips and a guest book with 4 and 5 hour packages.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
     locale: "en_GB",
     siteName: BUSINESS_NAME,
-    title: "Wedding Photo Booth Hire Swansea & South Wales",
+    title: "Wedding Photo Booth Hire Swansea & Gower | From £250",
     description:
-      "Elegant wedding photo booth hire in Swansea and South Wales. Custom strips, guest books and a professional attendant. Summer 2027 booking now.",
+      "Wedding photo booths for Swansea, Gower and South Wales venues. Attendant, unlimited prints, custom strips and a guest book with 4 and 5 hour packages.",
     url: PAGE_URL,
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Wedding photo booth hire Swansea South Wales" }],
   },
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 const serviceNode = serviceSchema({
   name: "Wedding Photo Booth Hire Swansea",
   serviceType: "Wedding Photo Booth Hire",
-  description: "Elegant wedding photo booth hire in Swansea and South Wales",
+  description: "Wedding photo booth hire for Swansea, Gower and South Wales venues, with an attendant and unlimited prints.",
   url: PAGE_URL,
 });
 

@@ -10,7 +10,7 @@ const PAGE_URL = `${SITE_URL}/events/proms`;
 export const metadata: Metadata = {
   title: { absolute: "Prom Photo Booth Hire Swansea | Year 11 & Sixth Form" },
   description:
-    "Prom and graduation photo booth hire for Swansea and South Wales schools. School-branded strips, fast queues, fixed prices. Now booking 2027 proms.",
+    "Photo booths for Year 11 proms and sixth-form leavers' balls in Swansea and South Wales. School-branded strips, unlimited prints and an online gallery.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     siteName: BUSINESS_NAME,
     title: "Prom Photo Booth Hire Swansea | Year 11 & Sixth Form",
     description:
-      "Prom and graduation photo booth hire for Swansea and South Wales schools. School-branded strips, fast queues, fixed prices. Now booking 2027 proms.",
+      "Photo booths for Year 11 proms and sixth-form leavers' balls in Swansea and South Wales. School-branded strips, unlimited prints and an online gallery.",
     url: PAGE_URL,
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Prom photo booth hire Swansea Wales" }],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const serviceNode = serviceSchema({
   name: "Prom Photo Booth Hire Swansea",
   serviceType: "Prom Photo Booth Hire",
-  description: "Prom and school event photo booth hire in Swansea and South Wales.",
+  description: "Photo booth hire for Year 11 proms and sixth-form leavers' balls in Swansea and South Wales.",
   url: PAGE_URL,
 });
 

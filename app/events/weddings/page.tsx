@@ -6,28 +6,29 @@ import Link from "next/link";
 import PageHero from "../../components/PageHero";
 import PriceTable from "../../components/PriceTable";
 import AvailabilityNote from "../../components/AvailabilityNote";
+import RelatedLinks from "../../components/RelatedLinks";
 import { useReveal } from "../../components/useReveal";
 import { FAQS as faqs } from "./faqs";
 
-const introBullets = [
-  "Elegant backdrops and premium props designed to match your wedding theme and colour palette",
-  "Custom photo strip layouts with your names, wedding date and personal design",
-  "Guest book included in 4 and 5 hour packages — signed, printed and ready to take home",
-  "Professional attendant who blends into your wedding, not over it",
-  "Covering all Swansea venues plus Cardiff, Bridgend, Neath and wider South Wales",
+const whyBullets = [
+  "A real camera and studio lighting, so strips look sharp even in a dim reception room",
+  "Unlimited prints, with a strip designed to match your invitations",
+  "A guest book where guests stick in a strip and write you a message (4 and 5 hour packages)",
+  "Every photo on a USB, plus an online gallery from 3 hours",
+  "An attendant who sets up, runs the booth and packs down, so you never have to think about it",
+  "Free travel within 25 miles of Swansea",
 ];
 
 const includedItems = [
   "Unlimited photos and instant prints",
-  "Custom photo strip design with names and wedding date",
-  "Professional attendant",
-  "Choice of backdrop and event props",
-  "USB digital images included in every package",
-  "Online gallery (3+ hour packages)",
-  "Guest book (4 and 5 hour packages)",
+  "Custom photo strip design with your names and wedding date",
+  "An attendant for the whole booking",
+  "Choice of backdrop and props",
+  "USB of every photo",
+  "Online gallery (3 hours and over)",
+  "Guest book and extra prints (4 and 5 hours)",
   "Strip wording in English, Welsh or both",
 ];
-
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -44,8 +45,8 @@ export default function WeddingsPage() {
     <main>
       <PageHero
         eyebrow="Weddings"
-        title="WEDDING PHOTO BOOTH HIRE SWANSEA"
-        description="Elegant, all-inclusive photo booth hire for your wedding day. Stunning prints, a packed guest book, and memories that last longer than the cake."
+        title="WEDDING PHOTO BOOTH HIRE IN SWANSEA"
+        description="Your guests will remember the vows, the speeches and the first dance. The photo booth is where they make the memories they take home."
         heroBg="/assets/wedding.webp"
       />
 
@@ -53,7 +54,7 @@ export default function WeddingsPage() {
       <section style={{ padding: "clamp(2rem,4vw,3rem) 0 0" }}>
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div className="flex justify-center reveal mb-4">
-            <AvailabilityNote>Summer 2027 Saturdays are filling — most couples book 9–12 months ahead</AvailabilityNote>
+            <AvailabilityNote>Summer Saturdays are booked first, so send your date as soon as it is set</AvailabilityNote>
           </div>
           <div className="flex flex-wrap gap-3 justify-center reveal">
             <Link href="/packages" className="btn btn-primary">View Packages</Link>
@@ -62,18 +63,22 @@ export default function WeddingsPage() {
         </div>
       </section>
 
-      {/* INTRO SECTION */}
+      {/* INTRO */}
       <section style={{ padding: "clamp(4rem,7vw,6rem) 0" }}>
         <div className="mx-auto px-4 md:px-3 grid gap-8 items-center" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))" }}>
           <div className="reveal">
-            <span className="eyebrow">Why PBH</span>
-            <h2 className="section-title">Why Couples Choose PBH For Their Wedding</h2>
+            <span className="eyebrow">Why Us</span>
+            <h2 className="section-title">Why couples choose us</h2>
+            <p>
+              We bring a professional booth, a friendly attendant and unlimited prints to weddings across Swansea
+              (Abertawe), Gower, Mumbles and South Wales.
+            </p>
             <ul className="bullet-list text-sm mb-6">
-              {introBullets.map((b) => <li key={b}>{b}</li>)}
+              {whyBullets.map((b) => <li key={b}>{b}</li>)}
             </ul>
           </div>
           <div className="reveal relative w-full overflow-hidden rounded-[var(--radius-xl)]" style={{ aspectRatio: "4 / 3", ...cardStyle }}>
-            <Image src="/assets/wedding2.webp" alt="Wedding photo booth hire Swansea South Wales" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+            <Image src="/assets/wedding2.webp" alt="Bride and groom posing with lips and heart photo booth props" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
           </div>
         </div>
       </section>
@@ -116,11 +121,36 @@ export default function WeddingsPage() {
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div className="reveal text-center p-5 sm:p-10 md:p-14 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Pricing</span>
-            <h2 className="section-title">Wedding photo booth pricing</h2>
+            <h2 className="section-title">Wedding packages</h2>
             <div className="my-6">
               <PriceTable popularHours={4} note="Most couples choose 4 hours, from the evening reception to the last dance." />
             </div>
             <Link href="/packages" className="btn btn-primary">See Full Pricing</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* SUMMER WEDDINGS */}
+      <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0 0" }}>
+        <div className="mx-auto px-4 md:px-3 grid gap-6" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,340px),1fr))" }}>
+          <div className="reveal p-8 md:p-10 rounded-[var(--radius-xl)]" style={cardStyle}>
+            <span className="eyebrow">Summer 2027</span>
+            <h2 className="section-title">Booking a summer wedding?</h2>
+            <p>
+              August is the UK&rsquo;s busiest wedding month, followed by May and September (Bridebook UK Wedding
+              Report 2026). Saturdays go first, so send us your date as soon as it is set. Weekday and Friday weddings
+              are popular too.
+            </p>
+            <Link href="/quickquote" className="btn btn-primary mt-2">Check Your Date</Link>
+          </div>
+          <div className="reveal p-8 md:p-10 rounded-[var(--radius-xl)]" style={cardStyle}>
+            <span className="eyebrow">Venues</span>
+            <h2 className="section-title">Gower, Mumbles and South Wales venues</h2>
+            <p>
+              We travel to hotels, barns, coastal venues and rugby clubs across Swansea, Gower (Gŵyr), Mumbles,
+              Neath, Port Talbot, Llanelli and Bridgend. The booth goes indoors, or in a marquee on stable, level
+              ground. Travel is free within 25 miles of Swansea; beyond that, we quote it before you book.
+            </p>
           </div>
         </div>
       </section>
@@ -179,18 +209,10 @@ export default function WeddingsPage() {
             </p>
             <Link href="/quickquote" className="btn btn-light">Get a Free Quote</Link>
             <p className="text-sm mt-4 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Now taking bookings for 2027 events — secure your date early.
+              Free travel within 25 miles of Swansea.
             </p>
-            <p className="text-sm mt-2 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Summer 2027 wedding dates are already being requested — enquire now to check availability for your date.
-            </p>
-            <p className="text-sm mt-4 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              Planning a corporate event? See our{" "}
-              <Link href="/events/corporate" style={{ color: "var(--color-accent)" }}>
-                Corporate Photo Booth Hire
-              </Link>{" "}
-              page.
-            </p>
+            {/* TODO(Part 7): add /events/engagement-parties and /photo-booth-hire-gower once built. */}
+            <RelatedLinks hrefs={["/packages", "/events/birthdays", "/photobooths"]} />
           </div>
         </div>
       </section>

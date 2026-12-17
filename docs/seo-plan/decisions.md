@@ -28,3 +28,4 @@ Keep "Extra prints" in the package lists. Every session gets its unlimited print
 
 ## Phone calls (17 December 2026)
 Calls are hidden for now: CALLS_ENABLED = false in config/site.ts hides every call link, the menu call icon, the call number in emails and the schema telephone. WhatsApp and email stay. Set it to true to bring them back.
+Confirmed 17 December 2026: extra prints come with every package of 4 hours or more, on every booth (Selfie Pod, Glam Booth and Enclosed Booth).

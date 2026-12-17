@@ -132,14 +132,15 @@
       "id": "U-weddings",
       "title": "Rewrite /events/weddings body",
       "session": 2,
-      "done": false,
-      "notes": "Beach/marquee FAQ: no open-air or sand set-ups; outdoors only under a tent or marquee on stable, level ground. See decisions.md 8."
+      "done": true,
+      "notes": "Done (session 2, Part 1): title, meta, H1, intro, Why couples choose us, Wedding packages (PriceTable, 4h note), Booking a summer wedding, Gower/Mumbles/South Wales venues, 8 FAQs (beach/marquee answer per decisions.md 8; certificates line is a TODO(confirm)). Related links to engagement parties and Gower page added in Part 7 once those pages exist (TODO in page)."
     },
     {
       "id": "U-proms",
       "title": "Refocus /events/proms on Year 11 and sixth form",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 1): title, meta, H1, refocused on Year 11 and sixth-form leavers' balls, Built for schools points, Prom season books early, PriceTable, FAQs incl. prom committee and two proms. Removed unsupported claims ('schools are already confirming dates', 'staff experienced working with young people'). Graduations and Year 6 links added when pages A and B exist (TODO in page)."
     },
     {
       "id": "U-birthdays",
