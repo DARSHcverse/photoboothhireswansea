@@ -4,7 +4,7 @@ import type { Faq } from "@/lib/schema";
 export const FAQS: Faq[] = [
   {
     q: "Do you charge travel to Llanelli?",
-    a: "No. Llanelli, Burry Port, Pembrey, Kidwelly, Llangennech, Pontarddulais and Ammanford are all within 25 miles of Swansea, so travel is free.",
+    a: "No. Llanelli, Burry Port, Pembrey, Llangennech, Pontarddulais and Ammanford are all within 25 miles of Swansea, so travel is free. Kidwelly is about 25 miles away, so travel may apply; we confirm it in your quote, before you book.",
   },
   {
     q: "Do you cover Carmarthen?",

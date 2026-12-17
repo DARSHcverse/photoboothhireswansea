@@ -32,7 +32,7 @@ export default function LlanelliPage() {
       towns={{
         title: "Towns we cover",
         list: ["Llanelli", "Burry Port", "Pembrey", "Kidwelly", "Llangennech", "Pontarddulais", "Ammanford", "Carmarthen (Caerfyrddin)"],
-        note: "Carmarthen is quoted; every other town here is free.",
+        note: "Travel may apply to Kidwelly and Carmarthen; every other town here is free.",
       }}
       venues={{
         title: "Venues in the area",
@@ -47,9 +47,9 @@ export default function LlanelliPage() {
         title: "Free to Llanelli and Ammanford",
         body: (
           <p>
-            Llanelli, Burry Port, Pembrey, Kidwelly, Llangennech, Pontarddulais and Ammanford are all within 25 miles
-            of Swansea, so travel is free. Carmarthen and venues further west are just beyond that, so we quote the
-            travel before you book.
+            Llanelli, Burry Port, Pembrey, Llangennech, Pontarddulais and Ammanford are all within 25 miles of Swansea,
+            so travel is free. Kidwelly is about 25 miles away, so travel may apply; Carmarthen and venues further west
+            are beyond that. Either way, we quote any travel before you book.
           </p>
         ),
       }}

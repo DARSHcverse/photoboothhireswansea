@@ -4,7 +4,7 @@ import type { Faq } from "@/lib/schema";
 export const FAQS: Faq[] = [
   {
     q: "Which Bridgend towns have free travel?",
-    a: "Bridgend town, Porthcawl, Maesteg, Pyle and Kenfig Hill are within 25 miles of Swansea, so travel is free. Pencoed and the Garw and Ogmore valleys are around or just over 25 miles by road, so we confirm any travel cost in your quote, before you book.",
+    a: "Bridgend town, Porthcawl, Maesteg, Pyle and Kenfig Hill are within 25 miles of Swansea, so travel is free. Pencoed and the Garw and Ogmore valleys are about 25 miles away, so travel may apply. We confirm it in your quote, before you book.",
   },
   {
     q: "How do we get a quote?",

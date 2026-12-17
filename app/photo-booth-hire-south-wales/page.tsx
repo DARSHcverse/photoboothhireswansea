@@ -16,8 +16,8 @@ const cardStyle = {
 
 const headingFont = { fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)", letterSpacing: "-0.02em" };
 
-const FREE_TOWNS = ["Swansea", "Mumbles", "Gower", "Neath", "Port Talbot", "Pontardawe", "Glynneath", "Llanelli", "Burry Port", "Kidwelly", "Ammanford", "Bridgend", "Porthcawl", "Maesteg"];
-const QUOTED_TOWNS = ["Carmarthen", "Pencoed", "Garw and Ogmore valleys", "Cardiff", "Penarth", "Vale of Glamorgan"];
+const FREE_TOWNS = ["Swansea", "Mumbles", "Gower", "Neath", "Port Talbot", "Pontardawe", "Glynneath", "Llanelli", "Burry Port", "Ammanford", "Bridgend", "Porthcawl", "Maesteg"];
+const QUOTED_TOWNS = ["Kidwelly", "Carmarthen", "Pencoed", "Garw and Ogmore valleys", "Cardiff", "Penarth", "Vale of Glamorgan"];
 
 export default function SouthWalesPage() {
   useReveal();
@@ -92,7 +92,7 @@ export default function SouthWalesPage() {
             <ul className="bullet-list text-sm mb-4" style={{ gridTemplateColumns: "repeat(auto-fill,minmax(7rem,1fr))", columnGap: "1.5rem" }}>
               {FREE_TOWNS.map((t) => <li key={t}>{t}</li>)}
             </ul>
-            <p className="text-sm mb-2"><strong>Travel quoted:</strong></p>
+            <p className="text-sm mb-2"><strong>Travel may apply (quoted before you book):</strong></p>
             <ul className="bullet-list text-sm mb-0" style={{ gridTemplateColumns: "repeat(auto-fill,minmax(7rem,1fr))", columnGap: "1.5rem" }}>
               {QUOTED_TOWNS.map((t) => <li key={t}>{t}</li>)}
             </ul>

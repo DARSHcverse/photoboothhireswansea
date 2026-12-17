@@ -31,7 +31,7 @@ export default function BridgendPage() {
       towns={{
         title: "Towns we cover",
         list: ["Bridgend (Pen-y-bont ar Ogwr)", "Porthcawl", "Maesteg", "Pyle", "Kenfig Hill", "Pencoed", "Garw Valley", "Ogmore Valley"],
-        note: "Pencoed and the Garw and Ogmore valleys are quoted; the rest are free.",
+        note: "Travel may apply to Pencoed and the Garw and Ogmore valleys; the rest are free.",
       }}
       venues={{
         title: "Venues in the area",
@@ -47,8 +47,8 @@ export default function BridgendPage() {
         body: (
           <p>
             Bridgend town, Porthcawl, Maesteg, Pyle and Kenfig Hill are within 25 miles of Swansea, so travel is free.
-            Pencoed and the Garw and Ogmore valleys are around or just over 25 miles by road, so we confirm any travel
-            cost in your quote, before you book.
+            Pencoed and the Garw and Ogmore valleys are about 25 miles away, so travel may apply. We confirm it in your
+            quote, before you book.
           </p>
         ),
       }}
