@@ -114,14 +114,14 @@ export function EmailLayout({ preview, children }: EmailLayoutProps) {
       <Body style={main}>
         <Container style={container}>
           <Section style={header}>
-            <Text style={headerLogo}>PBH</Text>
-            <Text style={headerTagline}>Photo Booth Hire Swansea</Text>
+            <Text style={headerLogo}>Photobooth Hire Swansea</Text>
+            <Text style={headerTagline}>Swansea &amp; South Wales</Text>
           </Section>
 
           <Section style={body}>{children}</Section>
 
           <Section style={footer}>
-            <Text style={footerTitle}>Photo Booth Hire Swansea</Text>
+            <Text style={footerTitle}>Photobooth Hire Swansea</Text>
             <Text style={footerLine}>📧 {EMAIL}</Text>
             {CALLS_ENABLED && (
               <Text style={footerLine}>📱 {PHONE_CALL.label}: {PHONE_CALL.display}</Text>
@@ -129,11 +129,11 @@ export function EmailLayout({ preview, children }: EmailLayoutProps) {
             <Text style={footerLine}>💬 {PHONE_WHATSAPP.label}: {PHONE_WHATSAPP.display}</Text>
             <Text style={footerLine}>📍 Swansea, Wales, UK</Text>
             <Text style={footerSmall}>
-              Photo Booth Hire Swansea is the UK sister business of The Shan Booth, Australia.
+              Photobooth Hire Swansea is the UK sister business of The Shan Booth, Australia.
             </Text>
             <Hr style={{ borderColor: "#1a1a1a", margin: "16px 0 0" }} />
             <Text style={footerCopyright}>
-              © 2027 Photo Booth Hire Swansea. All rights reserved.
+              © 2027 Photobooth Hire Swansea. All rights reserved.
             </Text>
           </Section>
         </Container>

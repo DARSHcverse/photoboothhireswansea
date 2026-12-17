@@ -4,6 +4,7 @@ import { clip, isEmail, isRateLimited, tooManyRequests } from "../../../lib/abus
 import ContactConfirmation from "../../../emails/ContactConfirmation";
 import AdminContactAlert from "../../../emails/AdminContactAlert";
 import { splitName, formatTimestamp } from "../../../lib/form-helpers";
+import { BUSINESS_NAME } from "@/config/site";
 
 export const runtime = "nodejs";
 
@@ -52,14 +53,14 @@ export async function POST(request: Request) {
     const submittedAt = formatTimestamp();
 
     const resend = new Resend(resendApiKey);
-    const fromName = `Photo Booth Hire Swansea <${resendFromEmail}>`;
-    const systemFromName = `PBH System <${resendFromEmail}>`;
+    const fromName = `${BUSINESS_NAME} <${resendFromEmail}>`;
+    const systemFromName = `${BUSINESS_NAME} Website <${resendFromEmail}>`;
 
     const clientEmail = await resend.emails.send({
       from: fromName,
       to: [data.email],
       replyTo: resendToEmail,
-      subject: "We got your message — Photo Booth Hire Swansea",
+      subject: `We got your message — ${BUSINESS_NAME}`,
       react: ContactConfirmation({
         firstName,
         message: data.message,

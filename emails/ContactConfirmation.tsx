@@ -40,7 +40,7 @@ export default function ContactConfirmation({ firstName, message }: ContactConfi
         <br />
         Shan
         <br />
-        Photo Booth Hire Swansea
+        Photobooth Hire Swansea
       </Text>
     </EmailLayout>
   );

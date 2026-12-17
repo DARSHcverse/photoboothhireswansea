@@ -170,11 +170,11 @@ export default function BookingConfirmation(props: BookingConfirmationProps) {
             margin: "0 0 8px",
           }}
         >
-          💳 Payment Information
+          🏦 Payment Information
         </Text>
         <Text style={{ color: "#1a1a1a", fontSize: "14px", lineHeight: 1.5, margin: 0 }}>
-          Full payment is due on or before your event date. We will send a payment link closer to
-          your event. If you have any questions about payment, just reply to this email.
+          Full payment is due on or before your event date, by bank transfer. We will send an
+          invoice with our bank details. If you have any questions about payment, just reply to this email.
         </Text>
       </Section>
 
@@ -214,7 +214,7 @@ export default function BookingConfirmation(props: BookingConfirmationProps) {
         <br />
         Shan
         <br />
-        Photo Booth Hire Swansea
+        Photobooth Hire Swansea
         <br />
         {CALLS_ENABLED ? `📱 ${PHONE_CALL.display}` : `💬 WhatsApp ${PHONE_WHATSAPP.display}`}
       </Text>

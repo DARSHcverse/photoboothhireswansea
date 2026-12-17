@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 import { clip, isEmail, isRateLimited, tooManyRequests } from "../../../lib/abuse";
+import { eventDateError } from "../../../lib/event-date";
+import { BUSINESS_NAME } from "@/config/site";
 import QuoteConfirmation from "../../../emails/QuoteConfirmation";
 import AdminQuoteAlert from "../../../emails/AdminQuoteAlert";
 import { splitName, formatTimestamp } from "../../../lib/form-helpers";
@@ -53,6 +55,11 @@ export async function POST(request: Request) {
       }
     }
 
+    const dateError = eventDateError(data.eventDate);
+    if (dateError) {
+      return NextResponse.json({ error: dateError }, { status: 400 });
+    }
+
     // The quick date check asks for one contact method, since some people will
     // not give a phone number and others prefer not to give an email. Either
     // is enough to reply; neither is not.
@@ -83,15 +90,15 @@ export async function POST(request: Request) {
     const submittedAt = formatTimestamp();
 
     const resend = new Resend(resendApiKey);
-    const fromName = `Photo Booth Hire Swansea <${resendFromEmail}>`;
-    const systemFromName = `PBH System <${resendFromEmail}>`;
+    const fromName = `${BUSINESS_NAME} <${resendFromEmail}>`;
+    const systemFromName = `${BUSINESS_NAME} Website <${resendFromEmail}>`;
 
     const clientEmail = data.email
       ? await resend.emails.send({
           from: fromName,
           to: [data.email],
           replyTo: resendToEmail,
-          subject: "Thanks for your enquiry — Photo Booth Hire Swansea",
+          subject: `Thanks for your enquiry — ${BUSINESS_NAME}`,
           react: QuoteConfirmation({
             firstName,
             eventType,

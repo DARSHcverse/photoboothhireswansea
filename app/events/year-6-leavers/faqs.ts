@@ -16,6 +16,6 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How does the PTA pay?",
-    a: "We send one invoice to the school or PTA, with a secure online payment link. No deposit is needed to book.",
+    a: "We send one invoice to the school or PTA with our bank details, and you pay by bank transfer. No deposit is needed to book.",
   },
 ];

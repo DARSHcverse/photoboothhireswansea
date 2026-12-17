@@ -30,7 +30,7 @@ export default function QuoteConfirmation(props: QuoteConfirmationProps) {
       <Text style={emailStyles.paragraph}>Hi {firstName || "there"},</Text>
 
       <Text style={emailStyles.paragraph}>
-        Thank you for getting in touch with Photo Booth Hire Swansea! We have received your enquiry
+        Thank you for getting in touch with Photobooth Hire Swansea! We have received your enquiry
         and Shan will be in touch shortly with availability and a tailored quote for your
         event.
       </Text>
@@ -98,7 +98,7 @@ export default function QuoteConfirmation(props: QuoteConfirmationProps) {
         <br />
         Shan
         <br />
-        Photo Booth Hire Swansea
+        Photobooth Hire Swansea
       </Text>
     </EmailLayout>
   );

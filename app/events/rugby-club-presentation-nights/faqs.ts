@@ -12,7 +12,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How do clubs pay?",
-    a: "We send one invoice to the club treasurer, with a secure online payment link. No deposit is needed to book.",
+    a: "We send one invoice to the club treasurer with our bank details, and the club pays by bank transfer. No deposit is needed to book.",
   },
   {
     q: "Can you come back for the Christmas do?",

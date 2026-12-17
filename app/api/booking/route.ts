@@ -7,6 +7,8 @@ import { generateInvoiceNumber, getCurrentDate } from "../../../lib/invoice";
 import { splitName, formatPrice, formatTimestamp } from "../../../lib/form-helpers";
 import { BOOTH_LABELS, HOURS, getPrice, type BoothType, type Hours } from "../../../lib/pricing";
 import { clip, isEmail, isRateLimited, tooManyRequests } from "../../../lib/abuse";
+import { eventDateError } from "../../../lib/event-date";
+import { BUSINESS_NAME, CARD_PAYMENTS_ENABLED } from "@/config/site";
 
 /** "Glam Booth" -> "glam"; null for anything not on the price list. */
 function boothKey(label: string): BoothType | null {
@@ -80,6 +82,11 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "Please enter a valid email address." }, { status: 400 });
     }
 
+    const dateError = eventDateError(data.eventDate);
+    if (dateError) {
+      return NextResponse.json({ error: dateError }, { status: 400 });
+    }
+
     // The price is set here from the price list, never taken from the
     // browser: a tampered request could otherwise send a real Stripe invoice
     // and a "Booking Confirmed" email for any amount.
@@ -101,7 +108,7 @@ export async function POST(request: Request) {
 
     let invoiceUrl = "";
 
-    if (stripeSecretKey) {
+    if (CARD_PAYMENTS_ENABLED && stripeSecretKey) {
       try {
         const stripe = new Stripe(stripeSecretKey);
         const customer = await stripe.customers.create({
@@ -143,14 +150,14 @@ export async function POST(request: Request) {
     }
 
     const resend = new Resend(resendApiKey);
-    const fromName = `Photo Booth Hire Swansea <${resendFromEmail}>`;
-    const systemFromName = `PBH System <${resendFromEmail}>`;
+    const fromName = `${BUSINESS_NAME} <${resendFromEmail}>`;
+    const systemFromName = `${BUSINESS_NAME} Website <${resendFromEmail}>`;
 
     const clientEmail = await resend.emails.send({
       from: fromName,
       to: [data.email],
       replyTo: resendToEmail,
-      subject: `Booking Confirmed — ${invoiceNumber} — Photo Booth Hire Swansea`,
+      subject: `Booking Confirmed — ${invoiceNumber} — ${BUSINESS_NAME}`,
       react: BookingConfirmation({
         firstName,
         invoiceNumber,

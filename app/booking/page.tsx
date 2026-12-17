@@ -192,14 +192,13 @@ export default function BookingPage() {
 
           <div className="reveal p-5 md:p-8 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Booking Notes</span>
-            <h2 className="section-title">What the booking flow does</h2>
+            <h2 className="section-title">What happens after you book</h2>
             <ul className="bullet-list text-sm mb-6">
-              <li>Generates a unique invoice number for your booking</li>
-              <li>Sends a booking confirmation email with full invoice details</li>
-              <li>Sends an admin notification with all event details</li>
-              <li>Shan will follow up with payment link and event details</li>
+              <li>You get a booking confirmation email with your invoice number</li>
+              <li>Shan gets in touch to plan your strip design and backdrop</li>
+              <li>We send an invoice with our bank details</li>
+              <li>You pay by bank transfer on or before your event date. No deposit is needed</li>
             </ul>
-            <p className="text-sm">This mirrors the booking flow for the UK site, adapted for Vercel route handlers in this Swansea project.</p>
           </div>
 
         </div>

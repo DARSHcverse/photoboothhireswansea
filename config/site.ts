@@ -83,6 +83,15 @@ export const INSTAGRAM_URL = "https://www.instagram.com/photoboothhireswansea/";
  */
 export const DEPOSIT = 0;
 
+/**
+ * Card payments (Stripe) are switched off: we take bank transfers for now
+ * (Darshan, 17 December 2026). While false, the booking API never creates a
+ * Stripe invoice, /pay shows bank transfer details instead of a card button,
+ * and no page mentions card or online payment. The Stripe env vars can stay
+ * empty. Set to true (and fill the env vars) to bring card payments back.
+ */
+export const CARD_PAYMENTS_ENABLED = false;
+
 /** Not VAT registered: never mention VAT anywhere on the site. */
 export const VAT_REGISTERED = false;
 

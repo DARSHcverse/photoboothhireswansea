@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { FormInput } from "./FormCard";
 import { trackQuickDateCheckSubmit } from "@/lib/analytics";
+import { LAUNCH_DATE_ISO } from "@/config/site";
 
 type Contact = "email" | "phone";
 
@@ -169,6 +170,7 @@ export default function QuickDateCheck({ open, onClose, summary }: Props) {
                 label="Event date"
                 type="date"
                 required
+                min={LAUNCH_DATE_ISO}
               />
 
               <div>
