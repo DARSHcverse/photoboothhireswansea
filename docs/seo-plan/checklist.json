@@ -195,13 +195,15 @@
       "id": "C",
       "title": "New page /events/18th-birthday",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 4): /events/18th-birthday on EventLanding with the brief's title, meta, H1, intro, What's included, Clubs/halls/homes, Easy for parents, PriceTable, 4 FAQs, schema. Footer rank 8. Card on the birthdays hub; on the homepage in spring/summer via seasons.ts."
     },
     {
       "id": "D",
       "title": "New page /events/21st-birthday",
       "session": 2,
-      "done": false
+      "done": true,
+      "notes": "Done (session 2, Part 4): /events/21st-birthday with the brief's title, meta, H1, intro, What's included, Make it yours (links /backdrop, /photobooths), 30ths to 60ths (links hub), PriceTable with the guest book note, 5 FAQs, schema. Engagement parties related link appears once page I exists."
     },
     {
       "id": "E",

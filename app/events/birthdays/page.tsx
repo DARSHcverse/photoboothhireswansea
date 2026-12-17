@@ -69,7 +69,7 @@ export default function BirthdaysPage() {
             </ul>
           </div>
           <div className="reveal relative w-full overflow-hidden rounded-[var(--radius-xl)]" style={{ aspectRatio: "4 / 3", ...cardStyle }}>
-            <Image src="/assets/hero-banner-4.webp" alt="Party guests in hats and novelty glasses posing in a photo booth" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+            <Image src="/assets/hero-banner-4.webp" alt="Friends in hi-vis vests, Santa hats and reindeer antlers posing in a photo booth" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
           </div>
         </div>
       </section>
