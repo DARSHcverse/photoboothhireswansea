@@ -63,7 +63,7 @@ they target — people search while planning, not on the day.
 | ~~Oct 2026~~ | ~~How Much Does Photo Booth Hire Cost in Swansea?~~ ✅ published | Planning | photo booth hire cost swansea |
 | Nov 2026 | Christmas Party Photo Booth Ideas for South Wales Businesses | News | christmas party photo booth swansea |
 | ~~Dec 2026~~ | ~~Photo Booth Backdrops: How to Match Your Venue~~ ✅ published 6 Nov | Booths | photo booth backdrop ideas |
-| Jan 2027 | The 2027 Wedding Planning Timeline (and Where the Booth Fits) | Weddings | wedding planning timeline wales |
+| ~~Jan 2027~~ | ~~The 2027 Wedding Planning Timeline~~ ✅ written 25 Dec | Weddings | wedding planning timeline wales |
 | Feb 2027 | Questions to Ask Before Booking Any Photo Booth Supplier | Planning | questions to ask photo booth hire |
 | Mar 2027 | Prom Season: A Guide for Schools and Sixth Forms | Planning | prom photo booth hire south wales |
 | Apr 2027 | Photo Booth Hire at Swansea's Most Popular Wedding Venues | Weddings | swansea wedding venues photo booth |
@@ -90,6 +90,7 @@ posts competing for one query rank worse than one. Current coverage:
 - **Trade / agencies** → `photo-booth-hire-for-event-managers-south-wales`
 - **Pricing** → `photo-booth-hire-cost-swansea`
 - **Backdrops** → `photo-booth-backdrop-ideas`
+- **Wedding planning order / timeline** → `wedding-planning-timeline-wales`
 
 ## Why the Dec post was brought forward
 
