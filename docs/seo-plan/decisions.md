@@ -51,7 +51,7 @@ Range £250 to £550 (computed in lib/schema.ts). Package contents, inclusions a
 
 ## Pre-push answers (17 December 2026)
 1. **No claims about what our own customers choose.** The highlight badge reads "Recommended", never "Most popular": 3 hours everywhere, 4 hours on the weddings page (`popularHours={4}`). Use "4 hours suits most weddings", "Our best all-rounder" (Selfie Pod), "a great choice" (never "the most popular choice"), and general advice such as "Summer weekends and December are busy dates for events, so it's worth enquiring early". No "go fast", "first pick", "first choice" or "already being requested".
-2. **Pre-launch wording never hints we're new.** Say "Now taking bookings from March 2027", never "Launching March 2027", "launches in", "advance bookings" or "before our first UK events". The FAQ answer on insurance, PAT and DBS no longer says they are being arranged. The gallery keeps the Melbourne (The Shan Booth) note but drops "UK event photos added from March 2027".
+2. **Pre-launch wording never hints we're new.** Say "Now taking bookings from April 2027", never "Launching March 2027", "launches in", "advance bookings" or "before our first UK events". The FAQ answer on insurance, PAT and DBS no longer says they are being arranged. The gallery keeps the Melbourne (The Shan Booth) note but drops "UK event photos added from March 2027".
 3. **Booth styles are "open design", never "open-air".** "Open air" appears only in the outdoor rule (we can't set up in the open air).
 4. **The 308 redirects** (/services, /testimonials, /shop, non-www) stay as they are.
 5. **/packages hero** gets the same image preload as PageHero (in app/packages/layout.tsx).
@@ -61,4 +61,7 @@ Also decided:
 - **Contact:** CALLS_ENABLED stays false. No call option or 07544 number anywhere, including the schema. Show only "WhatsApp us: 07351 799563" and say people can message or call on WhatsApp.
 - **Payments:** bank transfer only for now. `CARD_PAYMENTS_ENABLED = false` in config/site.ts: the booking API never creates a Stripe invoice, /pay explains bank transfer, "Pay Here" is gone from the footer, and nothing mentions card or online payment. The Stripe env vars stay empty and nothing breaks without them. Bank details go on the invoice, never on the site.
 - **Name:** the business name is "Photobooth Hire Swansea" everywhere it is used as a name (header, footer, page kicker, emails, schema `name`, title suffix). "Photo Booth Hire Swansea" remains only as a search phrase (e.g. "Wedding Photo Booth Hire Swansea", the footer's area link, the schema's `alternateName`). The Cardiff domain keeps "Photo Booth Hire Cardiff" for its own title, site name and schema.
-- **Event dates:** the booking and quote APIs reject dates before 1 March 2027 (lib/event-date.ts), not only the browser.
+- **Event dates:** the booking and quote APIs reject dates before 1 April 2027 (lib/event-date.ts), not only the browser.
+
+## Launch moved to April (25 December 2026)
+Darshan moved the start: UK events begin in April 2027, not March. This overrides every March 2027 launch date in the briefs. The date picker, the booking and quote APIs and the copy all use `LAUNCH_DATE_ISO` (1 April 2027, the day itself assumed) and `LAUNCH_MONTH` in config/site.ts; change both if it moves again. Eid al-Fitr 2027 (about 9 March) now falls before the start, so the Eid page only dates Eid al-Adha.

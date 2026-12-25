@@ -4,7 +4,7 @@ import { useState } from "react";
 import PageHero from "../components/PageHero";
 import { FormInput, FormSelect, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
-import { EMAIL, LAUNCH_DATE_ISO, PRE_LAUNCH } from "@/config/site";
+import { EMAIL, LAUNCH_DATE_ISO, PRE_LAUNCH, LAUNCH_MONTH } from "@/config/site";
 
 import { BOOTH_LABELS, HOURS, PRICES as PRICE_LIST, type BoothType } from "../../lib/pricing";
 
@@ -140,7 +140,7 @@ export default function BookingPage() {
             <h2 className="section-title">Confirm your booking</h2>
             <div className="availability-notice mb-5">
               📅 {PRE_LAUNCH
-                ? "Currently booking events from March 2027 onwards across Swansea, Cardiff and South Wales."
+                ? `Currently booking events from ${LAUNCH_MONTH} onwards across Swansea, Cardiff and South Wales.`
                 : "Now booking 2027 and 2028 dates across Swansea, Cardiff and South Wales."}
             </div>
             <form onSubmit={handleSubmit} className="grid gap-4">

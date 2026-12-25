@@ -6,7 +6,7 @@ import Link from "next/link";
 import RelatedLinks from "./components/RelatedLinks";
 import { AREA_PAGES } from "@/config/areas";
 import { useReveal } from "./components/useReveal";
-import { PRE_LAUNCH } from "@/config/site";
+import { PRE_LAUNCH, LAUNCH_MONTH } from "@/config/site";
 import { BOOTH_LABELS, NO_HIDDEN_FEES, PACKAGE_LIST, formatGBP } from "@/lib/pricing";
 
 /* ── Hero slideshow ─────────────────────────────────────────────── */
@@ -172,10 +172,10 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
           >
             <div className="section-heading section-heading--split" style={{ margin: "0 0 2rem", maxWidth: "52rem" }}>
               <span className="eyebrow">Now Booking</span>
-              <h2 className="section-title">{PRE_LAUNCH ? "Now taking bookings from March 2027" : "Now booking 2027 and 2028 dates"}</h2>
+              <h2 className="section-title">{PRE_LAUNCH ? `Now taking bookings from ${LAUNCH_MONTH}` : "Now booking 2027 and 2028 dates"}</h2>
               <p style={{ fontSize: "1.04rem" }}>
                 {PRE_LAUNCH
-                  ? "We cover weddings, parties and events across Swansea and South Wales from March 2027 onwards. "
+                  ? `We cover weddings, parties and events across Swansea and South Wales from ${LAUNCH_MONTH} onwards. `
                   : "We are taking bookings for 2027 and 2028 events across Swansea and South Wales. "}
                 Whether you are planning a summer wedding, a school prom, a corporate
                 event or a Christmas party, enquiring early gives you plenty of time to
@@ -243,7 +243,7 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
             </div>
             <p className="m-0 flex-1" style={{ color: "var(--color-fg-muted)", alignSelf: "center" }}>
               {PRE_LAUNCH
-                ? "Now taking bookings from March 2027 across Swansea and South Wales. "
+                ? `Now taking bookings from ${LAUNCH_MONTH} across Swansea and South Wales. `
                 : "Now booking 2027 and 2028 dates across Swansea and South Wales. "}
               Summer weekends and December are busy dates for events, so it&rsquo;s worth enquiring early.
             </p>

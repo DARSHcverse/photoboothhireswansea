@@ -6,7 +6,7 @@ import PageHero from "../components/PageHero";
 import { FormInput, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
 import { AREA_PAGES, CARDIFF_SITE_URL, HUB_HREF } from "@/config/areas";
-import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, CALLS_ENABLED, ENQUIRY_HOURS } from "@/config/site";
+import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, LAUNCH_MONTH, CALLS_ENABLED, ENQUIRY_HOURS } from "@/config/site";
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -80,7 +80,7 @@ export default function ContactPage() {
         eyebrow="Get in Touch"
         title="Get in Touch"
         description={PRE_LAUNCH
-          ? "Now taking bookings from March 2027 across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes."
+          ? `Now taking bookings from ${LAUNCH_MONTH} across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes.`
           : "Now booking 2027 and 2028 dates across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes."}
         heroBg="/assets/hero-banner-4.webp"
       />

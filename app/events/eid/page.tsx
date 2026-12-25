@@ -62,8 +62,7 @@ export default function EidPage() {
           title: "Eid in 2027",
           body: (
             <p>
-              Eid al-Fitr is expected around Tuesday 9 March 2027 and Eid al-Adha around Sunday 16 May 2027. Dates
-              depend on the moon sighting.
+              Eid al-Adha is expected around Sunday 16 May 2027. The date depends on the moon sighting.
             </p>
           ),
           cta: { href: "/quickquote", label: "Check Your Date" },

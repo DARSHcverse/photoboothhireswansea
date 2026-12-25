@@ -1,14 +1,17 @@
 /**
  * Site-wide settings: contact details, launch state and business facts.
  *
- * Set PRE_LAUNCH to false in March 2027 when the first UK booking runs.
+ * Set PRE_LAUNCH to false in April 2027 when the first UK booking runs.
  * Nothing else needs to change when it flips: every pre-launch line on the
  * site reads this flag and shows its normal wording instead.
  */
 export const PRE_LAUNCH = true;
 
 /** First date we take events for while PRE_LAUNCH is true (ISO, for <input min>). */
-export const LAUNCH_DATE_ISO = "2027-03-01";
+export const LAUNCH_DATE_ISO = "2027-04-01";
+
+/** The launch month as shown in copy. Change it together with LAUNCH_DATE_ISO. */
+export const LAUNCH_MONTH = "April 2027";
 
 export const BUSINESS_NAME = "Photobooth Hire Swansea";
 

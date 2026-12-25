@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { PRE_LAUNCH, BUSINESS_NAME } from "@/config/site";
+import { PRE_LAUNCH, LAUNCH_MONTH, BUSINESS_NAME } from "@/config/site";
 
 // DEPOSIT is 0 in config/site.ts, so this copy must not mention a deposit.
 const TITLE = PRE_LAUNCH
   ? "Book Your Photo Booth | Secure Your 2027 Date"
   : "Book Your Photo Booth | Swansea & South Wales";
 const DESCRIPTION = PRE_LAUNCH
-  ? "Book your photo booth online for Swansea, Cardiff and South Wales events from March 2027. Your price is confirmed at booking, with no surprises later."
+  ? `Book your photo booth online for Swansea, Cardiff and South Wales events from ${LAUNCH_MONTH}. Your price is confirmed at booking, with no surprises later.`
   : "Book your photo booth online for Swansea, Cardiff and South Wales events. Your price is confirmed at booking, with no surprises later.";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/booking";

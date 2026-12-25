@@ -14,7 +14,7 @@ If the voice drifts, fix it here rather than in the bot prompt.
 3. **An emoji-prefixed list** when there are features to show.
 4. **A short closing argument** — why this matters to the reader.
 5. **Availability line**, near-verbatim:
-   "Now booking from March 2027 across Swansea, Cardiff and South Wales 🏴"
+   "Now booking from April 2027 across Swansea, Cardiff and South Wales 🏴"
 6. **CTA**, near-verbatim: "Check your date → link in bio 👆"
 7. **4–6 hashtags**, CamelCase, each with a `#`.
 
@@ -62,7 +62,7 @@ Only these. Anything else must be verified against the site first.
 - Covers Swansea, Cardiff, Bridgend, Neath, Port Talbot, Llanelli, the Vale
 - Setup 60–90 minutes before start, not counted in hire time
 - Previously ran a photo booth business in Melbourne, Australia
-- Launching March 2027; booking open now for 2027 dates
+- Launching April 2027; booking open now for 2027 dates
 
 ## Never
 

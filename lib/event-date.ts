@@ -1,4 +1,4 @@
-import { LAUNCH_DATE_ISO } from "@/config/site";
+import { LAUNCH_DATE_ISO, LAUNCH_MONTH } from "@/config/site";
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -14,7 +14,7 @@ export function eventDateError(value: string): string | null {
   }
   // ISO dates compare correctly as strings.
   if (value < LAUNCH_DATE_ISO) {
-    return "We take bookings for events from 1 March 2027 onwards. Please choose a date from then.";
+    return `We take bookings for events from 1 ${LAUNCH_MONTH} onwards. Please choose a date from then.`;
   }
   return null;
 }

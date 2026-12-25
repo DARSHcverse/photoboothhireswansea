@@ -6,7 +6,7 @@ import PageHero from "../components/PageHero";
 import PriceCalculator from "../components/PriceCalculator";
 import { Field, FormInput, FormSelect, FormTextarea, inputCls, inputStyle } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
-import { EMAIL, LAUNCH_DATE_ISO, PRE_LAUNCH } from "@/config/site";
+import { EMAIL, LAUNCH_DATE_ISO, PRE_LAUNCH, LAUNCH_MONTH } from "@/config/site";
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -84,7 +84,7 @@ export default function QuickQuotePage() {
       <PageHero
         eyebrow="Quick Quote"
         title={PRE_LAUNCH ? "Check Your 2027 Date" : "Check Your Date"}
-        description={`${PRE_LAUNCH ? "Now taking bookings from March 2027." : "Now booking 2027 and 2028 dates."} See your price instantly below, then send your date over — Shan usually replies within minutes, not days.`}
+        description={`${PRE_LAUNCH ? `Now taking bookings from ${LAUNCH_MONTH}.` : "Now booking 2027 and 2028 dates."} See your price instantly below, then send your date over — Shan usually replies within minutes, not days.`}
         heroBg="/assets/hero-banner-4.webp"
       />
 
@@ -101,7 +101,7 @@ export default function QuickQuotePage() {
             <span className="eyebrow">Check Your Date</span>
             <h2 className="section-title">Tell us about the event</h2>
             <div className="availability-notice mb-5">
-              📅 {PRE_LAUNCH ? "Now booking March 2027 onwards." : "Now booking 2027 and 2028 dates."} Summer Saturdays and December are the most popular dates, so it&rsquo;s worth checking early. It takes a minute and costs nothing.
+              📅 {PRE_LAUNCH ? `Now booking ${LAUNCH_MONTH} onwards.` : "Now booking 2027 and 2028 dates."} Summer Saturdays and December are the most popular dates, so it&rsquo;s worth checking early. It takes a minute and costs nothing.
             </div>
             <form onSubmit={handleSubmit} className="grid gap-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -121,7 +121,7 @@ export default function QuickQuotePage() {
                       aria-describedby="quote-eventDate-hint"
                     />
                     <p id="quote-eventDate-hint" className="field-hint">
-                      {PRE_LAUNCH ? "Please select a date from March 2027 onwards" : "Choose the date of your event"}
+                      {PRE_LAUNCH ? `Please select a date from ${LAUNCH_MONTH} onwards` : "Choose the date of your event"}
                     </p>
                   </div>
                 </Field>

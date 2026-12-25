@@ -96,7 +96,7 @@ posts competing for one query rank worse than one. Current coverage:
 Search Console (4 Nov 2026) showed /backdrop ranking at position 31 on 20
 impressions from a 274-word page — real demand the page was too thin to serve.
 /events/christmas-parties, at 707 words, had zero impressions, and Christmas
-2026 is past booking anyway with launch in March 2027. The backdrop post had
+2026 is past booking anyway with launch in April 2027. The backdrop post had
 evidence behind it; the Christmas one did not.
 
 ## What not to publish

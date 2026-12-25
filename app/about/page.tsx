@@ -1,9 +1,9 @@
 import Link from "next/link";
 import PageHero from "../components/PageHero";
-import { PRE_LAUNCH, BUSINESS_NAME } from "@/config/site";
+import { PRE_LAUNCH, LAUNCH_MONTH, BUSINESS_NAME } from "@/config/site";
 
 const DESCRIPTION = PRE_LAUNCH
-  ? "Meet Shan, founder of Photobooth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire. Now taking bookings from March 2027."
+  ? `Meet Shan, founder of Photobooth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire. Now taking bookings from ${LAUNCH_MONTH}.`
   : "Meet Shan, founder of Photobooth Hire Swansea and The Shan Booth, Melbourne. Founder-led, all-inclusive photo booth hire across Swansea and South Wales.";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/about";
@@ -91,7 +91,7 @@ export default function AboutPage() {
                 rather than letting them read as UK experience. */}
             <p className="text-sm" style={{ color: "var(--color-fg-muted)", marginTop: "0.75rem" }}>
               All events with The Shan Booth, Australia &mdash; our sister business.
-              {PRE_LAUNCH && " Now taking bookings from March 2027."}
+              {PRE_LAUNCH && ` Now taking bookings from ${LAUNCH_MONTH}.`}
             </p>
 
             <hr className="story-divider" />
