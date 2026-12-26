@@ -6,7 +6,7 @@ import PageHero from "../components/PageHero";
 import { FormInput, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
 import { AREA_PAGES, CARDIFF_SITE_URL, HUB_HREF } from "@/config/areas";
-import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, LAUNCH_MONTH, CALLS_ENABLED, ENQUIRY_HOURS } from "@/config/site";
+import { EMAIL, PHONE_CALL, PHONE_WHATSAPP, PRE_LAUNCH, LAUNCH_MONTH, CALLS_ENABLED, ENQUIRY_HOURS, REPLY_LINE } from "@/config/site";
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -58,7 +58,7 @@ export default function ContactPage() {
               <span className="eyebrow">Message received</span>
               <h2 className="section-title">Message Sent! 👋</h2>
               <p className="text-base mb-5">
-                Thanks {firstName || "there"}! We got your message and will usually reply within minutes.
+                Thanks {firstName || "there"}! We got your message. {REPLY_LINE}
               </p>
               <p className="text-sm" style={{ color: "var(--color-fg-muted)" }}>
                 Did not receive the confirmation email? Check your spam folder or contact us at{" "}
@@ -80,13 +80,13 @@ export default function ContactPage() {
         eyebrow="Get in Touch"
         title="Get in Touch"
         description={PRE_LAUNCH
-          ? `Now taking bookings from ${LAUNCH_MONTH} across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes.`
-          : "Now booking 2027 and 2028 dates across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch and Shan usually replies within minutes."}
+          ? `Now taking bookings from ${LAUNCH_MONTH} across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch.`
+          : "Now booking 2027 and 2028 dates across Swansea and South Wales. Whether you have a question about packages, want to check your date, or are ready to book — get in touch."}
         heroBg="/assets/hero-banner-4.webp"
       />
 
       <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
-        <p className="response-note reveal">⚡ Messages usually answered within minutes, not days.</p>
+        <p className="response-note reveal">{REPLY_LINE}</p>
         <div className="mx-auto px-4 md:px-3 grid gap-8" style={{ maxWidth: "1240px", gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))" }}>
 
           {/* Form card */}

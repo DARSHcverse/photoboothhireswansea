@@ -4,7 +4,7 @@ import { useState } from "react";
 import PageHero from "../components/PageHero";
 import { FormInput, FormSelect, FormTextarea } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
-import { EMAIL, LAUNCH_DATE_ISO, PRE_LAUNCH, LAUNCH_MONTH } from "@/config/site";
+import { EMAIL, LAUNCH_DATE_ISO, PRE_LAUNCH, LAUNCH_MONTH, REPLY_LINE } from "@/config/site";
 
 import { BOOTH_LABELS, HOURS, PRICES as PRICE_LIST, type BoothType } from "../../lib/pricing";
 
@@ -128,7 +128,7 @@ export default function BookingPage() {
       <PageHero
         eyebrow="Booking"
         title="Book Your 2027 Event"
-        description="Book your date online, with no deposit needed. We will confirm availability and send full details as soon as we see your booking request — usually within minutes."
+        description={`Book your date online, with no deposit needed. We will confirm availability and send full details. ${REPLY_LINE}`}
         heroBg="/assets/wedding2.webp"
       />
 

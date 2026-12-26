@@ -18,6 +18,7 @@ const navLinks = [
   { href: "/gallery",      label: "Gallery" },
   { href: "/faq",          label: "FAQ" },
   { href: "/blog",         label: "Blog" },
+  { href: "/contact",      label: "Contact" },
 ];
 
 // Swansea, the South Wales hub, each location page (config/areas.ts), then the Cardiff site.

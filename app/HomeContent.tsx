@@ -157,7 +157,7 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
         </div>
       </section>
 
-      {/* ── Popular right now (server-rendered, chosen by date) ─────── */}
+      {/* ── Event ideas (server-rendered, chosen by date) ─────── */}
       {popular}
 
       {/* ── Launch Booking Section ─────────────────────────────────── */}
@@ -221,37 +221,6 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
         </div>
       </section>
 
-      {/* ── Seasonal Banner ─────────────────────────────────────────── */}
-      <section className="py-6">
-        <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
-          <div
-            className="reveal flex flex-col md:flex-row gap-6 p-6 md:p-8 rounded-[var(--radius-lg)]"
-            style={{
-              background: "linear-gradient(135deg, rgba(255,145,76,0.12), rgba(255,110,129,0.07)), rgba(24,24,24,0.88)",
-              backdropFilter: "blur(18px)",
-              WebkitBackdropFilter: "blur(18px)",
-              boxShadow: "inset 0 0 0 1px rgba(255,145,76,0.14), 0 24px 56px rgba(0,0,0,0.28)",
-            }}
-          >
-            <div className="flex-1">
-              <span className="eyebrow">Now Booking</span>
-              <h2
-                className="text-xl md:text-2xl font-extrabold text-white m-0"
-                style={{ fontFamily: "var(--font-plus-jakarta,'Plus Jakarta Sans',sans-serif)", letterSpacing: "-0.03em" }}
-              >
-                {PRE_LAUNCH ? "Now Booking — 2027" : "Now Booking — 2027 & 2028"}
-              </h2>
-            </div>
-            <p className="m-0 flex-1" style={{ color: "var(--color-fg-muted)", alignSelf: "center" }}>
-              {PRE_LAUNCH
-                ? `Now taking bookings from ${LAUNCH_MONTH} across Swansea and South Wales. `
-                : "Now booking 2027 and 2028 dates across Swansea and South Wales. "}
-              Summer weekends and December are busy dates for events, so it&rsquo;s worth enquiring early.
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* ── About + Home Cards ──────────────────────────────────────── */}
       <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
@@ -259,9 +228,9 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
             <span className="eyebrow">About Photobooth Hire Swansea</span>
             <h2 className="section-title">All-inclusive photo booth hire across Swansea.</h2>
             <p style={{ fontSize: "1.04rem" }}>
-              Photobooth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Unlike most UK
-              providers who charge extra for USB drives, online galleries, and guest books,
-              we include USB images in every package, an online gallery from 3 hours and a guest book from 4 hours, with no add-on fees for any of them. Powered by Canon R100 mirrorless cameras and studio-grade lighting, our booths deliver
+              Photobooth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Some
+              providers charge extra for USB drives, online galleries and guest books.
+              We include USB images in every package, an online gallery from 3 hours and a guest book from 4 hours, with no add-on fees for any of them. Powered by Canon R100 mirrorless cameras and studio-grade lighting, our booths deliver
               photos that are sharp, vibrant, and worth keeping.
             </p>
           </div>

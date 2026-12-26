@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import { PRE_LAUNCH, BUSINESS_NAME } from "@/config/site";
+import { BUSINESS_NAME } from "@/config/site";
 
-const DESCRIPTION = PRE_LAUNCH
-  ? "Example photo booth prints and setups. Current photos are from our sister business, The Shan Booth, Australia."
-  : "Example photo booth prints and setups from our sister business, The Shan Booth, Australia.";
+const DESCRIPTION =
+  "Prints and setups from real events by our sister business, The Shan Booth, in Melbourne.";
 
 const PAGE_URL = "https://www.photoboothhireswansea.co.uk/gallery";
 

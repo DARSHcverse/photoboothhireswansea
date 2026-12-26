@@ -78,6 +78,9 @@ export const ENQUIRY_HOURS = {
   label: "Monday to Sunday, 9am to 8pm",
 } as const;
 
+/** The reply line shown beside forms. Never promise minutes. Matches ENQUIRY_HOURS. */
+export const REPLY_LINE = "Shan will get back to you as soon as possible, 9am to 8pm, every day.";
+
 export const INSTAGRAM_URL = "https://www.instagram.com/photoboothhireswansea/";
 
 /**

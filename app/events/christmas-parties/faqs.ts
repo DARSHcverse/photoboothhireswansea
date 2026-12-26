@@ -4,7 +4,7 @@ import type { Faq } from "@/lib/schema";
 export const FAQS: Faq[] = [
   {
     q: "How early should I book for Christmas?",
-    a: "December is our busiest month, so enquire as early as you can. Send us your date and we'll tell you straight away whether it's free.",
+    a: "December is a busy month for events, so enquire as early as you can. Send us your date and we'll tell you straight away whether it's free.",
   },
   {
     q: "Do you have Christmas themed props?",

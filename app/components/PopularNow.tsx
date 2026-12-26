@@ -9,7 +9,7 @@ const cardStyle = {
 };
 
 /**
- * Homepage "Popular right now" block, chosen by date from config/seasons.ts.
+ * Homepage "Event ideas" block, chosen by date from config/seasons.ts.
  * Server-rendered; the homepage revalidates hourly so it changes on its own.
  */
 export default function PopularNow({ date = new Date() }: { date?: Date }) {
@@ -19,7 +19,7 @@ export default function PopularNow({ date = new Date() }: { date?: Date }) {
     <section style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0 0" }} aria-labelledby="popular-now-title">
       <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
         <div className="section-heading reveal">
-          <span className="eyebrow">Popular right now</span>
+          <span className="eyebrow">Event ideas</span>
           <h2 id="popular-now-title" className="section-title">{heading}</h2>
         </div>
 

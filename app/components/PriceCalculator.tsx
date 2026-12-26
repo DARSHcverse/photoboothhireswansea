@@ -97,7 +97,7 @@ export default function PriceCalculator() {
                   className="block text-xs font-normal"
                   style={{ color: "var(--color-fg-faint)" }}
                 >
-                  most booked
+                  Recommended
                 </span>
               )}
             </button>

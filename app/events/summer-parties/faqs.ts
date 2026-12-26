@@ -4,7 +4,7 @@ import type { Faq } from "@/lib/schema";
 export const FAQS: Faq[] = [
   {
     q: "Can the booth go outdoors?",
-    a: "Yes, under a tent, gazebo or marquee on stable, level ground with power nearby. We can't set up in the open air or on sand, because the booth and printer need a dry, level floor.",
+    a: "Yes, under a tent or marquee on stable, level ground with power nearby. We can't set up in the open air or on sand, because the booth and printer need a dry, level floor.",
   },
   {
     q: "Can we brand the strip?",

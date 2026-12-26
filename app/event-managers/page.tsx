@@ -55,7 +55,7 @@ const benefits = [
   },
   {
     title: "One point of contact",
-    body: "A direct number and the same person every time. No call centre, no being passed around, no re-explaining the brief.",
+    body: "A direct WhatsApp line and the same person every time. No call centre, no being passed around, no re-explaining the brief.",
   },
   {
     title: "One consolidated invoice",

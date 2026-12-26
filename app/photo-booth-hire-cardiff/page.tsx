@@ -37,7 +37,7 @@ const booths = [
 const pillars = [
   { icon: "📸", title: "Canon R100 image quality",  desc: "Mirrorless image quality and studio lighting deliver photos that look sharp, vibrant, and premium for every Cardiff event." },
   { icon: "🖨️", title: "Unlimited instant prints",  desc: "Every package includes unlimited instant prints, so guests leave with proper keepsakes on the night." },
-  { icon: "🚐", title: "Cardiff covered regularly",desc: "Cardiff is about an hour from our Swansea base and we travel there often. Any travel cost is confirmed with your quote, before you book." },
+  { icon: "🚐", title: "We cover Cardiff",         desc: "Cardiff is about an hour from our Swansea base. Any travel cost is confirmed with your quote, before you book." },
   { icon: "👩‍💼", title: "Professional attendants", desc: "Every booking includes an attendant who handles setup, hosting, and pack-down." },
 ];
 
@@ -93,10 +93,10 @@ export default function PhotoBoothHireCardiffPage() {
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div className="reveal p-5 md:p-8 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Cardiff &amp; South Wales</span>
-            <h2 className="section-title">Cardiff covered regularly from our Swansea base</h2>
+            <h2 className="section-title">We cover Cardiff from our Swansea base</h2>
             <p style={{ fontSize: "1.04rem" }}>
               Based in Swansea, we cover Cardiff and the whole of South Wales for every type of event. Cardiff is about
-              an hour from our base and we travel there regularly. Travel within 25 miles of Swansea is free; beyond
+              an hour from our base. Travel within 25 miles of Swansea is free; beyond
               that we work out the cost from your venue address and confirm it with your quote, before you book.
             </p>
           </div>

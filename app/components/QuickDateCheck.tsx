@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { FormInput } from "./FormCard";
 import { trackQuickDateCheckSubmit } from "@/lib/analytics";
-import { LAUNCH_DATE_ISO } from "@/config/site";
+import { LAUNCH_DATE_ISO, REPLY_LINE } from "@/config/site";
 
 type Contact = "email" | "phone";
 
@@ -123,8 +123,7 @@ export default function QuickDateCheck({ open, onClose, summary }: Props) {
               Sent — thanks!
             </h2>
             <p>
-              We have your date and will come straight back to you, usually
-              within minutes.
+              We have your date. {REPLY_LINE}
             </p>
             <button type="button" onClick={onClose} className="btn btn-secondary mt-2">
               Close
@@ -137,8 +136,7 @@ export default function QuickDateCheck({ open, onClose, summary }: Props) {
               Is your date free?
             </h2>
             <p className="text-sm">
-              Three details is all we need. No obligation, and we usually reply
-              within minutes.
+              Three details is all we need. No obligation. {REPLY_LINE}
             </p>
 
             {summary && (

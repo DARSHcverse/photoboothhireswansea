@@ -6,7 +6,7 @@ import PageHero from "../components/PageHero";
 import PriceCalculator from "../components/PriceCalculator";
 import { Field, FormInput, FormSelect, FormTextarea, inputCls, inputStyle } from "../components/FormCard";
 import { useReveal } from "../components/useReveal";
-import { EMAIL, LAUNCH_DATE_ISO, PRE_LAUNCH, LAUNCH_MONTH } from "@/config/site";
+import { EMAIL, LAUNCH_DATE_ISO, PHONE_WHATSAPP, PRE_LAUNCH, LAUNCH_MONTH, REPLY_LINE } from "@/config/site";
 
 const cardStyle = {
   background: "linear-gradient(180deg,rgba(255,255,255,0.035),rgba(255,255,255,0.01)),rgba(38,38,38,0.72)",
@@ -59,7 +59,7 @@ export default function QuickQuotePage() {
               <h2 className="section-title">Enquiry Sent! 🎉</h2>
               <p className="text-base mb-5">
                 Thanks {firstName || "there"}! We have received your enquiry and you should
-                receive a confirmation email shortly. Shan usually replies within minutes.
+                receive a confirmation email shortly. {REPLY_LINE}
               </p>
               <p className="text-sm" style={{ color: "var(--color-fg-muted)" }}>
                 Did not receive the email? Check your spam folder or contact us at{" "}
@@ -84,7 +84,7 @@ export default function QuickQuotePage() {
       <PageHero
         eyebrow="Quick Quote"
         title={PRE_LAUNCH ? "Check Your 2027 Date" : "Check Your Date"}
-        description={`${PRE_LAUNCH ? `Now taking bookings from ${LAUNCH_MONTH}.` : "Now booking 2027 and 2028 dates."} See your price instantly below, then send your date over — Shan usually replies within minutes, not days.`}
+        description={`${PRE_LAUNCH ? `Now taking bookings from ${LAUNCH_MONTH}.` : "Now booking 2027 and 2028 dates."} See your price instantly below, then send your date over. ${REPLY_LINE}`}
         heroBg="/assets/hero-banner-4.webp"
       />
 
@@ -151,7 +151,11 @@ export default function QuickQuotePage() {
               <li>You get the best-fit package guidance for your event</li>
               <li>Booking can be completed online when you&rsquo;re ready</li>
             </ul>
-            <p className="text-sm mb-6">If your date is urgent, use the phone icon in the header or move straight to the booking page.</p>
+            <p className="text-sm mb-6">
+              If your date is urgent, WhatsApp us on{" "}
+              <a href={PHONE_WHATSAPP.href} target="_blank" rel="noopener noreferrer" className="underline">{PHONE_WHATSAPP.display}</a>{" "}
+              or go straight to the booking page.
+            </p>
             <Link href="/booking" className="btn btn-secondary">Go to Booking</Link>
           </div>
 

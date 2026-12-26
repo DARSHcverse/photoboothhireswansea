@@ -60,7 +60,7 @@ export default function SummerPartiesPage() {
           title: "Garden and marquee parties",
           body: (
             <p>
-              The booth works outdoors under a tent, gazebo or marquee on stable, level ground, with power nearby. We
+              The booth works outdoors under a tent or marquee on stable, level ground, with power nearby. We
               can&rsquo;t set up in the open air or on sand, so tell us your set-up when you enquire and we will check
               it works.
             </p>

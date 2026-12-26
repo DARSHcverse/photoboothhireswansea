@@ -1,6 +1,6 @@
 /**
  * Every event page, in one list. /events, the footer's Events column and the
- * homepage "Popular right now" block all read from here.
+ * homepage "Event ideas" block all read from here.
  *
  * To add an event page: build it, add it to STATIC_PAGES in app/sitemap.ts,
  * then add one entry below. It then appears on /events under its season,
@@ -148,7 +148,7 @@ export const EVENT_PAGES: EventPage[] = [
     eyebrow: "Summer Parties",
     icon: "☀️",
     desc: "Staff summer parties, family fun days, school fairs and garden parties, indoors or under a marquee.",
-    items: ["Branded strips for companies", "Indoors or under a marquee or gazebo", "Unlimited prints for every group"],
+    items: ["Branded strips for companies", "Indoors or under a tent or marquee", "Unlimited prints for every group"],
     short: "Branded strips and props for staff summer parties, fun days and garden parties.",
     pill: "Summer",
     accent: "var(--color-accent)",

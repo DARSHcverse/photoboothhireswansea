@@ -73,7 +73,7 @@ export default function GalleryPage() {
       <PageHero
         eyebrow="Our Gallery"
         title="Our Gallery"
-        description="Example prints from our sister business in Melbourne."
+        description="Prints and setups from real events by our sister business, The Shan Booth, in Melbourne."
         heroBg="/assets/hero-banner-2.webp"
       />
 

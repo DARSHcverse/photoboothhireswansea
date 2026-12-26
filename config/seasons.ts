@@ -1,5 +1,5 @@
 /**
- * The homepage "Popular right now" block. Each season lists the event pages
+ * The homepage "Event ideas" block. Each season lists the event pages
  * to feature between two dates (month-day, inclusive, UK time). The homepage
  * regenerates hourly, so it switches on its own: nobody edits the homepage.
  *
@@ -11,6 +11,7 @@
  * Brief 2 adds the autumn season (September to mid November) and may refine
  * the Christmas one.
  */
+import { PRE_LAUNCH } from "./site";
 import { EVENT_PAGES, eventByHref, type EventPage } from "./events";
 
 export interface Season {
@@ -21,6 +22,9 @@ export interface Season {
   heading: string;
   featured: string[];
 }
+
+/** No demand claims here ("popular", "booked first"): see docs/seo-plan/decisions.md. */
+export const DEFAULT_HEADING = PRE_LAUNCH ? "Events to book for 2027" : "Events to book";
 
 export const SEASONS: Season[] = [
   {
@@ -40,12 +44,11 @@ export const SEASONS: Season[] = [
     id: "christmas",
     from: "11-15",
     to: "12-31",
-    heading: "Booking now for Christmas and New Year",
+    heading: DEFAULT_HEADING,
     featured: ["/events/christmas-parties", "/events/corporate"],
   },
 ];
 
-export const DEFAULT_HEADING = "Popular events to book";
 export const DEFAULT_FEATURED = ["/events/weddings", "/events/proms", "/events/birthdays", "/events/corporate"];
 const MIN_CARDS = 3;
 const MAX_CARDS = 4;

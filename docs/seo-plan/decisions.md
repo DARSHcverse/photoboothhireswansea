@@ -65,3 +65,15 @@ Also decided:
 
 ## Launch moved to April (25 December 2026)
 Darshan moved the start: UK events begin in April 2027, not March. This overrides every March 2027 launch date in the briefs. The date picker, the booking and quote APIs and the copy all use `LAUNCH_DATE_ISO` (1 April 2027, the day itself assumed) and `LAUNCH_MONTH` in config/site.ts; change both if it moves again. Eid al-Fitr 2027 (about 9 March) now falls before the start, so the Eid page only dates Eid al-Adha.
+
+## Wording fixes (26 December 2026)
+Darshan approved these; they override earlier wording above.
+- Never say "December is our busiest month". Say "December is a busy month for events".
+- Never say we cover Cardiff or any area "regularly" or travel there "often". Say "we cover Cardiff".
+- Don't point people to January to March dates before the April 2027 start, or say cancellations come up.
+- Replies: never promise minutes. Use `REPLY_LINE` in config/site.ts.
+- Outdoors is "a tent or marquee". Never "gazebo".
+- Compared with other suppliers: "some providers charge extra", never "unlike most UK providers".
+- Say "direct WhatsApp line", never "direct number", while CALLS_ENABLED is false.
+- Travel: free within 25 miles of Swansea. Cardiff and the Vale are beyond that and are quoted before booking.
+- The About page's "15+ events" and "the reviews were strong" stay as they are until Darshan confirms them.

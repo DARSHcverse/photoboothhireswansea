@@ -105,7 +105,7 @@ export default function AboutPage() {
           <div className="reveal p-5 md:p-8 rounded-[var(--radius-xl)]" style={cardStyle}>
             <span className="eyebrow">Our Story</span>
             <h2 className="section-title">All-inclusive photo booth hire, done properly</h2>
-            <p>Photobooth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Unlike most UK providers who charge extra for USB drives, online galleries, and guest books, we include USB images in every package, an online gallery from 3 hours and a guest book from 4 hours, with no add-on fees for any of them.</p>
+            <p>Photobooth Hire Swansea brings a fresh, all-inclusive approach to photo booth hire in Swansea. Some providers charge extra for USB drives, online galleries and guest books. We include USB images in every package, an online gallery from 3 hours and a guest book from 4 hours, with no add-on fees for any of them.</p>
             <p>Powered by Canon R100 mirrorless cameras and studio-grade lighting, our booths deliver photos that are sharp, vibrant, and worth keeping.</p>
             <p>Friendly service, polished presentation, and clear communication stay at the centre of every booking, whether the event is in central Swansea, South Wales, or a surrounding area venue.</p>
           </div>

@@ -4,7 +4,7 @@ import type { Faq } from "@/lib/schema";
 export const FAQS: Faq[] = [
   {
     q: "Do you travel to Cardiff from Swansea?",
-    a: "Yes — Cardiff is about an hour from our Swansea base and we cover Cardiff events regularly. Travel within 25 miles of Swansea is free; Cardiff sits beyond that, so we work the travel cost out from your venue address and confirm it with your quote, before you book.",
+    a: "Yes — Cardiff is about an hour from our Swansea base and we cover the whole city. Travel within 25 miles of Swansea is free; Cardiff sits beyond that, so we work the travel cost out from your venue address and confirm it with your quote, before you book.",
   },
   {
     q: "What areas of Cardiff do you cover?",

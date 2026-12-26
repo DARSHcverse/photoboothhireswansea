@@ -32,7 +32,7 @@ const serviceNode = serviceSchema({
   url: SITE_URL,
 });
 
-// Regenerate hourly so the "Popular right now" block follows the date
+// Regenerate hourly so the "Event ideas" block follows the date
 // (config/seasons.ts) without a redeploy.
 export const revalidate = 3600;
 

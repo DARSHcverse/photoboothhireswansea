@@ -14,7 +14,7 @@ const introBullets = [
   "Festive themed props — Santa hats, reindeer antlers, tinsel boas and more",
   "Christmas strip designs with your company or party name and the year",
   "Works for work parties, family gatherings and private Christmas celebrations",
-  "December is our busiest month, so enquire early",
+  "December is a busy month for events, so enquire early",
   "Covering Swansea, Cardiff and all South Wales Christmas party venues",
 ];
 
@@ -53,7 +53,7 @@ export default function ChristmasPartiesPage() {
       <section style={{ padding: "clamp(2rem,4vw,3rem) 0 0" }}>
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
           <div className="flex justify-center reveal mb-4">
-            <AvailabilityNote>December is our busiest month — corporate parties run midweek too</AvailabilityNote>
+            <AvailabilityNote>December is a busy month for events — corporate parties run midweek too</AvailabilityNote>
           </div>
           <div className="flex flex-wrap gap-3 justify-center reveal">
             <Link href="/packages" className="btn btn-primary">View Packages</Link>
@@ -178,7 +178,7 @@ export default function ChristmasPartiesPage() {
                 : "Now booking 2027 and 2028 events — secure your date early."}
             </p>
             <p className="text-sm mt-2 mb-0" style={{ color: "var(--color-fg-muted)" }}>
-              December is our busiest month, so enquire early.
+              December is a busy month for events, so enquire early.
             </p>
           </div>
         </div>
