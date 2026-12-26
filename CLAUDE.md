@@ -1,7 +1,7 @@
 @AGENTS.md
 
 ## SEO plan
-See docs/seo-plan/. Read checklist.json first and continue from the first item that is not done. Darshan's answers to the brief's [confirm] items are in docs/seo-plan/decisions.md and override the brief; contact details and business facts live in config/site.ts. No offers or discounts anywhere. Commit, never push.
+See docs/seo-plan/. Read checklist.json first and continue from the first item that is not done. Darshan's answers to the brief's [confirm] items are in docs/seo-plan/decisions.md and override the brief; contact details and business facts live in config/site.ts. No offers or discounts anywhere. Push work to a branch, never straight to main: until 8 January 2027 Darshan approves each change before it is merged; after that, blog posts and small SEO fixes that pass every check may be merged.
 
 When adding or changing a page: add new pages to STATIC_PAGES in app/sitemap.ts, then run `npm run build` (or `node scripts/update-page-dates.mjs`) and commit data/page-dates.json with the change, so the sitemap's lastmod stays accurate.
 

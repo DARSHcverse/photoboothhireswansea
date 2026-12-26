@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import RelatedLinks from "./components/RelatedLinks";
+import SwanseaLocal from "./components/SwanseaLocal";
 import { AREA_PAGES } from "@/config/areas";
 import { useReveal } from "./components/useReveal";
 import { PRE_LAUNCH, LAUNCH_MONTH } from "@/config/site";
@@ -424,6 +425,9 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
         </div>
       </section>
 
+      {/* ── Swansea areas and venue needs ───────────────────────────── */}
+      <SwanseaLocal />
+
       {/* ── FAQ ─────────────────────────────────────────────────────── */}
       <section className="bg-sand" style={{ padding: "clamp(4.75rem,8vw,7.5rem) 0" }}>
         <div className="mx-auto px-4 md:px-3" style={{ maxWidth: "1240px" }}>
@@ -501,14 +505,6 @@ export default function HomePage({ popular }: { popular?: React.ReactNode }) {
             <Link href="/quickquote" className="btn btn-light">Get a Free Quote</Link>
           </div>
         </div>
-      </section>
-
-      <section aria-label="Service areas" className="sr-only">
-        Photobooth Hire Swansea serves all areas of Swansea and South Wales including Cardiff,
-        Bridgend, Neath, Port Talbot, Llanelli, Barry, Penarth, Caerphilly, Pontypridd, Maesteg,
-        Porthcawl, Merthyr Tydfil and surrounding areas. We provide Selfie Pod hire, Glam Booth
-        hire and Enclosed Booth hire for weddings, corporate events, school proms, birthday
-        parties, Christmas parties and brand activations across South Wales.
       </section>
     </main>
   );

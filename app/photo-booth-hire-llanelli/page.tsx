@@ -71,7 +71,7 @@ export default function LlanelliPage() {
         title: "Planning an event in Llanelli?",
         text: "Tell us your date and venue, and we will come back with availability and a quote, with any travel included.",
       }}
-      related={["/events/birthdays", "/photo-booth-hire-south-wales", "/packages"]}
+      related={["/", "/events/birthdays", "/photo-booth-hire-south-wales", "/packages"]}
     />
   );
 }

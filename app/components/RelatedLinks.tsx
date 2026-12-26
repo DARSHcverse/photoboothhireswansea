@@ -4,6 +4,7 @@ import { areaByHref, HUB_HREF } from "@/config/areas";
 
 /** Pages that are not event pages but are often linked as "related". */
 const OTHER_PAGES: Record<string, string> = {
+  "/": "Photo Booth Hire Swansea",
   "/packages": "Packages and prices",
   "/quickquote": "Get a free quote",
   "/photobooths": "Compare our booths",

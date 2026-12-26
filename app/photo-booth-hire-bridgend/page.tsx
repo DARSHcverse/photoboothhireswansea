@@ -70,7 +70,7 @@ export default function BridgendPage() {
         title: "Planning an event in Bridgend?",
         text: "Tell us your date and venue, and we will come back with availability and a quote, with any travel included.",
       }}
-      related={["/events/weddings", "/photo-booth-hire-south-wales", "/packages"]}
+      related={["/", "/events/weddings", "/photo-booth-hire-south-wales", "/packages"]}
     />
   );
 }

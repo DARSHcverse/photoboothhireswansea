@@ -69,7 +69,7 @@ export default function GowerPage() {
         title: "Celebrating on Gower?",
         text: "Tell us your date and venue, and we will come back with availability and a quote. Travel on Gower is free.",
       }}
-      related={["/events/weddings", "/photo-booth-hire-south-wales", "/packages"]}
+      related={["/", "/events/weddings", "/photo-booth-hire-south-wales", "/packages"]}
     />
   );
 }

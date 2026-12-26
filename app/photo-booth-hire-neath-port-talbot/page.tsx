@@ -69,7 +69,7 @@ export default function NeathPortTalbotPage() {
         title: "Planning an event in Neath or Port Talbot?",
         text: "Tell us your date and venue, and we will come back with availability and a quote. Travel across the county is free.",
       }}
-      related={["/events/rugby-club-presentation-nights", "/photo-booth-hire-south-wales", "/packages"]}
+      related={["/", "/events/rugby-club-presentation-nights", "/photo-booth-hire-south-wales", "/packages"]}
     />
   );
 }
