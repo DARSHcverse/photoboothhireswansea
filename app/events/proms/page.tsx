@@ -132,6 +132,13 @@ export default function PromsPage() {
               in the same fortnight. That is why schools and prom committees usually book in the spring term. Send us
               your date and venue as soon as they are set.
             </p>
+            <p>
+              Planning one now? Our{" "}
+              <Link href="/blog/prom-leavers-party-photo-booth-checklist-2027" className="underline">
+                2027 prom photo booth checklist
+              </Link>{" "}
+              covers what to sort out, and when.
+            </p>
             <Link href="/quickquote" className="btn btn-primary mt-2">Check Your Date</Link>
           </div>
         </div>

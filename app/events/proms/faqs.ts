@@ -16,7 +16,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Can you cover two proms on the same night?",
-    a: "Each booth covers one event at a time, so ask early if your prom is on a popular date. We'll tell you straight away whether your night is free.",
+    a: "Each booth covers one event at a time, so ask early if your prom is on a popular date. We'll check your night and reply as soon as possible.",
   },
   {
     q: "Do you cover schools outside Swansea?",
