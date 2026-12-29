@@ -44,6 +44,13 @@ export const mdxComponents = {
   ul: (props: ComponentPropsWithoutRef<"ul">) => (
     <ul className="bullet-list text-sm" style={{ margin: "0 0 1.5rem" }} {...props} />
   ),
+  ol: (props: ComponentPropsWithoutRef<"ol">) => (
+    <ol
+      className="list-decimal text-sm space-y-3 marker:font-bold"
+      style={{ margin: "0 0 1.5rem", paddingLeft: "1.3rem", color: "var(--color-fg-muted)" }}
+      {...props}
+    />
+  ),
   table: (props: ComponentPropsWithoutRef<"table">) => (
     <div style={{ overflowX: "auto", margin: "0 0 1.75rem" }}>
       <table className="blog-table" {...props} />

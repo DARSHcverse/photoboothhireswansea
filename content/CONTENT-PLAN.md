@@ -71,7 +71,6 @@ they target — people search while planning, not on the day.
 
 ### Ideas not yet scheduled
 
-- Guest book vs digital gallery: which do couples actually use afterwards?
 - What makes a photo booth attendant good (and why it matters)
 - Photo booth hire for charity balls and fundraisers
 - Behind the strip: how we design a custom layout
@@ -91,6 +90,7 @@ posts competing for one query rank worse than one. Current coverage:
 - **Pricing** → `photo-booth-hire-cost-swansea`
 - **Backdrops** → `photo-booth-backdrop-ideas`
 - **Wedding planning order / timeline** → `wedding-planning-timeline-wales`
+- **Guest books / what to write** → `photo-booth-guest-book-ideas`
 
 ## Why the Dec post was brought forward
 
